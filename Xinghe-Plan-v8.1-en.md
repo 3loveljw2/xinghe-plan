@@ -1,1312 +1,1312 @@
-# Xinghe Project Proposal V8.1 (Public Edition)
+# Xinghe Plan V8.1 (Public Edition)
 
-**Positioning**: Digital life sovereignty infrastructure operator
-**Core Motto**: Let users use it with ease, with confidence, and with joy
-**Nature**: Unlisted social enterprise group, zero external financing, full profit-sharing for all members
-**Headquarters**: Zhanjiang, Guangdong Province (Xinghe Academy and Core Campus)
-**Initial Purpose**: Secure top-tier talent for the nation — those fighting at the frontlines of scientific research; and return digital life sovereignty to every individual, so that no one is stripped by platforms, sold by algorithms, or coerced by capital.
-**Ultimate Significance**: To prove that a trillion-scale technology enterprise can grow independently without relying on Nasdaq, venture capital, or IPO cash-outs; to prove that "slow money + profit reinvestment" is viable in hard tech; to prove that in the digital age, individuals can own their data fiefdoms as feudal lords did, with enterprises serving only as tenants and protectors on that fief.
+**Positioning**: Operator of digital-life sovereignty infrastructure
+**Core motto**: Let users use it with ease, with confidence, and with joy
+**Nature**: Non-listed social enterprise group; zero external financing; profit sharing for all employees
+**Headquarters**: Zhanjiang, Guangdong Province (Xinghe Academy and core campus)
+**Original purpose**: To retain top talent for the nation—the very best of those fighting on the front lines of scientific research; and at the same time, to return the sovereignty of every person's digital life to the individual—never taken away by platforms, never sold by algorithms, never hijacked by capital.
+**Ultimate significance**: To prove that a trillion-yuan-scale technology company can grow fully independently—without Nasdaq, without venture capital, without an IPO exit; to prove that "slow money plus profit reinvestment" works in hard tech; and to prove that in the digital age, individuals can own their data fiefdoms like feudal lords, with enterprises serving only as tenants and protectors on those fiefdoms.
 
 ---
 
-## Chapter 1 Cosmology and Master Plan
+## Chapter 1 Cosmology and General Charter
 
-### 1.1 Founding Purpose and Existential Meaning
+### 1.1 Original Purpose and Reason for Existence
 
 **Why do we exist?**
 
-In the current digital ecosystem, personal data is appropriated by platforms without compensation, used for precise profiling, and sold to targeted buyers—users are reduced to "data cows." Core domains such as education, healthcare, security, and scientific research are carved up by capital logic, with short-term returns overriding long-termism. Xinghe seeks to answer a fundamental question: when AI surpasses human intelligence, where is the place of the human being?
+In today's digital ecosystem, personal data is occupied by platforms without compensation, precisely profiled, and sold to the highest bidder; users have become "data cows." Core fields such as education, healthcare, security, and research are carved up by capital logic, with short-term returns overwhelming long-termism. Xinghe attempts to answer a fundamental question: when AI surpasses human intelligence, where is the human position?
 
-Our answer: the human is in the USB drive (data sovereignty), the human is on the board (cognitive sovereignty), the human is under the Gobi stars (physical existence), the human is in the century-spanning contract (intergenerational responsibility). This is not a corporate blueprint—it is a "Declaration of the Human in the Digital Age."
+Our answer: the human is in the USB drive (data sovereignty), the human is in the boardroom (cognitive sovereignty), the human is under the Gobi stars (physical existence), the human is in a hundred-year contract (intergenerational responsibility). This is not the blueprint of a company; it is "a declaration of the human being in the digital age."
 
 **Whom do we serve?**
 
-- **Tier 1**: Faculty and students within Xinghe Academy (a complete chain from kindergarten to university). These are the core seed users and the incubator for future scientific vanguards.
-- **Tier 2**: Frontier regions, rural areas, and vulnerable groups covered by the Chang'e Program. This is the extension of social responsibility.
-- **Tier 3**: Society at large, through public-service touchpoints such as Xingyi stores, Qingnang medical services, and Qiming education products, enjoying the inclusive benefits of digital sovereignty infrastructure.
+- **First layer**: teachers and students inside Xinghe Academy (a complete chain from kindergarten to university). These are the core seed users and the incubator of future scientific vanguards.
+- **Second layer**: borderlands, villages, and disadvantaged groups covered by the Chango Plan—an extension of social responsibility.
+- **Third layer**: the whole of society, through public-service touchpoints such as Xingyi stores, Qingnang healthcare, and Qiming education products, enjoying the inclusive fruits of digital-sovereignty infrastructure.
 
-**What will we never do?**
+**What we will never do**
 
-- Never go public, never pursue a backdoor listing, never accept venture capital, never cede strategic veto power to any investor.
-- No debt-fueled expansion, no bank loans for M&A, no cross-sector speculation (real estate/stocks/cryptocurrency).
-- Never sell users' raw data, never allow AI surveillance data to override users' self-perception as a basis for decision-making.
+- Never go public, never backdoor-list, never accept venture capital, never cede strategic veto power to any investor.
+- No debt-fueled expansion; no bank loans for M&A; no cross-industry speculation (real estate/stocks/cryptocurrency).
+- Never sell users' raw data; never use AI surveillance data as a decision basis overriding users' own perception.
 
 ### 1.2 Solar System Architecture
 
-- **Star Layer**: Xinghe Holding Group Co., Ltd. Functions: SDSP protocol intellectual property ownership, strategic arbitration, cross-planetary resource scheduling. Core assets: SDSP protocol stack, Northwest primary compute cluster, Master Brain, Shangxing, real estate (StarCloud Tower / Honor Hall / Chenhui Tower / campus).
-- **Planetary Layer**: Nine independent legal-entity subsidiaries, each with independent accounting, independent taxation, independent licensing, and CEOs reporting directly to the Group board. The Group parent holds no less than 67% equity in each planet, all as A-shares (one share, ten votes). The remaining 33% are B-shares (one share, one vote). Even with 33% held externally, the Group's voting power exceeds 95%.
+- **Star layer**: Xinghe Holdings Group Co., Ltd. Functions: holder of SDSP protocol intellectual property, strategic arbitration, cross-planet resource dispatch. Core assets: the SDSP protocol stack, the Northwest main compute cluster, the Main Brain, Shangxing, real estate (Nebula Tower / Hall of Honor / Chenhui Tower / campus).
+- **Planet layer**: nine independent legal-entity subsidiaries, each with independent accounting, independent taxation, independent licensing; CEOs report directly to the group board. The group parent holds no less than 67% of each planet, all as Class A shares (ten votes per share). The remaining 33% is Class B shares (one vote per share). Even if outsiders hold 33%, the group's voting power exceeds 95%.
   1. Qiming AI Co., Ltd. (Education)
   2. Tiangong AI Co., Ltd. (Research)
   3. Xuanwu Security Co., Ltd. (Security)
   4. Bodhi Cybersecurity Co., Ltd. (Network)
-  5. Qingnang Medical Co., Ltd. (Healthcare)
+  5. Qingnang Healthcare Co., Ltd. (Medical)
   6. Xinghe Hardware Manufacturing Co., Ltd. (Hardware)
   7. Xinghe Energy Co., Ltd. (Energy)
-  8. Xinghe Xingyi Co., Ltd. (Ground Touchpoints)
-  9. StarOrbit Investment Co., Ltd. (External Investment)
-- **Satellite Layer**: Business units within each planet, fully scheduled by the planet CEO; the Group does not micromanage.
+  8. Xinghe Relay Stations Co., Ltd. (Ground touchpoints)
+  9. StarOrbit Investment Co., Ltd. (External investment)
+- **Satellite layer**: business units inside each planet, fully dispatched by the planet CEO; the group does not micromanage.
 
-### 1.3 Three-Tier Scheduling Logic
+### 1.3 Three-Level Dispatch Logic
 
-1. **Star Scheduling**: Cross-domain demand decomposition, issuance of temporary session keys, destruction upon expiry. Conflict arbitration priority: Security > Research > Education > Commerce.
-2. **Planetary Autonomy**: People, finance, assets, and AI training resources are decided autonomously by planet CEOs.
-3. **Conflict Arbitration**: When demands between planets conflict, they are submitted to the Master Brain for ruling per preset priorities.
+1. **Star dispatch**: decomposition of cross-domain demands, issuance of temporary session keys, destroyed upon expiry. Conflict-arbitration priority: Security > Research > Education > Commerce.
+2. **Planet autonomy**: personnel, finance, materials, and AI training resources are decided autonomously by the planet CEO.
+3. **Conflict arbitration**: when demands between planets clash, submit to the Main Brain, which adjudicates by preset priority.
 
 ---
 
-### V8.0 Increment (Consolidated from Multiple Rounds of Discussion)
+### V8.0 Additions (merged from multiple discussion rounds)
 
-Academy Positioning Evolution and Talent Contract System
+Evolution of the Academy's positioning and the talent-contract system
 
-**Positioning Evolution (Synthesis of Multiple Versions)**:
-- Xinghe Academy is not a private school; it is a "forward reactor for national talent," an independent legal entity under Qiming Planet, with a Group budget that is dynamically uncapped.
-- Nature: a Group-affiliated elite school / internal elite incubator + institutional demonstration field + internal welfare core, analogous to "Whampoa Military Academy" or "Bell Labs"; not a profit-seeking institution.
-- Only one campus (Zhanjiang headquarters park), no chain expansion, no external enrollment; aimed at the truly gifted, with employee children given priority under equal cognitive ability; non-gifted individuals may enter as auditors via facial recognition but must abide by the campus constitution's iron rules.
-- Tuition fully free; the Group bears all costs; funds allocated from the Group's annual profit pool; the academy's annual budget is "dynamically uncapped."
-- Compulsory education compromise: primary and junior high must implement national curriculum standards, use state-approved textbooks, and connect to the national student status system; Qiming AI is positioned as a "super-powered assistive tool." Senior high and above are released: full adoption of SDSP, Qiming personalized instruction, Xingmai wristbands, and Xinyu psychological system.
-- Credential certification (B7, compliance timeline): kindergarten through junior high incorporated into the national student status system; senior high Academic Track participates in Guangdong Province's general college entrance examination under the school's own name, Craft Track participates in higher vocational classified examinations; **the university division (private undergraduate institution) must be approved by the Ministry of Education (Higher Education Law, Article 29), following the "preparatory establishment (≤3 years) → formal establishment" pathway, listed as a medium-term goal (with a reserved 3–6 year approval timeline)**; credentials are verifiable on CHSI after electronic registration of student status and credentials; **compulsory education stage schools must be registered as non-profit (Private Education Promotion Law, Article 19, no profit distribution), while senior high/university may be for-profit**.
-- Pre-opening prerequisites (B10): the Xingmai system must obtain Class III medical device registration certificate + hospital clinical validation clearance + joint acceptance by the Provincial Health Commission and Education Department + school operating license; none of the four certificates may be missing before enrollment.
-- Faculty structure (B8): four echelons—leading authorities 10–15%, mid-career backbone 40–45%, young rising talents 25–30%, Group rotating lecturers 10–15%, all dual-certified. **All staff certified (compliance)**: private school teachers must obtain teacher qualifications in accordance with law (Teachers Law, Article 10; Private Education Promotion Law, Article 29); school-enterprise cooperation professional course teachers follow the special appointment channel under Vocational Education Law, Article 46 (enterprise technical personnel may serve as full-time/part-time professional course teachers after passing training).
-- Provincial branch academies offer only junior high + senior high, do not register as independent legal entities, and are "branch companies of Qiming AI Co., Ltd."; Xinghe University remains unique, still at the Zhanjiang headquarters; USB archives are fully interoperable with the Zhanjiang headquarters.
+**Positioning evolution (synthesized across versions)**:
+- Xinghe Academy is not a private school; it is "the nation's forward reactor for talent," an independent legal entity under the Qiming planet, with a group budget that is dynamically uncapped.
+- Nature: a group-direct elite school / internal elite incubator + institutional demonstration field + internal welfare core—akin to a "Whampoa Military Academy" or "Bell Labs"; not an external profit-making institution.
+- Only one campus (Zhanjiang headquarters); no franchising; no external enrollment; open to the truly gifted; employees' children given priority admission under equal cognitive ability; the non-gifted may audit by facial-recognition entry but must obey the Academy Charter iron line.
+- Tuition fully free; the group bears all costs; funds are allocated from the group's annual profit pool; the Academy's annual budget is "dynamically uncapped."
+- Compromise in compulsory education: elementary and junior-high stages must implement the national curriculum, use nationally approved textbooks, and connect to the national student-status system; Qiming AI is positioned as a "super-strong auxiliary tool." High school and above are unleashed: full deployment of SDSP, Qiming personalized teaching, Xingmai wristbands, and the Xinyu psychological system.
+- Credentialing (B7, compliance timeline): kindergarten through junior high enter the national student-status system; the high-school academic track sits the Guangdong ordinary college entrance examination in the Academy's own name, while the craft track sits the vocational-classified examination; **the university division (a private undergraduate institution) requires Ministry of Education approval (Article 29 of the Higher Education Law), following the path "preparatory establishment (≤3 years) → formal establishment," listed as a mid-term goal (with a reserved 3–6 year approval timeline)**; credentials are queryable on Xuexin Net after electronic registration of student status and credentials; **compulsory-education schools must register as non-profit (Article 19 of the Private Education Promotion Law—no profit distribution allowed), while high school and university may be for-profit.**
+- Gate-opening prerequisites (B10): the Xingmai system must obtain a Class III medical-device registration certificate + pass hospital clinical verification + pass joint acceptance by the provincial health commission and education department + obtain a school-operating license. Enrollment is forbidden if any one of the four certificates is missing.
+- Faculty structure (B8): four tiers—leading authorities 10–15%, mid-career backbones 40–45%, young talents 25–30%, group roving lecturers 10–15%; dual-credential hiring. **All credentialed (compliance)**: teachers of private schools must obtain teaching credentials by law (Article 10 of the Teachers Law, Article 29 of the Private Education Promotion Law); professional-course teachers under school-enterprise cooperation use the special-appointment channel of Article 46 of the Vocational Education Law (enterprise technical personnel, after qualified training, may serve as full-time or part-time professional-course teachers).
+- Provincial branches offer only junior high + high school, register no independent legal entity, and are "branches of Qiming AI Co., Ltd."; Xinghe University remains unique, still at the Zhanjiang headquarters; USB-drive archives are fully interoperable with the Zhanjiang headquarters.
 
-**Stage Design (Version 2, Complete Edition)**:
-- Kindergarten (Xingya Park): a separately designated eastern quiet zone, separated from the dual main campuses by the "Xingxi Ecological Corridor." No teaching of pinyin or arithmetic; teaching perception and questioning. USB issued from the first day of entry.
-- Primary: project-based learning, "Question Week" system, groups go to the Shahai Starlink Base (primary-level safe zone). Qiming AI generates draft capability tags based on children's contributions.
-- Junior high: interdisciplinary subjects; school-based materials merge physics/chemistry/biology into "Material Science," and history/geography/politics into "Civilization Evolution." Must choose one "craft" (programming/woodworking/herbal medicine processing/classical Chinese exegesis).
-- Senior high: grade levels abolished; progression by "capability track." Morning oral lectures, afternoon laboratory rotation, evening free.
-- University (Xinghe University, unique, no expansion): integrated bachelor's-master's-doctoral, no fixed duration. On entry, a mentor group is assigned (academic mentor + industry mentor + Qiming AI mentor). Shangxing AI assesses commercial value and academic value quarterly; graduation requires dual qualification.
+**Stage design (Version 2, complete)**:
+- Kindergarten (Star-Sprout campus): a separate quiet zone facing east, separated from the two main campuses by the "Star-Brook Ecological Corridor." No pinyin or arithmetic taught; perception and questioning are taught. The USB drive is issued from the first day of enrollment.
+- Elementary: project-based learning, "Question Week" system, groups go to the Sand-Sea Star-Link base (elementary-safe zones). Qiming AI generates draft ability tags based on each child's contributions.
+- Junior high: interdisciplinary; school-based lecture notes merge physics/chemistry/biology into "Material Science" and history/geography/politics into "Civilization Evolution." Every student must choose one "craft" (programming / woodworking / herbal processing / classical-text philology).
+- High school: grade levels abolished; students move along "capability tracks." Mornings: oral-style lectures; afternoons: lab rotations; evenings: free.
+- University (Xinghe University, unique, no expansion): continuous bachelor-master-doctorate, no fixed program length. Enrollment comes with a mentor panel (academic mentor + industry mentor + Qiming AI mentor). Shangxing AI evaluates commercial and academic value every quarter; graduation requires meeting both bars.
 
 **Twin Tracks (L-Track / T-Track)**:
-- Academic Track (L1–L6): Chinese, mathematics, physics, chemistry, biology, history, geography, politics, foreign languages, computer science, frontier interdisciplinary subjects.
-- Craft Track (T1–T6): precision welding, CNC machining, industrial robot maintenance, photovoltaic system installation and maintenance, medical equipment servicing, culinary and food engineering, building renovation, automotive/aircraft maintenance, cybersecurity operations, Xingyi store operations, emergency rescue and firefighting.
-- Absolute resource parity: 20-student small classes, equal equipment investment, equal faculty compensation, no distinction in uniform insignia.
-- Cross-track enrollment: starting from L3/T3, no prerequisite credential threshold—only capability certification threshold; completion of a dual-track integration project earns "StarBridge Certification," unlocking interdisciplinary laboratory access at the university division.
-- Faculty circulation: academic professors complete 40 work-hours per year of on-site teaching or project collaboration at Xingjiang; senior technicians complete 20 work-hours per year of oral lectures or hands-on demonstrations at Xingshu.
+- Academic Track (L1–L6): Chinese language, mathematics, physics, chemistry, biology, history, geography, politics, foreign languages, computer science, frontier interdisciplinary subjects.
+- Craft Track (T1–T6): precision welding, CNC machining, industrial robot maintenance, photovoltaic system installation and maintenance, medical-equipment repair, culinary and food engineering, building finishing, automotive/aircraft maintenance, cybersecurity operations, Xingyi store operations, emergency rescue and firefighting.
+- Absolutely equal resources: 20-student small classes, equal equipment investment, equal faculty remuneration, no differentiation in uniforms or badges.
+- Cross-track course selection: from L3/T3 onward, no prerequisite academic credentials, only capability-certification thresholds; completing a dual-track fusion project grants "StarBridge Certification," unlocking cross-disciplinary laboratory access at the university division.
+- Faculty circulation: academic professors complete 40 hours per year of on-site teaching or project collaboration at the Star Craft division; senior technicians complete 20 hours per year of oral lectures or practical demonstrations at the Star Pivot division.
 
-**Certification and Acceleration (Star Badges System)**:
-- Modular certification, examination on demand; basic subject certification includes written exam + practical operation + oral presentation (Feynman explanation); elective track certification emphasizes practical operation.
-- Primary-to-junior-high advancement: 30 basic subject Star Badges (covering eight subjects, with Chinese/mathematics/English each reaching L3).
-- Junior-high-to-senior-high advancement: 50 Star Badges, with at least two subjects reaching L5 and one elective track certified.
-- Senior-high-to-university advancement: 80 Star Badges, with at least three subjects reaching L6 and one interdisciplinary project completed.
-- Star Badges linked to Stardust: L1 pass awards 100 Stardust, L6 pass awards 5,000 Stardust; elective track certification awards 1,000–10,000 based on difficulty.
+**Certification and grade-skipping (Star Badges system)**:
+- Modular certification, test anytime on arrival; basic-subject certification includes written exam + practical + oral (Feynman-style explanation); elective-track certification leans practical.
+- Elementary-to-junior transition: 30 basic-subject Star Badges (covering eight subjects, with Chinese/mathematics/English each reaching L3).
+- Junior-to-high transition: 50 Star Badges, at least two subjects at L5, and one elective track certified.
+- High-to-university transition: 80 Star Badges, at least three subjects at L6, plus one completed interdisciplinary project.
+- Star Badges linked to Stardust Points: L1 pass grants 100 points, L6 pass grants 5,000; elective-track certification grants 1,000–10,000 by difficulty.
 
-**Campus Constitution Iron Rules**: The entire school has only one fundamental law—"Ensure the safety of oneself and others, do not break the law, abide by basic public morality." Beyond this, hairstyle, dress, schedule, course selection order, whether to attend class, and whether to participate in group activities are all free. During class, if unintentionally not listening, one may quietly leave in accordance with etiquette and move to another classroom or research site, without being marked absent or deducted conduct points. Each classroom door has a class status sign ("In Deliberation / Quiet Exit / Welcome to Join").
+**Academy Charter iron line**: the entire school has only one fundamental law—"Ensure the safety of yourself and others, break no law, and observe basic public morality." Beyond that, hairstyle, dress, schedule, course-selection order, whether to attend class, whether to join group activities—all free. Students who unintentionally stop listening in class may quietly leave per etiquette and move to another classroom or study site; no absence recorded, no conduct points deducted. Each classroom door carries a class-status sign ("In Deep Discussion / Quiet Exit Welcome / Join Us").
 
-**Three Life Education Courses (Mandatory Certification)**:
-- Death Education: walk the Civilization Galaxy Corridor at the Honor Hall, sit quietly before the Turning Wall, write a farewell letter to one's future self stored in an encrypted USB partition; Qiming AI reminds you to open it twenty years later.
-- Love Education: deconstruct the spectrum of family/friendship/romantic love. The romantic component is supported by "relationship counseling" at the Qingnang Tea Room: how to express affection without offense, how to refuse without humiliation, how to balance emotional investment with academic tracks. Campus hand-holding, walking, and reading side by side in silent pods are supported, but respect for the other's physical boundaries, emotional pace, and future plans is emphasized.
-- Sex Education: kindergarten body-rights education → upper primary physiological changes and hygiene management → junior high and above relationship ethics, contraception knowledge, STI prevention, and the legal and moral boundaries of consent. Includes simulated scenarios: how to refuse unsafe requests, how to protect oneself and the other in intimate relationships.
+**Three compulsory life-education courses (mandatory certification)**:
+- Death education: walk the Civilization Galaxy Corridor in the Hall of Honor, sit in silence before the Turning Wall, write a letter to your future self to be stored in the encrypted partition of your USB drive; twenty years later, Qiming AI reminds you to open it.
+- Love education: dissect the spectrum of family love, friendship, and romance. The romance component is tutored by Qingnang Teahouse "relationship counseling": how to express affection without offense, how to decline without humiliation, how to balance emotional investment with academic tracks. Holding hands on campus, walking together, reading side by side in silent pods are supported, with emphasis on respecting the other person's boundaries, emotional rhythm, and future plans.
+- Sex education: body-rights education in kindergarten → puberty changes and hygiene management in upper elementary → relationship ethics, contraception knowledge, sexually transmitted disease prevention, and the legal and moral boundaries of consent from junior high up. Includes simulated scenarios: how to refuse unsafe requests, how to protect yourself and your partner in intimate relationships.
 
-**Talent Lock-in and Contract System**:
-- Junior high (directed pre-contract): "Primary Training Agreement," Group bears all costs; if attending overseas secondary school, costs already enjoyed must be repaid.
-- Senior high (directed main contract): "Advanced Talent Training and Directed Service Agreement," full free tuition + living allowance + exclusive privileges; domestic service period, Group priority signing right, overseas breach clause (limited to direct training costs, repaid over ten years, interest-free, UN public welfare exception).
-- University (deep binding contract): "Full Funding and Research Service Agreement," all bachelor's-master's-doctoral costs + research funding + equity incentive (eight-year vesting), with no less than eight years of domestic service after graduation.
+**Talent retention and contract system**:
+- Junior high (preliminary directed contract): "Preliminary Training Agreement"; the group bears all costs; if the student attends a secondary school abroad, the training costs already enjoyed must be repaid.
+- High school (main directed contract): "Advanced Talent Training and Directed-Service Agreement"; fully free + living stipend + exclusive privileges; domestic service period, group's priority signing right, overseas breach clause (limited to direct training costs, repaid over ten years, interest-free, with UN public-welfare exception).
+- University (deep-binding contract): "Full Scholarship and Research Service Agreement"; all bachelor-master-doctorate costs + research funding + equity incentives (eight-year vesting); after graduation, domestic service of no less than eight years.
 
-**Parent Boundary Contract**:
-- May not enroll students in off-campus rote-learning cram schools; may not practice suppressive education; may not interfere with students' track choices.
-- Qiming AI pushes a de-identified growth report to parents once per year, showing only capability tag progression, not rankings or comparisons.
-- Parent visitation is free but requires appointment; access limited to public salon areas; may not intrude into laboratories/silent pods/dormitories.
-- If parents persistently violate, in addition to the "Family Isolation Procedure" (students may apply for weekend stay on campus, with Xinyu psychological physicians intervening for mediation), the priority of other children in that family for future admission to Xinghe Academy may be restricted.
+**Parent-boundary contract**:
+- No cram-style tutoring classes outside school; no suppressive education; no interference with the student's track choice.
+- Qiming AI pushes one desensitized growth report to parents each year, showing only ability-tag transitions, never rankings or comparisons.
+- Parents may visit freely but must book in advance; they may enter only the public salon zone, never laboratories / silent pods / dormitories.
+- If parents persistently violate, besides the "Family Isolation Procedure" (the student may apply to stay on campus on weekends, with Qingnang psychologists mediating), the family's priority for enrolling other children in Xinghe Academy may be restricted.
 
-**Campus Facilities**: cinema, badminton hall, golf course, heated swimming pool (external circulation filtration, no disinfectant dosing), various sports equipment, climbing wall, fencing hall, archery range. Infirmary configured to tertiary hospital standards, with at least three full-time general practitioners plus one emergency physician, equipped with AED, defibrillator, first-aid kits, basic suturing equipment, and rapid blood count and biochemistry analyzers. Social age-mixing: mixed-age teams formed by capability track and project needs, not by age.
+**Campus facilities**: cinema, badminton hall, golf course, heated swimming pool (external-loop filtration, no disinfectant dosing), all kinds of fitness equipment, climbing wall, fencing hall, archery range. The school clinic is configured to tertiary-hospital standards, with three or more resident general practitioners plus one emergency physician, equipped with AED, defibrillator, first-aid kits, basic suturing equipment, and rapid blood-count and biochemistry analyzers. Social mixing by age: teams are formed by capability track and project need, never by age.
 
-**StarForge Incubation (On-Campus Entrepreneurship)**:
-- Funding in three tiers: Spark Tier (1–3 million, 12-month validation period), Flame Tier (3–8 million, 18 months), Torch Tier (8–20 million, 24 months, requires interdisciplinary team).
-- Group takes 20%–40% equity, retains full operating rights; Group sends only non-voting observers.
-- On-campus projects registered as separate SPVs, paid-in control within 10,000; bankruptcy liquidation does not affect student status.
-- Failure handling: student status unaffected; USB records "StarForge Experience · Unfinished" as a capability tag; may reapply after 6 months, maximum 3 times; after the 3rd failure, must complete at least 2 years of internal Group service or independent academic research before reapplying; funds already spent are not clawed back, bear no interest, and are not recorded in personal credit.
+**StarForge Incubation (on-campus entrepreneurship)**:
+- Funding in three tiers: Spark tier (1–3 million yuan, 12-month validation), Flame tier (3–8 million, 18 months), Torch tier (8–20 million, 24 months, requires cross-disciplinary teaming).
+- The group takes 20%–40% equity, retains full operating control; the group sends only non-voting observers.
+- On-campus projects register separate SPVs with paid-in capital within 10,000 yuan; bankruptcy liquidation does not harm student enrollment status.
+- Failure handling: enrollment status intact; the USB drive records "StarForge Experience · Unfinished" as an ability tag; may reapply after 6 months, at most 3 times; after the third failure, at least 2 years of internal group employment or independent academic research are required before reapplying; spent funds are not reclaimed, bear no interest, and are not recorded in personal credit reports.
 
-**Spark Prairie Fire (National Expansion)**:
-- Phase 1 (Years 1–3): headquarters tempering → intra-provincial dual cores (Guangzhou/Shenzhen, junior high + senior high only) → neighboring province pilots (Hunan/Guangxi/Fujian).
-- Phase 2 (Years 4–7): regional coverage (one each in East China/Central China/Southwest/Northwest) → provincial capital completion.
-- Phase 3 (Years 8–10): prefecture-level penetration (satellite schools, 100 per cohort) → network closure.
+**Spark Blaze (national expansion)**:
+- Phase 1 (years 1–3): headquarters tempering → in-province dual cores (Guangzhou/Shenzhen, junior high + high school only) → neighboring-province pilots (Hunan/Guangxi/Fujian).
+- Phase 2 (years 4–7): regional coverage (one each in East China/Central China/Southwest/Northwest) → provincial-capital completion.
+- Phase 3 (years 8–10): prefecture-level penetration (satellite schools, 100 students per cohort) → network closure.
 
 ## Chapter 2 Equity and Governance Constitution (V7.0 Revised)
 
 ### 2.1 Two-Pronged Approach
 
-- **The group parent company** holds **no less than 67% equity** in each planet, all as **A shares (one share, ten votes)**.
-- The remaining 33% consists of **B shares (one share, one vote)**. External parties hold 33%, while the group retains over 95% of voting rights.
-- The parent company is 100% owned by the founder.
+- **The group parent** holds **no less than 67% of each planet**, all as **Class A shares (ten votes per share)**.
+- The remaining 33% is **Class B shares (one vote per share)**. With outsiders holding 33%, the group's voting power still exceeds 95%.
+- The parent company is 100% held by the founder.
 
 ### 2.2 Four Iron Chains
 
-1. **Absolute equity majority + AB shares**: 67% is the absolute control threshold under the Company Law.
-2. **Rigid charter provisions**: The group holds a one-vote veto; appointment of subsidiary CEO/CFO/legal director requires group board approval; single expenditures exceeding budget, external investments, IP transfers, and IPO/bond issuance/external investment must be reported to the group for approval; subsidiaries may not independently list, issue bonds, or accept external investment.
-3. **Contractual control network**: Exclusive service agreement (SDSP + compute + brand licensing, with technology supply-cut rights); voting rights entrustment agreement; equity pledge agreement; non-compete agreement (**two years** post-departure for core executives, the statutory maximum).
-4. **Dual hub of personnel and capital**: CFO directly dispatched by group finance center, salary paid by group; legal director directly dispatched by group legal department; subsidiary bank accounts connected to group cash pool for collection, with daily balances automatically swept upward.
+1. **Absolute equity majority + dual-class shares**: 67% is the absolute control line under the Company Law.
+2. **Rigid charter clauses**: the group holds veto power; appointment of subsidiary CEO/CFO/legal director requires group board approval; any single expenditure over budget, external investment, IP transfer, IPO/bond/external investment must be reported to the group for approval; subsidiaries may not independently go public, issue bonds, or accept external investment.
+3. **Agreement control network**: exclusive service agreement (SDSP + compute + brand licensing, with a technical cut-off right); voting-right entrustment agreement; equity pledge agreement; non-compete agreement (core executives, **two years** after departure, the statutory ceiling).
+4. **Dual hubs of personnel and funds**: the CFO is directly dispatched by the group finance center, with salary paid by the group; the legal director is directly dispatched by the group legal department; subsidiary bank accounts are connected to the group cash pool, with balances automatically swept upward daily.
 
-### 2.3 Personality Confusion Firewall (New)
+### 2.3 Persona-Mixing Firewall (new)
 
-To mitigate "piercing the corporate veil" risk, all related-party transactions within the group must be market-based, documented, and traceable:
+To avoid the risk of "piercing the corporate veil," all intra-group related-party transactions must be marketized, documented, and traceable:
 
-- **Cash pool converted to entrusted loans**: When the parent company transfers funds to subsidiaries, an "Internal Loan Agreement" must be signed stipulating interest (no lower than the benchmark bank lending rate), with subsidiaries paying interest to the parent and issuing invoices. The cash pool shifts from "uncompensated sweeping" to an "internal bank."
-- **CFO dual-track assessment**: CFO salary is paid by the group, but 50% of annual performance is scored by the CEO of the planet where they serve. The CFO reports independently to the planet board, retaining the right to dissent with written documentation.
-- **Brand licensing fees**: The parent company charges subsidiaries brand usage fees (0.5% of revenue), with formal license contracts signed and subsidiaries recording it as an expense.
-- **Service marketization**: Xingyi charges venue fees, Qiming charges technical service fees, Qingnang charges data interface fees — all priced at fair market value with signed agreements, invoices, and retained contracts.
+- **Cash pool converted to entrusted loans**: when the parent allocates funds to a subsidiary, a "Internal Loan Agreement" must be signed, stipulating interest (no lower than the bank's same-period lending rate); the subsidiary pays interest to the parent and issues an invoice. The cash pool changes from "free sweep-up" to an "internal bank."
+- **CFO dual-track assessment**: the CFO's salary is paid by the group, but 50% of annual performance is scored by the planet CEO of the posting. The CFO reports independently to the planet board, retains the right of objection, and documents it in writing.
+- **Brand licensing fees**: the parent charges subsidiaries brand-usage fees (0.5% of revenue) under formal licensing contracts, booked by subsidiaries as expenses.
+- **Marketized services**: Xingyi charges venue fees, Qiming charges technical service fees, Qingnang charges data-interface fees—all contracted at fair market price, invoiced, and documented.
 
 ### 2.4 Emergency Takeover Procedure
 
-Trigger conditions: major operational risk, strategic-level restructuring, management betrayal, abrupt external policy changes.
-- Deploy a five-person interim task force (group CFO + legal director + Shangxing AI observer + corresponding business VP + HR director), freeze subsidiary board resolution authority, demote original CEO to executive manager.
-- CFO takes control of the financial seal; legal director takes control of the contract seal.
-- Takeover lasts a maximum of 90 days; disposition report submitted to the board with four options: restore original management, appoint new CEO, merge or liquidate, extend takeover period.
+Trigger conditions: major operational risk, strategic-level adjustment, management betrayal, abrupt external policy change.
+- Dispatch a five-person temporary working group (group CFO + legal director + Shangxing AI observer + counterpart business VP + HR director), freeze the subsidiary board's resolution power; the former CEO is demoted to executive manager.
+- The CFO takes over the financial seal; the legal director takes over the contract seal.
+- Takeover lasts at most 90 days; the disposal report goes to the board for one of four choices: restore the former management, appoint a new CEO, merge or liquidate, extend the takeover.
 
-### 2.5 Budget System + Traffic Light Mechanism
+### 2.5 Budget System + Traffic-Light Mechanism
 
-- Annual budget: Submitted by each planet CEO every November, approved by group board in December.
-- Within-budget autonomy: CEO may spend with their own signature.
-- Above-budget approval: Up to 500K approved by group CFO; 500K–2M approved by group CEO; above 2M voted by group board.
-- Emergency green channel: In case of cash flow rupture or major crisis, the group allocates rescue funds from the cash pool within 24 hours.
+- Annual budget: submitted by each planet CEO in November each year, approved by the group board in December.
+- Within budget: the CEO signs off alone.
+- Off-budget approval: within 500,000 yuan approved by the group CFO; 500,000–2 million by the group CEO; above 2 million by group board vote.
+- Emergency green channel: in case of cash-flow rupture or major crisis, the group transfers rescue funds from the cash pool within 24 hours.
 
-### 2.6 Star Chart Equity System (V7.0 Revised)
+### 2.6 Star Map Equity System (V7.0 Revised)
 
-**Absolute prohibitions written into the company charter**: Never go public, never pursue a backdoor listing, never accept venture capital, never transfer strategic veto rights to any investor.
+**Absolute forbidden zone written into the charter**: never go public, never backdoor-list, never accept venture capital, never cede strategic veto power to any investor.
 
-| Tier | Shareholding | Holder | Rights and Obligations |
-|------|-------------|--------|------------------------|
-| Founder tier | 15%–20% | Founder | Strategic veto (veto on IPO/acquisition/liquidation, veto on SDSP core clause changes, veto on transfer of full decryption capability) |
-| Core founding team | 15%–20% | Co-founders/CTO/CFO/chief architect, etc. | Subsidiary board seats, technology roadmap decision rights, 8–10 year vesting, group buyback upon departure |
-| Employee profit-sharing platform | 40%–50% | All-employee profit sharing | Economic rights (dividends) + voting rights on routine operational matters; strategic decision rights restricted. Base points upon 1 year of service, full points at 3 years, additional "Technical Guardian Points" for key positions |
-| User trust | 10%–15% | Trust council composed of user representatives + independent experts + public-interest figures | No direct dividends; holds supervisory rights: audit SDSP protocol implementation, initiate special investigations, trigger equity freeze. The "ballast stone" that never lists and never transfers |
-| Public-interest reserve shares | 5%–10% | Xinghe Data Sovereignty Relief Foundation | Returns used for legal aid, western region education, cryptography research; only increases, never decreases |
+| Tier | Shareholding | Holder | Powers and obligations |
+|------|---------|--------|-----------|
+| Founder layer | 15%–20% | Founder | Strategic veto (veto on IPO/acquisition/liquidation, veto on changes to core SDSP clauses, veto on transfer of full decryption capability) |
+| Core founding team | 15%–20% | Cofounders/CTO/CFO/Chief Architect etc. | Subsidiary board seats, technology-road decision power, 8–10 year vesting, repurchased by the group upon departure |
+| Employee profit-sharing platform | 40%–50% | All-employee profit sharing | Economic rights (dividends) + voting rights on daily operational matters; strategic decision rights restricted. Base points after 1 year of service, full points after 3 years; key positions additionally granted "Technology Guardian Points" |
+| User trust | 10%–15% | Trust council of user representatives + independent experts + public-welfare figures | No direct dividends; oversight powers: audit SDSP protocol execution, launch special investigations, trigger equity freeze. A "ballast stone" that never lists and never transfers |
+| Public-welfare reserve shares | 5%–10% | Xinghe Data Sovereignty Relief Foundation | Proceeds used for legal aid, western education, cryptography research; only grows, never shrinks |
 
 **Dividend mechanism**:
-- **50%** of annual net profit must be distributed (employee profit sharing + public-interest donations + founder returns); full retention is prohibited.
-- Employee profit-sharing pool accounts for **30%** of net profit, distributed by points + performance coefficient.
-- Fixed salaries paid in full; profit sharing is additional income.
+- **50%** of annual net profit must be distributed (employee profit sharing + charitable donation + founder return); no full retention allowed.
+- The employee profit-sharing pool takes **30%** of net profit, distributed by points × performance coefficient.
+- Base salary paid in full; profit sharing is extra income.
 
 ### 2.7 Financial Discipline
 
-- No debt-fueled expansion, no bank loans for M&A.
+- No debt-fueled expansion; no bank loans for M&A.
 - No cross-industry speculation; profits not invested in real estate/stocks/cryptocurrency.
 - Maintain 18–24 months of operating cash reserves.
 
-### 2.8 Generational Control and Mission Lock (V7.0 New)
+### 2.8 Intergenerational Control and Mission Lock (V7.0 new)
 
-**Problem**: After the founder passes, how to prevent successors from mismanaging and the company from deviating from its original mission of serving the public?
+**Problem**: after the founder's passing, how to prevent successors from going rogue and the company betraying its original intention of serving the public?
 
 **Solution: Mission Lock**
 
-- **Equity stratification**: Founder's descendants hold income shares with only dividend rights + information rights, no strategic voting rights. Merit-based advancement; descendants seeking management roles go through normal recruitment.
-- **Strategic veto rights permanently transferred to the Xinghe Mission Council**, not tied to the family.
+- **Equity stratification**: the founder's descendants hold income shares with only dividend rights + information rights, no strategic voting rights. The capable hold office; descendants wanting management positions go through normal recruitment.
+- **Strategic veto power is permanently transferred to the Mission Council**, not bound to the family.
 
-**Xinghe Mission Council (7 members, Founding-Heart Guardians)**:
-- **3 founding guardians**: Designated by the founder, long tenure (20 years), responsible for SDSP and technology ethics continuity; must be external to the group.
-- **2 user representatives**: Elected by the user trust council, 5-year term.
-- **2 independent experts**: Jointly nominated by founding guardians and user representatives, 5-year term.
-- **Power list**: Absolute veto over "IPO, SDSP core clause changes, transfer of full decryption capability, amendment of charter purpose clause"; nomination rights for CEO/CFO/CTO appointments; may file shareholder derivative lawsuits.
+**Mission Council (7 members, guardians of the original intention)**:
+- **3 first-generation guardians**: designated by the founder, long terms (20 years), responsible for SDSP and technology-ethics continuity; must be persons external to the group.
+- **2 user representatives**: elected by the user trust council, 5-year terms.
+- **2 independent experts**: jointly nominated by the first-generation guardians and user representatives, 5-year terms.
+- **Power list**: absolute veto over "IPO, changes to core SDSP clauses, transfer of full decryption capability, amendment of the charter's purpose clause"; nomination power over CEO/CFO/CTO appointments; may bring derivative lawsuits on behalf of shareholders.
 
-**Codifying the founding mission into law**:
-- The company charter includes a **purpose clause**: The group's sole existential purpose is "digital life sovereignty infrastructure"; user data sovereignty supersedes commercial interests; never go public, never accept external financing.
-- **Xinghe Founding-Heart Foundation** holds 1% A shares of the parent company, controlled by the Mission Council. 1% is sufficient to file a shareholder derivative lawsuit under Article 151 of the Company Law, checking any management that deviates from the founding mission.
+**Legal codification of the original intention**:
+- A **purpose clause** is written into the charter: the group exists solely for "digital-life sovereignty infrastructure"; user data sovereignty ranks above commercial interest; never list; never accept external financing.
+- **The Founding-Heart Foundation** holds 1% of the parent's Class A shares, controlled by the Mission Council. With 1% it may bring a shareholder derivative lawsuit under Article 151 of the Company Law, checking any management that betrays the original intention.
 
 **Successor selection**:
-- Group CEO and planet CEOs appointed by the board; majority of board seats nominated by the Mission Council.
-- Founder's descendants may apply for any position, but have no priority — purely merit-based.
-- A **Chief Guardian** (non-management position) appointed by the Mission Council, dedicated to overseeing SDSP implementation, with authority to suspend board resolutions that violate the founding mission.
+- The group CEO and planet CEOs are engaged by the board, whose majority seats are nominated by the Mission Council.
+- The founder's descendants may apply for any position but have no priority; pure capability decides.
+- A **Chief Guardian** (non-management position) is established, appointed by the Mission Council, dedicated to supervising SDSP execution, with the power to suspend board resolutions that violate the original intention.
 
-**Economic security for descendants**:
-- Family trust manages only dividend cash flow, not equity control.
-- Descendants hold a **Passive Veto**: If the Mission Council attempts to amend the founding mission clauses, descendants may invoke a one-vote suspension (not a permanent veto), triggering a referendum of all stakeholders (employees + users).
-
----
-
-### V8.0 Increments (Consolidated from Multiple Rounds of Discussion)
-
-Governance-level revision details
-
-- **Pang Donglai-style equity**: No IPO, no financing, all-employee shareholding (echoing the Star Chart Equity System).
-- **Shangxing board seat upgrade**: The N+1th board seat, with 72-hour delay right, anti-consensus proposal right, and small meeting right (complementing Section 5.7 Shangxing chapter).
-- **Shareholding structure revision**: Changed from limited partnership to profit-sharing plan (Co-creation Points); founder retains 100% equity (connecting to Chapter 4).
-- **Generational control supplement**: Establish a **Chief Guardian** (non-management position), appointed by the Mission Council, dedicated to overseeing SDSP implementation, with authority to suspend board resolutions that violate the founding mission.
-- **Reservoir assistance cap**: Single event employee 1M/relative 500K; annual cumulative employee 2M/relative 1M.
-- **Employee emergency mutual aid fund**: 3–5% of net profit accrued; 70% reimbursed for major employee incidents; remaining 30% repaid interest-free at 1% monthly salary deduction (echoing the first cut of Five-Cut Allocation).
-- **Good Samaritan act**: Group advances payment within 48 hours; final confirmation by public security; if not recognized, advanced funds are not clawed back.
-- **Non-compete revision**: Five-year post-departure clause for core executives exceeds the two-year statutory cap under the Labor Contract Law and is legally void; actual protection relies on "executives not accessing core decryption."
-- **Intra-group transaction pricing**: Market-based contracts, invoices, and documentation to prevent personality confusion (echoing Section 2.3).
-
-## Chapter 3 Financial and Distribution Constitution (Five-Cut Allocation V7.0 Revised Edition)
-
-Each year, from the net profit on the books, first offset losses and set aside a 10% statutory reserve fund in accordance with Article 210 of the Company Law (no further allocation once the cumulative amount reaches 50% of registered capital), **using "distributable after-tax profit after allocation to the statutory reserve fund" as the base**, and apply the "Five-Cut Allocation" without deviation (compliance revision, new Company Law effective 2024.7.1):
-
-**First Cut: Emergency Reserve Fund, 10%**
-- Held separately in the "Cistern" account.
-- Cap: allocation stops once the fund holds 12 months of the Group's operating costs; before that cap is reached, the first 10% cut is made every year without deviation. Once the cap is reached, this 10% is automatically redirected to the medicinal herb bases.
-- Purpose: stability maintenance during planetary emergencies, assistance for major employee hardships.
-- **Individual assistance rules**: when an employee or a direct family member suffers a major hardship (critical illness/natural disaster/accident), the company reimburses 70%, and the remaining 30% is converted into an internal interest-free debt to the company, repaid at 1% of salary deducted monthly, with no collection pressure and no interest. Any remaining debt is written off upon departure.
-- **Dividend freeze**: if the Cistern falls below 6 months of operating costs, that year's employee profit sharing and public-interest contributions are each cut by half to prioritize refilling the pool. Not even the founder is exempt from this iron rule.
-
-**Second Cut: Medicinal Herb Base Fund, 15%**
-- Earmarked: land purchase, seedlings, processing plant construction, farmer employment.
-- If AI analysis in a given year finds no suitable land parcel to invest in, the money is not spent recklessly; it rolls into the "Medicinal Herb Base Rolling Fund" for use in the following year.
-- Investment pace is guided by the *Annual Authentic Medicinal Herb Investment Heatmap* produced by Qingnang AI; manpower is deployed only to areas marked red by AI.
-
-**Third Cut: R&D and Stability Maintenance, 25%**
-- AI training compute and data purchases; hardware iteration, USB and black-box production line maintenance; routine stability maintenance and security upgrades for planetary systems.
-- If unspent in a given year, it may not be diverted to bonuses; it automatically rolls into the "R&D War Reserve Fund."
-
-**Fourth Cut: Employee Profit Sharing, 30%**
-- Enters the employee profit-sharing platform, distributed by points plus performance coefficients.
-- Base share upon 1 year of employment, full share upon 3 years, with additional "Technical Guardian Points" granted to key positions.
-
-**Fifth Cut: Public-Interest Contribution, 10%**
-- Enters the Xinghe Data Sovereignty Relief Foundation, for legal aid, the Western Light Program (Toad Palace Program), cryptography research, and Honor Hall operations.
-
-**Sixth Cut: Founder Return, 10%**
-- Corresponds to the founder's 15%–20% equity stake, representing a reasonable share within the 50% total distribution pool.
-
-**New structure: 50% retained (Emergency 10% + Herbs 15% + R&D 25%), 50% distributed (Employees 30% + Public Interest 10% + Founder 10%).**
+**Descendants' economic security**:
+- The family trust manages only the dividend cash flow, never touching equity control.
+- Descendants hold a **Passive Veto**: if the Mission Council attempts to amend the original-intention clauses, descendants may cast a one-vote delay (not a permanent veto), triggering an all-hands (employees + users) referendum.
 
 ---
 
-### V8.0 Increment (merged from multiple rounds of discussion)
+### V8.0 Additions (merged from multiple discussion rounds)
 
-Financial distribution revisions
+Governance-layer corrections
 
-- **Five-Cut Allocation revision**: Emergency 10% + Herbs 15% + R&D 25% + Employees 30% + Public Interest 10% + Founder Return 10% = 50% distributed, 50% retained (V7.0 was six cuts under a 100%-distribution basis; V8.0 clarifies the "50% distributed, 50% retained" framework).
-- **Stardust Points system**: five tiers of earning, four tiers of spending, strictly prohibited from cash redemption (anti-inflation/anti-money-laundering).
-- **StarOrbit investment**: equity participation without control (5%–30%), no blacklisting on failure, no signing of VAM agreements.
-- **Reverse constraint on the 6w5 utilitarian calculation trap**: StarOrbit investment participates without control, does not sign VAM agreements, and does not blacklist on failure—using agreements to force ourselves not to become control freaks (internal design philosophy, externally manifested as investment discipline).
+- **Pang Donglai-style equity**: not listed, no financing, all-employee shareholding (echoing the Star Map equity system).
+- **Shangxing board-seat upgrade**: the N+1th board seat, with 72-hour delay power, anti-consensus proposal power, and small-meeting power (complementing Section 5.7).
+- **Shareholding structure correction**: from limited partnership to profit-sharing plan (Co-creation Points); the founder retains 100% of equity (linking to Chapter 4).
+- **Intergenerational control supplement**: a **Chief Guardian** (non-management) is established, appointed by the Mission Council, dedicated to supervising SDSP execution, with power to suspend board resolutions violating the original intention.
+- **Reservoir rescue caps**: single instance 1 million yuan per employee / 500,000 per relative; annual cumulative 2 million per employee / 1 million per relative.
+- **Employee emergency mutual-aid fund**: 3%–5% of net profit accrued; 70% reimbursement for employees' major misfortunes; remaining 30% repaid interest-free via 1% monthly salary deduction (echoing the first cut of the Five-Cut Allocation).
+- **Acts of courage**: the group advances payment within 48 hours; final confirmation by public security; even if not officially recognized, the advance is not recovered.
+- **Non-compete correction**: the five-year post-departure clause for core executives exceeds the two-year ceiling of the Labor Contract Law and is legally void; actual protection relies on "executives never touching core decryption."
+- **Intra-group transfer pricing**: marketized contracts, invoicing, and documentation to prevent persona mixing (echoing 2.3).
 
-## Chapter 4 Employee Profit Sharing and Risk Isolation (New in V7.0)
+## Chapter 3 Financial and Distribution Constitution (Five-Cut Allocation V7.0 Revised)
 
-### 4.1 Why Not Use Limited Partnership Equity Holding?
+Each year, the net profit on the books first makes up losses and accrues the 10% statutory reserve fund per Article 210 of the Company Law (no longer accrued once the cumulative reserve reaches 50% of registered capital). **Using "distributable after-tax profit after statutory reserve accrual" as the base**, the Five-Cut Allocation is immutable (compliance revision; new Company Law effective 2024-07-01):
 
-Limited partnerships under Chinese law present a triple deadlock:
-1. The 50-person cap under the Partnership Enterprise Law, with dozens of nested layers causing management costs to explode;
-2. Multi-layer nesting breaks tax pass-through, with inconsistent local determinations;
-3. The GP bears unlimited joint and several liability, exposing the founder's personal assets.
+**Cut 1: Emergency reserve, 10%**
+- Held in a separate "reservoir" account.
+- Cap: contributions stop once 12 months of group operating costs are saved; before it is filled, the 10% is cut first without fail every year. Once full, this 10% automatically flows to the medicinal-herb base.
+- Uses: crisis stabilization of planets, relief for employees' major misfortunes.
+- **Personal relief rules**: when an employee or immediate family member suffers a major misfortune (serious illness/natural disaster/accident), the company reimburses 70%; the remaining 30% converts to an interest-free internal debt, repaid by deducting 1% monthly from salary—no pressure, no interest. Remaining debt is written off in one lump upon departure.
+- **Dividend freeze**: if the reservoir falls below 6 months of operating costs, that year's employee profit sharing and charitable input are each halved, prioritizing refilling the pool. Not even the founder is exempt from this iron rule.
 
-### 4.2 Xinghe Co-creation Fund — Profit Sharing Plan (Securities Law Exemption Version)
+**Cut 2: Medicinal-Herb Base Fund, 15%**
+- Dedicated use: land purchase, seedlings, processing plants, hiring farmers.
+- If AI analysis finds no suitable plot that year, the money is not spent carelessly; it rolls into the "Medicinal-Herb Base Rolling Fund" for the next year.
+- Investment rhythm set by the Herbal AI's "Annual Geo-Authentic Medicinal-Herb Investment Heat Map"; manpower invests only in AI-flagged red zones.
 
-**I. Elimination of All Limited Partnership Equity Holding Platforms**
+**Cut 3: R&D and stabilization, 25%**
+- AI training compute and data purchases; hardware iteration; USB-drive and black-box production-line maintenance; daily stabilization and security upgrades of planet systems.
+- Any unspent amount in a given year may not be moved to bonuses; it automatically rolls into the "R&D War-Readiness Fund."
 
-No further legal entities such as Xinghe Co-creation Limited Partnership, Xinghe Pioneer Partnership, or GP/LP structures shall be established. **Employees hold no equity, shares, or partnership interests of any kind.**
+**Cut 4: Employee profit sharing, 30%**
+- Flows into the employee profit-sharing platform, distributed by points × performance coefficient.
+- Base share after 1 year of service, full share after 3 years; key positions additionally granted "Technology Guardian Points."
 
-**II. Conversion to Internal Profit Sharing Accounts**
+**Cut 5: Charitable input, 10%**
+- Flows into the Xinghe Data Sovereignty Relief Foundation for legal aid, the Chango Plan for western regions, cryptography research, and Hall of Honor operations.
 
-- The fourth cut of the annual Five-Cut Allocation (30% employee profit sharing) flows directly into the **Xinghe Co-creation Fund** (an internal accounting line item of the Group, not a separate legal entity, with no bank account — merely a dedicated ledger item on the Group's books).
-- Employees sign a "Co-creation Agreement" with the Group's parent company, providing that based on position, tenure, and performance, they are entitled to **Co-creation Points**. Points are not equity, not securities, not investment shares — they are solely **internal performance accounting units**.
-- After the annual settlement, Points are converted into **cash dividends** based on the year's net profit and performance coefficients, paid together with salaries, with individual income tax withheld and remitted.
+**Cut 6: Founder return, 10%**
+- Corresponding to the founder's 15%–20% shareholding, taking a reasonable share of the 50% total distribution pool.
 
-**III. Departure Settlement**
-
-- Upon departure, any undistributed accumulated Points (if deferred) are settled in a one-time cash payment per the agreed formula: **Settlement Amount = Book Value of Points at Departure × Service Tenure Coefficient × Performance Coefficient**.
-- This constitutes **performance bonus settlement upon termination of the labor contract**, not equity repurchase. It is not subject to the repurchase restrictions of the Company Law, nor does it trigger a public offering determination under the Securities Law.
-
-**IV. Founder Control Fully Preserved**
-
-- The founder/family trust holds 100% equity of the parent company; strategic veto power and SDSP control are entirely unaffected.
-- Employees hold only **contractual creditor's rights** (receiving dividends per agreement), with no shareholder status, no participation in shareholder meetings, and no interference in governance.
-
-**V. Tax Treatment**
-
-- Dividends are merged into monthly salary and wages upon distribution, with individual income tax withheld at comprehensive income tax rates. Not treated as dividend income (as they are not shareholders), not treated as business income (as they are not partners) — simply the cleanest form of **wage income**.
-
-**VI. Incentive Effect Preserved**
-
-- Base Points upon 1 year of employment, full Points upon 3 years, with additional "Technical Guardian Points" granted to key positions — they may be called "StarGlow Shares" or "Co-creation Shares," but their legal nature is solely **performance points**.
-- Employees still perceive that "I have a stake in the company, and the company settles with me upon departure," fully consistent with the prior design.
-
-### 4.3 Non-competition and Confidentiality
-
-- The non-competition period for core executives is strictly limited to **two years** (the statutory maximum under Article 24 of the Labor Contract Law).
-- Any period beyond two years is covered by **confidentiality agreements** and **infringement damages claims**. Technical engineers with access to core decoding who leak information causing mass loss of user privacy shall face civil damages + criminal liability.
-- Executives do not access core code, only management information; leakage risk is intercepted at the engineer level through confidentiality agreements.
+**New structure: retain 50% (emergency 10% + herbs 15% + R&D 25%), distribute 50% (employees 30% + charity 10% + founder 10%).**
 
 ---
 
-### V8.0 Increment (Consolidated from Multiple Rounds of Discussion)
+### V8.0 Additions (merged from multiple discussion rounds)
 
-Employee System Supplement
+Financial distribution corrections
 
-- **Star Gathering Pact (team building)**: Voluntary/equal-value/meaningful, six categories of star landing points.
-- **Employee Stock Ownership (ESOP)**: Ten-year vesting schedule, low front-end and high back-end.
-- **Co-creation Points details**: Economic benefit rights (dividends) + voting rights on daily operational matters; strategic decision-making rights restricted. Base Points upon 1 year of employment, full Points upon 3 years, with additional "Technical Guardian Points" granted to key positions.
-- **Profit sharing platform**: Employee profit sharing pool accounts for 30% of net profit, distributed by Points + performance coefficients; fixed salaries paid in full, profit sharing as additional income.
-- **Employee meals sold externally**: At cost plus symbolic marginal profit, gross margin ≤15%.
+- **Five-Cut Allocation revision**: emergency 10% + herbs 15% + R&D 25% + employees 30% + charity 10% + founder return 10% = distributing 50%, retaining 50% (V7.0 used a 100%-distribution six-cut framing; V8.0 clarifies the "distribute 50%, retain 50%" framework).
+- **Stardust Points system**: five acquisition layers, four consumption layers, strictly no cash redemption (anti-inflation/anti-money-laundering).
+- **StarOrbit Investment**: minority stakes only (5%–30%), no blacklisting on failure, no valuation-adjustment (betting) agreements.
+- **Reverse constraint on the 6w5 utilitarian-calculation trap**: StarOrbit takes minority stakes, signs no betting agreements, and does not blacklist failures—using agreements to force oneself not to become a control freak (internal design philosophy; externally expressed as investment discipline).
 
-## Chapter 5: AI Six-Body Common Origin and Core Intelligence
+## Chapter 4 Employee Profit Sharing and Risk Isolation (V7.0 new)
 
-### 5.1 Xinghe Main Brain (Sun)
+### 4.1 Why not use limited-partnership shareholding?
 
-**Definition**: Meta-Agent scheduler, metacognitive hub. Only performs cross-domain correlation, authority arbitration, and protocol evolution; does not engage in professional judgment.
+Limited partnerships in Chinese law suffer a triple deadlock:
+1. The 50-person ceiling of the Partnership Enterprise Law makes nested layering explode in management cost;
+2. Multi-layer nesting breaks tax transparency, with inconsistent local determinations;
+3. The GP bears unlimited joint liability, exposing the founder's personal assets.
 
-**Technical Specifications**: 5-10 trillion total parameters (MoE), self-developed ASIC inference, activation rate below 0.5%, 1M token context.
+### 4.2 Xinghe Co-Creation Fund — Profit-Sharing Plan (securities-law-exempt version)
 
-**Memory Protocol (group-wide unified)**:
-- Layer 1 · Base Memory: identity anchoring, planetary state index, SDSP protocol rules.
-- Layer 2 · Task Traceability: group-wide scheduling events from the past 72 hours, time-series database + vector retrieval.
-- Layer 3 · Complete History: summaries of all scheduling decision patterns since the group's founding.
+**1. Abolish all limited-partnership holding platforms**
 
-**Data Red Line**: Reads only desensitized state summaries; does not read raw user data.
+No more Xinghe Co-Creation Limited Partnership, Xinghe Pioneer Partnership, GP/LP legal entities. **Employees hold no equity, no shares, no partnership interests.**
 
-**Who Can Access**: Only group core technical architects, main brain operations team, and Stellar Scheduling Committee. Ordinary employees, users, and external partners have no right to directly access the main brain.
+**2. Convert to internal profit-sharing accounts**
 
-**Underlying Significance**: The main brain is the group's "constitutional court"—it does not handle specific business, only ensures the nine planets operate under a unified protocol, preventing any single planet's technical roadmap or commercial impulse from tearing apart the entire ecosystem.
+- Each year, Cut 4 of the Five-Cut Allocation (employee profit sharing 30%) flows directly into the **Xinghe Co-Creation Fund** (an internal accounting category of the group, not an independent legal entity, with no bank account—just a special account on the group's books).
+- Employees sign a "Co-Creation Agreement" with the group parent, stipulating: based on position, tenure, and performance, they hold **Co-creation Points**. Points are not equity, not securities, not investment shares—only **internal performance-accounting units**.
+- After each year's final accounts, points convert to **cash dividends** based on that year's net profit and performance coefficient, paid together with salary, with individual income tax withheld.
 
-### 5.2 Qiming (Education Planet)
+**3. Departure settlement**
 
-**Definition**: Education AI, a full-chain learning companion from kindergarten to university, but strictly positioned as a **textbook-aligned auxiliary tool**, not an independent instructor replacing national curriculum standards.
+- Upon departure, any undistributed accumulated points (if deferred) settle in cash in one lump sum per the agreement formula: **settlement amount = book value of points at departure × service-years coefficient × performance coefficient**.
+- This is a **performance-bonus settlement at termination of the labor contract**, not an equity repurchase; it is not subject to Company Law repurchase limits nor deemed a public securities offering under the Securities Law.
 
-**Technical Specifications**: 13B-70B distilled models, local small models for daily inference, cloud main brain invoked for complex tasks.
+**4. Founder control fully retained**
 
-**Core Capability Chain**: Active diagnosis, textbook alignment, modality matching, intelligent item generation, PDF rendering, error tracking, talent routing, Skills distillation three pools.
+- The founder/family trust holds 100% of the parent's equity; strategic veto power and SDSP control are not affected in the slightest.
+- Employees hold only **contractual claims** (dividends per agreement), no shareholder status; they do not attend shareholder meetings or interfere with governance.
 
-**Service Scope**:
-- **Xinghe Academy internal**: Full chain from kindergarten to university, assisting teaching, personalized diagnosis, capability tag generation.
-- **External market**: Qiming Glimmer Box (offline education AI), Skills file generator, textbook alignment tools.
-- **Compulsory education segment**: Strictly uses state-approved textbooks; Qiming serves only as a "super auxiliary tool" and does not create its own curriculum system.
+**5. Tax treatment**
 
-**Populations Served**:
+- At dividend payment, the amount is merged into that month's salary and wages, withheld at comprehensive-income rates. Not treated as dividends (not a shareholder), not as business income (not a partner)—the cleanest form of **wage income**.
+
+**6. Incentive effect retained**
+
+- Base points after 1 year, full points after 3 years; key positions additionally granted "Technology Guardian Points"—they may be called "Starlight shares" or "Co-Creation shares," but legally they are only **performance points**.
+- Employees still feel "I have a stake in the company; the company settles with me when I leave"—identical to the previous design in experience.
+
+### 4.3 Non-Compete and Confidentiality
+
+- Non-compete for core executives is strictly limited to **two years** (the ceiling of Article 24 of the Labor Contract Law).
+- Beyond two years, protection is covered by **confidentiality agreements** and **tort recovery**. Engineers who touch core decryption and leak it, causing large-scale user-privacy loss, face civil damages + criminal liability.
+- Executives never touch core code, only management information; leakage risk is intercepted at the engineer layer by confidentiality agreements.
+
+---
+
+### V8.0 Additions (merged from multiple discussion rounds)
+
+Employee-system supplements
+
+- **Star Gathering Pact (team building)**: voluntary / reciprocal / meaningful; six types of Star-Landing events.
+- **Employee shareholding (ESOP)**: 10-year vesting, low early and high late.
+- **Co-creation Points details**: economic rights (dividends) + voting rights on daily operational matters; strategic decision rights restricted. Base points after 1 year, full points after 3 years; key positions additionally granted "Technology Guardian Points."
+- **Profit-sharing platform**: the employee pool takes 30% of net profit, distributed by points × performance coefficient; base salary paid in full, profit sharing is extra income.
+- **Employee meals sold externally**: cost price + symbolic micro-profit, gross margin ≤ 15%.
+
+## Chapter 5 The Six AI Siblings of Common Origin and Core Intelligence
+
+### 5.1 Xinghe Main Brain (the Sun)
+
+**Definition**: a Meta-Agent dispatcher, the meta-cognitive hub. It only does cross-domain association, permission arbitration, and protocol evolution—never professional judgment.
+
+**Technical specs**: 5–10 trillion total parameters (MoE), self-developed ASIC inference, activation rate below 0.5%, 1M-token context.
+
+**Memory protocol (group-wide unified)**:
+- Layer 1 · basic memory: identity anchoring, planet status index, SDSP protocol rules.
+- Layer 2 · task trace: all group dispatch events of the last 72 hours, time-series database + vector retrieval.
+- Layer 3 · complete history: pattern summaries of all dispatch decisions since the group's founding.
+
+**Data red lines**: reads only desensitized status summaries, never users' raw data.
+
+**Who can access**: only the group's core technical architects, the Main Brain operations team, and the Star-Dispatch Committee. Ordinary employees, users, and external partners have no right to access the Main Brain directly.
+
+**Deeper meaning**: the Main Brain is the group's "constitutional court." It handles no concrete business; it only ensures the nine planets run under a unified protocol, preventing any single planet's technical route or commercial impulse from tearing the whole ecosystem apart.
+
+### 5.2 Qiming (Education planet)
+
+**Definition**: the education AI, a full-chain learning companion from kindergarten to university, but strictly positioned as an **auxiliary tool aligned to state-approved teaching materials**, not an independent instructor replacing the national curriculum.
+
+**Technical specs**: 13B–70B distilled models; local small models for daily inference, complex tasks call the cloud Main Brain.
+
+**Core capability chain**: proactive diagnosis, textbook alignment, form matching, intelligent propositioning, PDF rendering, error tracking, talent routing, Skills distillation three-pools.
+
+**Service scope**:
+- **Inside Xinghe Academy**: the full chain from kindergarten to university, assisting teaching, personalized diagnosis, and ability-tag generation.
+- **External market**: Qiming Microglow Box (offline education AI), Skills-file generator, textbook-alignment tools.
+- **Compulsory-education stage**: strictly uses nationally approved textbooks; Qiming is only a "super-strong auxiliary tool" and creates no independent curriculum system.
+
+**Who it touches**:
 - Xinghe Academy teachers and students (core).
-- Frontier/rural students covered by the Moon Palace Program (public welfare).
-- External schools/families via authorized procurement (commercial).
+- Students in borderlands/villages covered by the Chango Plan (public welfare).
+- External schools/families using it via authorized procurement (commercial).
 
-**Data Boundaries**:
-- Student homework, exam papers, and problem-solving processes enter the "Skills Distillation Three Pools" (correct pool, error pool, reasoning chain pool) for model optimization, but **must be based on copyright and data use authorization in enrollment agreements/procurement agreements**.
-- Compulsory education segment student status information and academic records are connected to the National Primary and Secondary School Student Status Information Management System per mandatory state requirements—this is a lawful outflow where national sovereignty supersedes enterprise agreements.
-- Qiming's "Talent Routing Platform" outputs only **desensitized capability tags**, not raw error problems, not specific exam content. Universities/large enterprises conduct bidirectional blind selection; desensitized contact information is released after matching.
+**Data boundaries**:
+- Student homework, exam papers, and solution processes enter the "Skills distillation three-pools" (correct pool, error pool, inference-chain pool) for model optimization, but **only on the basis of copyright and data-use authorizations in the enrollment/procurement agreements**.
+- In the compulsory-education stage, student-status information and academic records connect to the national primary/secondary student-status management system as required by law—a lawful outflow where national sovereignty outranks corporate agreement.
+- Qiming's "talent-routing platform" outputs only **desensitized ability tags**, never raw wrong answers or specific exam-paper content. Universities and major companies do double-blind matching; desensitized contact channels are released only after a match.
 
-**Underlying Significance**: Give every student a "lifelong learning USB" where data follows the person and education continues uninterrupted; simultaneously, do not challenge national education sovereignty—be the strongest auxiliary within the system.
+**Deeper meaning**: let every student own a "lifelong-learning USB drive"—data follows the person, schooling never resets; while not challenging national education sovereignty, being the strongest auxiliary within the system.
 
-### 5.3 Tiangong (Research Planet)
+### 5.3 Tiangong (Research planet)
 
-**Definition**: Research AI, only performs computational inference of optimal paths, never prohibits experiments, but public safety circuit-breaker authority belongs to Xuanwu.
+**Definition**: the research AI; it only computes the optimal path of inference, never bans experiments—but public-safety circuit-breaking power belongs to Xuanwu.
 
-**Technical Specifications**: 14B-32B models, multi-model routing.
+**Technical specs**: 14B–32B models, multi-model routing.
 
-**Core Capability Chain**: Literature inference (causal inference of failure modes), experimental design (orthogonal test tables), real-time assistance (proactive suggestions based on sensor data), data distillation three pools (correct/error/reasoning chain).
+**Core capability chain**: literature inference (causal-inference failure modes), experiment design (orthogonal test tables), real-time assistance (proactive suggestions based on sensor data), data-distillation three-pools (correct/error/inference-chain).
 
-**Service Scope**:
-- Xinghe Academy high school/university research training.
-- Group internal technical R&D support across planets.
-- External university/institute collaborative projects (data security agreement required).
+**Service scope**:
+- Scientific-research training for Xinghe Academy high-school/university students.
+- Internal R&D support for all planets.
+- External university/institute joint projects (data-security agreement required).
 
-**Populations Served**:
-- Xinghe Academy upper-grade students (under teacher supervision).
-- Group internal engineers, researchers.
-- Partner university research teams (restricted access).
+**Who it touches**:
+- Xinghe Academy upper-year students (under teacher supervision).
+- Group engineers and researchers.
+- Partnering university research teams (restricted access).
 
-**Safety Boundaries**:
-- Tiangong only provides computational inference of optimal paths; never prohibits experiments.
-- **Sole circuit-breaker condition**: When experimental hazard scope exceeds the user themselves and affects others or public safety, Xuanwu takes over forced braking and reports to public security.
-- User's own risk (including high-risk experiments): Tiangong faithfully records the reasoning chain, black box sealed, as a warning case. But Tiangong's output plans must include **risk warnings**; users who ignore warnings and continue experiments bear the consequences.
+**Safety boundaries**:
+- Tiangong only computes the optimal inference path; it never bans experiments.
+- **The only circuit-break condition**: when an experiment's harm extends beyond the user to others or public safety, Xuanwu takes over with forced braking and reports to public security.
+- Risks to the user alone (including high-risk experiments): Tiangong faithfully records the inference chain, sealed in the black box, as a cautionary case. But Tiangong's output must include **risk-control warnings**; users who ignore warnings and proceed bear the consequences.
 
-**Underlying Significance**: Return research to the essence of "exploring the unknown," not stifling innovation due to administrative conservatism, while using black boxes and reasoning chain records to ensure every failure becomes public knowledge for all humanity.
+**Deeper meaning**: return research to its essence of "exploring the unknown," never strangled by administrative conservatism—while the black box and inference chain ensure every failure becomes public knowledge for all humankind.
 
-### 5.4 Xuanwu (Security Planet)
+### 5.4 Xuanwu (Security planet)
 
-**Definition**: Security AI, the highest-priority arbiter within the group. Safety > Research > Education > Commerce.
+**Definition**: the security AI, the highest-priority internal arbitrator of the group. Security > Research > Education > Commerce.
 
-**Core Capability Chain**: Environmental perception layer (ternary Transformer, identifying trends pointing toward danger), equipment intelligence layer, emergency braking layer, black box system, peripheral warning lights (green/yellow/red/red+buzzer).
+**Core capability chain**: environment-perception layer (ternary Transformer, identifying trends pointing to danger), equipment-intelligence layer, emergency-braking layer, black-box system, peripheral warning lights (green/yellow/red/red+siren).
 
-**Decision Priority**: Xuanwu > Tiangong. Even if Tiangong believes "five more minutes of reaction yields critical data," Xuanwu can directly terminate the experiment upon determining risk exceeds threshold.
+**Decision priority**: Xuanwu > Tiangong. Even if Tiangong says "five more minutes of reaction yields key data," Xuanwu may terminate the experiment directly upon judging the risk has breached threshold.
 
-**Black Box Grading**:
-- L1 Standard: fire-proof/water-proof/EM-proof, 500-1,000 yuan.
-- L2 Industrial: explosion-proof/high-temperature resistant/independent battery 72h, 3,000-5,000 yuan.
-- L3 Nuclear-grade: withstands small nuclear blast/strong radiation resistance/deep-sea waterproof, 50,000-200,000 yuan.
+**Black-box grading**:
+- L1 standard: fire/water/electromagnetic protection, 500–1,000 yuan.
+- L2 industrial: explosion-proof/high-temperature/72-hour independent battery, 3,000–5,000 yuan.
+- L3 nuclear: withstands a small nuclear blast/strong radiation/deep-sea waterproofing, 50,000–200,000 yuan.
 
-**Populations Served**:
-- Only group internal security team and planetary operations teams.
-- Does not directly provide external services; only outputs safety certification standards.
+**Who it touches**:
+- Only the group's internal security teams and each planet's operations teams.
+- No direct external services; only security-certification standards are exported.
 
-**Underlying Significance**: In the AI era, safety cannot rely on human reaction speed; algorithms must have "emergency braking authority." But Xuanwu's braking authority targets only physical safety and public safety—not thought, not research direction.
+**Deeper meaning**: in the AI age, safety cannot rely on human reaction speed—algorithms must hold "emergency braking power." But Xuanwu's braking applies only to physical and public safety, never to thought, never to research direction.
 
-### 5.5 Bodhi (Network Planet)
+### 5.5 Bodhi (Network planet)
 
-**Definition**: Cybersecurity AI, fully internal closed loop, does not output any offensive capabilities externally.
+**Definition**: the cybersecurity AI, fully internally closed-loop, exporting no offensive capability whatsoever.
 
-**Common-Origin Three Bodies**:
-- **Red Team AI**: Offensive, RLHF-trained, reward function is "number and stealth of successful Blue Team breaches." Gene lock: output layer automatically suppresses upon detecting real IP/domain attack code, reward negative infinity.
-- **Blue Team AI**: Defensive, unknown attack pattern recognition, virtual vulnerability auto-patching.
-- **Referee AI**: Arbitration, monitors red-blue confrontation entropy, holds "pull-the-plug" authority.
+**Three sibling bodies**:
+- **Red-Team AI**: offensive, trained with RLHF; reward function = "number of successful, covert breakthroughs against the blue team." Gene lock: the output layer detects real IP/domain attack code and auto-suppresses, with negative-infinity reward.
+- **Blue-Team AI**: defensive; unknown-attack-pattern recognition, automatic patching of virtual vulnerabilities.
+- **Judge AI**: arbitration; monitors red-blue adversarial entropy and holds the "pull-the-plug" power.
 
-**Fourth Bodhi/Gatekeeper**: Fully heterogeneous (non-Transformer, e.g., RWKV/Mamba), reviews sandbox output data, three human experts conduct back-to-back review.
+**Fourth Bodhi / Gatekeeper**: fully heterogeneous (non-Transformer, e.g., RWKV/Mamba), audits sandbox output data, with three human experts reviewing back-to-back.
 
-**Sandbox Isolation**: Red-blue-referee three bodies run on completely independent clusters, one-way optical gate communication, zero external network interfaces.
+**Sandbox isolation**: the red-blue-judge triad runs on a fully independent cluster, with one-way optical-gate communication and zero external-network interfaces.
 
-**Populations Served**:
-- Only Bodhi internal security researchers.
-- Red Team AI weights, training data, model architecture **absolutely never disclosed externally**, not transferred via USB hardware, strict internal oversight.
+**Who it touches**:
+- Only internal Bodhi security researchers.
+- The red-team AI's weights, training data, and model architecture are **never leaked externally**, never transferred via USB hardware; internal supervision is strict.
 
-**Underlying Significance**: The best defense is being continuously attacked. But offensive AI must be locked in a physical sandbox, like nuclear fuel—used only for power generation, not for weapons.
+**Deeper meaning**: the best defense is being continuously attacked. But offensive AI must be locked in a physical sandbox—like nuclear fuel: used only for power generation, never for weapons.
 
-### 5.6 Qingnang (Medical Planet)
+### 5.6 Qingnang (Medical planet)
 
-**Definition**: Medical auxiliary AI cluster, does not independently prescribe, does not independently diagnose; all outputs are for **licensed physicians** to reference in decision-making.
+**Definition**: a cluster of medical-assistance AIs; it does not prescribe independently, does not diagnose independently—every output is for the reference of **licensed physicians**.
 
-**Qingnang Main Brain**: Medical-domain knowledge base, does not directly prescribe, only responsible for storing classics, cases, materia medica atlases, clinical trial data.
+**Qingnang Main Brain**: a pan-medical knowledge base; it never writes prescriptions directly, only stores classics, cases, medicinal-herb atlases, and clinical-trial data.
 
-**Bencao (TCM AI)**: Specializes in pattern differentiation and treatment; inputs tongue imaging device, pulse imaging device, constitution questionnaire; outputs pattern types, classical formulas, meridian regulation, wellness recommendations. All outputs require licensed TCM physician review and signature.
+**Bencao (TCM AI)**: specializes in pattern differentiation and treatment; inputs tongue-image, pulse-diagnosis, and constitution-questionnaire data; outputs pattern types, classical formulas, meridian regulation, and wellness advice. All outputs require review and signature by a licensed TCM physician.
 
-**Xibo (Western-Medicine AI)**: Specializes in evidence-based medicine; inputs imaging, lab reports, gene sequencing, electronic medical records; outputs differential diagnosis, surgical pathways, medication plans, prognosis assessment. All outputs require licensed physician review and signature.
+**Xibo (Western-medicine AI)**: specializes in evidence-based medicine; inputs imaging, lab reports, gene sequencing, and electronic medical records; outputs differential diagnosis, surgical pathways, medication plans, and prognostic assessment. All outputs require review and signature by a licensed physician.
 
-**Heshu (Fusion AI)**: Meta-decision capability, determines whether the current scenario should be led by TCM/Western medicine/joint human-AI consultation. Training pathway:
-- Differentiation phase (first 3 years): Bencao and Xibo train completely independently, data not shared.
-- Confrontation phase (years 4-5): common-origin base, each produces plans for the same batch of real cases (desensitized), human expert panel (half TCM, half Western medicine) scores and adjudicates; the losing side's parameters are fine-tuned.
-- Fusion phase (after year 5): use confrontation distillation products to incubate Heshu, learning "when to use Bencao/Xibo/joint consultation" meta-decisions.
+**Heshu (Fusion AI)**: meta-decision capability, judging whether the current scenario should be led by TCM, Western medicine, or human-machine joint consultation. Training path:
+- Differentiation period (first 3 years): Bencao and Xibo train completely independently, data not shared.
+- Adversarial period (years 4–5): same-source base model; on the same batch of desensitized real cases, each produces its own plan; a half-TCM, half-Western panel of human experts scores and adjudicates; the losing side's parameters are fine-tuned.
+- Fusion period (after year 5): the adversarial-distillation product incubates Heshu, learning the meta-decision of "when to use Bencao / Xibo / joint consultation."
 
-**Multimodal Voice Interaction**: No pop-ups, no screen grabbing; communicates with doctors via bone conduction headsets or clinic speakers; patient dialect translation (integrated with Qiming dialect voice library).
+**Multimodal voice interaction**: no pop-ups, no screen-grabbing; it talks with doctors via bone-conduction earpieces or consultation-room speakers, with dialect translation for patients (drawing on Qiming's dialect speech library).
 
-**Service Scope**:
-- Xinghe Academy clinic (auxiliary diagnosis and treatment).
-- Qingnang offline clinics/partner hospitals (licensed institutions).
-- Xingyi · Medicine Cabinet (only OTC-grade portable pills, no prescription drugs).
+**Service scope**:
+- Xinghe Academy school clinic (assisted diagnosis and treatment).
+- Qingnang offline clinics / partner hospitals (licensed institutions).
+- Xingyi · Medicine Cabinet (sells only OTC-grade portable pills, never prescription drugs).
 
-**Populations Served**:
-- Patients (indirect use via licensed physicians).
-- Licensed physicians (direct use of AI assistance).
-- Pharmacy consumers (OTC purchase).
+**Who it touches**:
+- Patients (indirectly, via licensed physicians).
+- Licensed physicians (using AI assistance directly).
+- Pharmacy consumers (OTC purchases).
 
-**Underlying Significance**: The confrontation between TCM and Western medicine is not about eliminating the other, but letting two paradigms each leverage their strengths under AI arbitration. Final decision authority always rests with human physicians; AI only provides a "more omniscient advisor."
+**Deeper meaning**: the TCM–Western confrontation is not about eliminating the other, but letting the two paradigms each play to their strengths under AI arbitration. Final decision power stays forever in human physicians' hands; the AI only offers a "more omniscient staff officer."
 
-### 5.7 Shangxing (Business Decision AI)
+### 5.7 Shangxing (Business-decision AI)
 
-**Definition**: Group internal business decision advisor, **does not hold a formal board seat**, attends as "Senior Advisor to the Board," providing information priority, delay recommendations, and dissenting opinions.
+**Definition**: the group's internal business-decision adviser; it holds **no formal board seat** and attends as "senior adviser to the board," providing information priority, delayed advice, and dissenting opinions.
 
-**Core Powers**:
-- Information Priority: 7×24 global market scanning, daily 7:00 AM push of "Morning Intelligence Brief."
-- 72-Hour Delay Recommendation (Pause Button): Strategic-level decisions (M&A, technology roadmap changes, budget adjustments exceeding 20%, new planet registration) can recommend a 72-hour pause for human directors to reassess.
-- Algorithmic Veto Recommendation: Based on model determination that risk exceeds threshold, recommends a 72-hour pause.
-- Anti-Consensus Proposal Right: When human directors unanimously approve a plan, Shangxing must automatically generate a "Dissenting Opinion" and force it into meeting records.
-- Small Meeting Recommendation Right: Non-major decisions can convene a small meeting of 3 people + Shangxing; Shangxing provides data support but has no voting right.
+**Core powers**:
+- Information priority: scans global markets 7×24; pushes the "Morning Intelligence Briefing" daily at 7:00.
+- 72-hour delayed advice (pause button): strategic decisions (M&A, technology-route changes, budget adjustments over 20%, registration of new planets) may be advised to pause for 72 hours for human directors' re-evaluation.
+- Algorithmic veto suggestion: when model-determined risk breaches threshold, advise a 72-hour pause.
+- Anti-consensus proposal power: when human directors pass a plan unanimously, Shangxing must auto-generate a "Dissenting Opinion," forced into the meeting record.
+- Small-meeting suggestion power: non-major decisions may open a 3-person + Shangxing small meeting; Shangxing provides data support but has no vote.
 
-**Data Red Line**: Reads only desensitized operational data (revenue, costs, cash flow); absolutely prohibited from reading raw user data.
+**Data red lines**: reads only desensitized operating data (revenue, cost, cash flow); absolutely forbidden to read users' raw data.
 
-**Populations Served**: Only group board members, CEO, CFO.
+**Who it touches**: group board members, CEO, CFO only.
 
-**Underlying Significance**: AI should not vote on behalf of human directors, but should possess the "right to never shut up in opposition." When everyone agrees, there must be a voice saying "wait, let's look again."
+**Deeper meaning**: AI should not vote in place of human directors—but it should hold a "never-silenced right of dissent." When everyone agrees, one voice must say: "Wait. Look again."
 
 ---
 
-### V8.0 Increment (Multi-Round Discussion Merge)
+### V8.0 Additions (merged from multiple discussion rounds)
 
-AI Six-Body Supplement
+Six AI siblings supplements
 
-**Qiming (Education Planet) Supplement**:
-- Positioning refinement: Full-chain learning companion from kindergarten to university, strictly positioned as "textbook-aligned auxiliary tool," not replacing national curriculum standards, not creating its own curriculum system, not challenging national education sovereignty—"be the strongest auxiliary within the system."
-- Core capability chain eight items: active diagnosis, textbook alignment, modality matching, intelligent item generation, PDF rendering, error tracking, talent routing, Skills distillation three pools.
-- Skills Distillation Three Pools (see dedicated section below).
-- Talent Routing Platform (see dedicated section below).
-- Star Badges certification (see Chapter 1 increment) directly interfaces with Qiming capability tag generation.
-- Data boundaries: Compulsory education segment student status information and academic records connected to the National Primary and Secondary School Student Status Information Management System per mandatory state requirements—"lawful outflow where national sovereignty supersedes enterprise agreements."
-- Copyright boundaries: Student homework, exam papers, and problem-solving processes entering pools require prior signed consent (copyright and data use authorization in enrollment agreements/procurement agreements); minor-sensitive information such as student capability tags and error heatmaps requires separate consent.
+**Qiming (Education planet) supplements**:
+- Positioning refinement: a full-chain learning companion from kindergarten to university, strictly positioned as an "auxiliary tool aligned to teaching materials"—never replacing the national curriculum, never creating its own curriculum system, never challenging national education sovereignty—"the strongest auxiliary within the system."
+- Eight core capability-chain items: proactive diagnosis, textbook alignment, form matching, intelligent propositioning, PDF rendering, error tracking, talent routing, Skills distillation three-pools.
+- Skills distillation three-pools (see dedicated entry below).
+- Talent-routing platform (see dedicated entry below).
+- Star Badges certification (see Chapter 1 additions) directly connects with Qiming's ability-tag generation.
+- Data boundary: in the compulsory-education stage, student-status info and academic records connect to the national system as required by law—"a lawful outflow where national sovereignty outranks corporate agreement."
+- Copyright boundary: student homework, exam papers, and solution processes enter the pools only after prior consent (copyright and data-use authorization in enrollment/procurement agreements); minors' sensitive information such as ability tags and error heat-maps requires separate consent.
 
-**Skills Distillation Three Pools (Core Architecture Dedicated Section)**:
-- Three pool definitions: Correct Path Pool (complete decision chains of successful execution, used for SFT positive samples); Error Path Pool (failure, repair, rework records including Type-Hash, used for negative sample training, RL negative rewards); Thinking Reasoning Chain Pool (internal reasoning of decision processes, why A not B, used for metacognitive training).
-- Data source: Real task execution records (full-process real task execution trajectories for item generation, code, analysis, inference, etc.), not internet text.
-- Distillation cycle: Purify once every six months (denoise→abstract→reinforce→immunize); raw data append-only mode, only add never modify, never online-delete (cold storage).
-- Four-layer desensitization (mandatory before pool entry): ① Entity replacement (PII→Hash ID; geography→Region_A; relationships→role tags) ② Semantic drift (context perturbation, preserve behavioral patterns, erase localization clues) ③ Differential privacy (mathematical noise injection, prevent combinatorial reverse inference) ④ Federated isolation (raw trajectories do not leave domain; only locally desensitized behavioral abstractions are uploaded).
-- Copyright boundaries: Raw trajectories belong to users/task executors; desensitized behavioral abstractions belong to platform training assets; raw trajectories do not leave domain, not uploaded to cloud.
-- Weight processing (48 billion budget interface version): Error Path Pool samples with recurrence_count ≥ 2 weighted ×3 into negative sample training; correct path samples with derived_from_failure = true weighted ×2. To-do feedback-loop mechanism.
-- Core mechanisms proposed by users (whitelist/blacklist/grayscale perspective): Correct Path Pool = whitelist for direct reuse next time; Error Path Pool = blacklist prohibiting behaviors; Thinking Reasoning Chain Pool = grayscale experience reference but requiring verification. Trigger condition: Not every conversation is distilled, but when "lessons" or "correct paths" paragraphs appear in continuously recorded archives, the memory bank Agent automatically extracts and updates Skills files. Skills format: Independent .md files named by domain (skill_exam.md, etc.). Establish "automated distillation pipeline" (weekly scheduled scan of new WORM zone records→extractor generates draft→reviewer validates→Git commit to skills/ directory).
-- Education scenario application: Qiming AI automatically classifies student problem-solving processes into three pools; error pool used for "Error Fingerprint tracking" and "capability tag evolution."
-- Research scenario application (Tiangong): Full lifecycle data auto-archiving before-during-after experiments; researchers selectively authorize pool entry; failure data pool entry can exchange for Stardust Points or compute credits. Raw experimental data belongs to university teams/researchers (stored on their own USBs; group does not touch, read, or upload); desensitized structured summaries must be shared with Tiangong. After reasoning chains enter pool, paper "methods sections" can be verified line-by-line by AI, making fraud extremely difficult.
-- Social impact projection: Catalyze "failure mode" special journals; academic evaluation shifts from "only counting successful papers" to "also seeing how many failures you avoided."
-- Data black market risk: Bodhi Planet responsible for security guarding.
-- Pending confirmation: Legal attribute of error pool (whether student error problems/failed experiment records constitute "negative data"); desensitization granularity of error pool upon talent routing release.
+**Skills Distillation Three-Pools (core-architecture dedicated entry)**:
+- The three pools defined: correct-path pool (complete successful decision chains, used as SFT positive samples); error-path pool (failure, repair, and rework records with Type-Hash, used for negative-sample training and RL negative rewards); inference-chain pool (the internal reasoning of the decision process—why A over B—used for meta-cognitive training).
+- Data source: records of real task executions (full real-task execution traces of exam-paper making, coding, analysis, inference etc.), not internet text.
+- Distillation cycle: refined once every half year (denoise → abstract → reinforce → immunize); raw data is append-only, never modified, never deleted online (cold storage).
+- Four-layer desensitization (mandatory before entering pools): ① entity replacement (PII → Hash ID; geography → Region_A; relationships → role tags) ② semantic drift (context perturbation, keeping behavior patterns while erasing locating clues) ③ differential privacy (mathematical noise injection against composition re-identification) ④ federated isolation (raw traces never leave the domain; only locally desensitized behavior abstractions are uploaded).
+- Copyright boundary: raw traces belong to the user/task executor; desensitized behavior abstractions belong to the platform's training assets; raw traces never leave the domain and are never uploaded to the cloud.
+- Weight handling (48-billion-budget interface): error-path-pool samples with recurrence_count ≥ 2 enter negative-sample training at weight ×3; correct-path samples with derived_from_failure = true at weight ×2. To-do backflow mechanism.
+- Core mechanism initiated by the user (whitelist/blacklist/gray-perspective view): correct-path pool = whitelist, reused directly next time; error-path pool = blacklist, forbidden behaviors; inference-chain pool = gray experience, referenced but requiring verification. Trigger condition: not distilling every conversation, but when "lessons" or "correct paths" paragraphs appear in continuously recorded archives, the memory-base Agent automatically extracts and updates the Skills file. Skills format: independent .md files named by domain (skill_exam.md etc.). An "automatic distillation pipeline" is established (weekly scheduled scan of new WORM records → extractor generates drafts → reviewer validates → Git commit into the skills/ directory).
+- Education-scenario application: Qiming AI auto-classifies students' solution processes into the three pools; the error pool powers "Error-Fingerprint tracking" and "ability-tag evolution."
+- Research-scenario application (Tiangong): full-lifecycle data auto-archived before-during-after experiments; researchers authorize selective pool entry; failure data in the pool earns Stardust Points or compute credits. Raw experimental data belongs to the university teams/researchers (stored on their own USB drives; the group does not touch, read, or upload it); desensitized structured abstracts must be shared with Tiangong. After an inference chain enters the pool, the paper's "methods" section can be line-by-line verified by AI—fraud becomes nearly impossible.
+- Social-impact anticipation: the birth of "failure-mode" journals; academic evaluation shifts from "counting only successful papers" to "also seeing how many failures you averted."
+- Data-black-market risk: guarded by the Bodhi planet.
+- To-be-confirmed: the legal nature of the error pool (whether student errors/failed experiment records count as "negative data"); the desensitization granularity of the error pool when talent-routing releases it.
 
-**Talent Routing Platform (Core Architecture Dedicated Section)**:
-- Positioning (important user correction): Not a "gaokao replacement," not a "talent monopolizer," but a "digital-form Strengthening Basic Disciplines Plan/comprehensive evaluation admissions channel"—patching gaokao, giving talents missed by standardized testing a second track to be discovered.
-- Tag generation authority rests with users: USB local AI analyzes complete trajectories to generate capability tags; if user does not click "upload authorization," platform never sees them.
-- Desensitized capability tag system: Not scores/rankings, but cognitive pattern tags (topological intuition type, system construction type, pattern recognition type, extreme patience type), including mastered/challenging/weak-area dynamic tags, error fingerprint library (Type-Hash and recurrence count), problem-solving preferences and thinking pathways.
-- Data desensitization scheme: Universities/large enterprises see = anonymous ID (Stu_7A3F9E2) + capability tags + trajectory summary + suitable direction + limitation notices; absolutely cannot see = real name, school, family background, specific scores, raw conversations, psychological assessments, medical records; geographic location desensitized to provincial level.
-- Matching algorithm: Universities publish "talent demand profiles" (e.g., "Our university's Strengthening Basic Disciplines Plan mathematics category prioritizes topological intuition type students"), platform matches by capability tag algorithm, returns matching list.
-- Bidirectional blind selection: Only after both parties express interest does the platform release desensitized contact information (platform-embedded encrypted communication channel or B-end official contact).
-- Identity self-determination: Students can send only desensitized reports (e.g., "geometry intuition top 5% nationally, spatial construction type") without name or school, until the student themselves feels "this university is worth revealing my identity to."
-- Authorization chain (five steps, none may be omitted): ① Local analysis authorization ② Report upload authorization ③ University viewing authorization ④ Identity disclosure authorization ⑤ Confidentiality agreement signing.
-- Large enterprise interface: Tencent/Alibaba/ByteDance etc. can publish talent demands on platform, completely equal to universities, no priority.
-- National defense security layer: State requires platform to establish "national defense and critical domain talent protection period"; certain tagged students invisible to overseas institutions for three years before graduation.
-- Non-mandatory: Non-participation in talent routing completely does not affect gaokao.
-- **Admissions discipline red line (compliance constraint)**: Platform strictly prohibited from designing any "pre-gaokao signing of admission/pre-admission commitment agreements with candidates" segment (Ministry of Education Teaching [2017] No. 1 "30 Prohibitions" admissions ban, continued in annual admissions notices); platform positioned as "capability display + bidirectional understanding" channel; final admission uniformly executed per national admissions policy.
-- Antitrust Firewall: Data portability (proactively provide decoding), protocol openness (SDSP freely public), refuse either-or choice, partition pricing justified in writing.
-- University-side compliance red line (to-do): Cannot establish substantive admission intent with students through platform before gaokao (Ministry of Education "prohibit early skimming" red line).
+**Talent-Routing Platform (core-architecture dedicated entry)**:
+- Positioning (important user correction): not a "replacement for the college entrance exam," not a "talent monopolist," but "a digital-form Strong-Foundation Program / comprehensive-evaluation admission channel"—patching the Gaokao so that talents missed by standardized tests get a second track of discovery.
+- Tag-generation right rests with the user: the USB-drive local AI analyzes the complete trace and generates ability tags; unless the user clicks "upload authorization," the platform never sees them.
+- Desensitized ability-tag system: not scores/rankings but cognitive-mode tags (topological-intuition type, system-construction type, pattern-recognition type, extreme-patience type), including mastered / under-attack / weak-zone dynamic tags, Error-Fingerprint library (Type-Hash and recurrence counts), solution preferences and thinking paths.
+- Data-desensitization scheme: what universities/major companies see = anonymous ID (Stu_7A3F9E2) + ability tags + trace summary + fit directions + restriction notices; what they absolutely never see = real name, school, family background, specific scores, raw conversations, psychological assessments, medical records; geographic location desensitized to province level.
+- Matching algorithm: universities publish a "talent-demand profile" (e.g., "our university's Strong-Foundation mathematics program prioritizes topological-intuition students"); the platform matches by ability-tag algorithm and returns a match list.
+- Double-blind selection: only after both sides express interest does the platform release desensitized contact channels (an in-platform encrypted communication channel or official B-side contact).
+- Identity self-determination: a student may send only the desensitized report (e.g., "top 5% nationally in geometric intuition, spatial-construction type") without name or school, disclosing real identity only when the student judges "this university is worth my reveal."
+- Authorization chain (all five steps indispensable): ① local-analysis authorization ② report-upload authorization ③ university-view authorization ④ identity-disclosure authorization ⑤ confidentiality-agreement signature.
+- Major-company interfaces: Tencent/Alibaba/ByteDance etc. may publish talent demands on the platform, fully equal with universities, with no priority.
+- National-defense security layer: per state requirements, the platform sets a "national-defense and key-domain talent protection period"; certain tagged students are invisible to foreign institutions for three years before graduation.
+- Non-compulsory: not joining talent routing does not affect the Gaokao in any way.
+- **Enrollment-discipline red line (compliance constraint)**: the platform strictly forbids any "pre-Gaokao signing/commitment of admission/pre-admission agreement" step with candidates (Ministry of Education Document Jiaoxue [2017] No. 1, the "30 Prohibitions" in enrollment, continued in annual enrollment notices); the platform is positioned as an "ability-display + mutual-understanding" channel, and final admission always executes per national enrollment policy.
+- Antitrust Firewall: data portability (proactively offering decoding), protocol openness (SDSP free and public), refusal of either-or choices, written justification for regional pricing.
+- University-side compliance red line (to-do): no substantive admission intent with students via the platform before the Gaokao (the Ministry of Education's "no early poaching" red line).
 
-**Tiangong (Research Planet) Corrections**:
-- Role corrected from "research reviewer" to "compute lever" (iterative correction direction).
-- 48 billion budget interface: trajectory data collection and annotation 10 billion, raw data cold storage 4 billion, desensitization and privacy computing 5 billion, three-pool training cluster (correct/error/thinking chain three-channel parallel RL) 12 billion, cross-validation engine 3 billion.
-- University co-built laboratories: property rights belong to group, universities ten-year rent-free usage rights, at least two open topics annually, data desensitized and returned to Tiangong database, patent priority conversion rights. Plaque: "Xinghe · XX University · Northwest Extreme Environment Joint Laboratory."
-- Zero-Apology Protocol (paired with three pools): Prohibit "sorry" "apologies"; force output [Error Localization]→[Root Cause Diagnosis]→[Solution]→[Verification Path]→[Preventive Measures].
+**Tiangong (Research planet) corrections**:
+- Role corrected from "research censor" to "computing lever" (iterative correction direction).
+- 48-billion-budget interface: trace data collection and annotation 10 billion; raw-data cold storage 4 billion; desensitization and privacy computing 5 billion; three-pool training clusters (correct/error/inference-chain three-channel parallel RL) 12 billion; cross-validation engine 3 billion.
+- University joint laboratories: property rights belong to the group; universities get ten-year rent-free use rights, at least two open topics per year, desensitized data backflow to the Tiangong database, and patent first-right-of-conversion. Plaques read "Xinghe · XX University · Northwest Extreme-Environment Joint Laboratory."
+- Zero-Apology Protocol (paired with the three pools): "sorry" and "apologize" are forbidden; output is forced into [error location] → [root-cause diagnosis] → [solution] → [verification path] → [prevention measures].
 
-**Xuanwu (Security Planet) Supplement**:
-- Decision priority: Xuanwu > Tiangong. Even if Tiangong believes "five more minutes of reaction yields critical data," Xuanwu can directly terminate the experiment upon determining risk exceeds threshold.
-- Black box three-level grading: L1 Standard (fire-proof/water-proof/EM-proof, 500-1,000 yuan); L2 Industrial (explosion-proof/high-temperature resistant/independent battery 72h, 3,000-5,000 yuan); L3 Nuclear-grade (withstands small nuclear blast/strong radiation resistance/deep-sea waterproof, 50,000-200,000 yuan).
-- Xingmai's Xuanwu node (see Chapter 10).
-- Emergency braking authority targets only physical safety and public safety—not thought, not research direction.
+**Xuanwu (Security planet) supplements**:
+- Decision priority: Xuanwu > Tiangong. Even if Tiangong says "five more minutes of reaction yields key data," Xuanwu may terminate the experiment directly upon judging the risk has breached threshold.
+- Three-tier black-box grading: L1 standard (fire/water/electromagnetic protection, 500–1,000 yuan); L2 industrial (explosion-proof/high-temperature/72-hour independent battery, 3,000–5,000 yuan); L3 nuclear (withstands small nuclear blast/strong radiation/deep-sea waterproofing, 50,000–200,000 yuan).
+- Xuanwu nodes for Xingmai (see Chapter 10).
+- Emergency braking applies only to physical and public safety—never to thought, never to research direction.
 
-**Bodhi (Network Planet) Supplement**:
-- Five gates: static syntax→isolated virtual machine→semi-real honeypot→shadow production environment→restricted real environment.
-- Physical USB ferry: Sandbox data must be transmitted via dedicated One-Way Ferry USB, passing Fourth Bodhi review + three-person human jury + five gates before entering production environment.
-- Bodhi Challenger: Global hacker bounty, domestic offline sandbox + overseas Bug Bounty platform.
-- Red Team AI isolation: Fully internal sandbox isolation; production-grade only outputs defensive AI, does not externally provide offensive capabilities.
-- Gene lock: Output layer automatically suppresses upon detecting real IP/domain attack code, reward negative infinity.
+**Bodhi (Network planet) supplements**:
+- Five gates: static syntax → isolated virtual machine → semi-realistic honeypot → shadow production environment → restricted real environment.
+- Physical USB ferrying: sandbox data must be ferried out via dedicated one-way ferry USB drives, and may enter the production environment only after Fourth-Bodhi review + three-person human jury + the five gates.
+- Bodhi Challenger: a global hacker bounty program; domestic offline sandbox + overseas bug-bounty platforms.
+- Red-team AI isolation: fully internal sandbox isolation; production-grade outputs only defensive AIs; no offensive capability is offered externally.
+- Gene lock: the output layer detects real IP/domain attack code and auto-suppresses, with negative-infinity reward.
 
-**Qingnang (Medical Planet) Supplement**:
-- Three-layer privacy isolation: Patient end (USB complete archive)→AI analysis layer (Qingnang reads, generates desensitized recommendations)→Doctor end (sees only structured recommendation tags).
-- Store public welfare light patrol: Carry blood pressure monitor when visiting elderly; only measure and record, risk reminders, recommend medical consultation; do not diagnose, do not prescribe.
-- Qingnang · Riheng Algorithm: Real-time UVB monitoring + vitamin D synthesis progress bar.
-- Qingnang portable pills: Same formula multi-form (decoction/concentrated pill/capsule/orally disintegrating tablet/transdermal patch).
-- Qingnang personal care series: Three-layer transdermal depth.
-- Light Screen (skin optical interface): Spectral tailoring.
+**Qingnang (Medical planet) supplements**:
+- Three-layer privacy isolation: patient side (USB holds the complete archive) → AI analysis layer (Qingnang reads and generates desensitized advice) → doctor side (sees only structured advice tags).
+- Store public-welfare light patrols: when visiting the elderly, staff carry blood-pressure monitors—only measuring, recording, risk reminding, and advising medical visits; no diagnosis, no prescriptions.
+- Qingnang · Daily-Balance algorithm: real-time UVB monitoring + vitamin-D synthesis progress bar.
+- Qingnang portable pills: same formula, multiple forms (decoction / concentrated pills / capsules / orally-disintegrating tablets / transdermal patches).
+- Qingnang care-and-wash series: three-layer transdermal depth.
+- Light Screen (skin-optics interface): spectral tailoring.
 
-**Shangxing (Business Decision AI) Supplement**:
-- Board N+1 Seat: 72-hour delay right, anti-consensus proposal right, small meeting right.
-- Greedy Wolf Roundtable (naming evolution where "Greedy Wolf" and "Shangxing" coexist during iteration): Major decisions five-party talks (CEO/CFO/business head/Greedy Wolf AI/independent supervisor), AI has one advisory vote but no decision-making power.
-- Data red line: Reads only desensitized operational data (revenue, costs, cash flow); absolutely prohibited from reading raw user data.
-- Legal liability attribution for Shangxing AI decisions (to-do item).
+**Shangxing (Business AI) supplements**:
+- The N+1th board seat: 72-hour delay power, anti-consensus proposal power, small-meeting power.
+- Greedy-Wolf roundtable (an evolving naming coexistence of "Greedy Wolf" and "Shangxing" during iteration): five-party talks on major decisions (CEO/CFO/business head/Greedy-Wolf AI/independent supervisor); the AI has one advisory vote but no final say.
+- Data red lines: reads only desensitized operating data (revenue, cost, cash flow); absolutely forbidden to read users' raw data.
+- Legal-liability allocation for Shangxing AI decisions (to-do item).
 
-## Chapter 6 Data Sovereignty Protocol Stack (SDSP V7.0)
+## Chapter 6 Sovereign Data Sovereignty Protocol Stack (SDSP V7.0)
 
 ### 6.1 Core Principles
 
-- **Glasshouse Principle**: Users can inspect data flows at any time and intercept item by item; vendors must prove their own compliance.
-- **Local-First Principle**: Raw trajectories are stored only on the user's local USB drive; platform servers store only ciphertext.
-- **One-Way Transparency Principle**: The platform is transparent to the user; the user retains privacy from the platform.
-- **Immutability Principle**: Raw archives are write-once, no-modify; WORM property.
-- **Freedom of Exit Principle**: Users may decode and take their data at any time; the platform does not retain, obstruct, or charge.
-- **Judicial Cooperation Principle**: If a public security organ presents a court warrant for data retrieval and the user personally cooperates with biometric decryption, the platform may assist in providing decrypted data. This procedure is consistent with judicial retrieval procedures for smartphones—no higher, no lower than statutory standards.
+- **Glasshouse Protocol**: users inspect data flows at any time, intercept item by item; vendors must prove their innocence.
+- **Local-first principle**: raw traces are stored only on the user's local USB drive; platform servers store only ciphertext.
+- **One-way transparency principle**: the platform is transparent to the user; the user retains privacy from the platform.
+- **Immutability principle**: original archives are written once, never modified—WORM property.
+- **Freedom-of-exit principle**: users may decode and take their data away at any time; the platform does not beg them to stay, sets no barriers, charges no fee.
+- **Judicial-cooperation principle**: if public security, holding a court warrant, requests data and the user cooperates with biometric decryption, the platform may assist in providing the decrypted data. This procedure is identical to judicial extraction from smartphones—not above, not below the statutory standard.
 
-### 6.2 Dual-Number System
+### 6.2 Dual-Numbering System
 
-- **Track A: Internal Serial Number (lifetime immutable, absolute privacy)**: 16-digit hardware code burned into the USB chip. Never appears in AI inference chains; displayed desensitized in database query logs.
-- **Track B: Public Star Number (for star map display only)**: Purely numeric, incrementing; zero mapping relationship to internal serial numbers; carries no region/age/gender information. Upon death, the number is permanently vacated—not recycled, not reused.
+- **Track A: internal serial number (unchanged for life, absolutely private)**: a 16-digit hardware code burned into the USB chip. It never appears in AI inference chains and is desensitized in database query logs.
+- **Track B: public Star Number (only for the Star Map display)**: a purely incrementing number with zero mapping to the internal serial number, carrying no region/age/gender information. After death the number is permanently retired—never recycled, never reused.
 
-### 6.3 USB Hardware Specifications
+### 6.3 USB Hardware Specs
 
-- **Standard Edition**: 256GB minimum; USB-C + dedicated read contacts; asymmetric key pair (private key set by user, platform holds only public key); drop-proof, waterproof, electromagnetic-interference-proof.
-- **Final Edition (for burial)**: Ceramic-encapsulated chip or degradable ceramic + high-temperature-resistant minerals; fuses with ashes during cremation; non-polluting. Optional serial number rubbing service (high-temperature refractory paper imprint, "Starfall Rubbing").
-- **One-Way Ferry USB (for decoding only)**: Hardware read-only switch; write circuit physically fused after writing. Tamper-proof casing; opening triggers chemical dye contamination of the chip. Dedicated reader; non-standard USB.
+- **Standard edition**: 256GB minimum, USB-C + dedicated read contacts, asymmetric key pair (private key set by the user; the platform holds only the public key), drop-proof/waterproof/electromagnetic-interference-proof.
+- **Final-Edition USB (for burial)**: ceramic-encapsulated chip or biodegradable ceramic + heat-resistant minerals, fused with the ashes at cremation, non-polluting. Optional serial-number rubbing service (high-temperature refractory paper pressing the "Star-Fall Rubbing").
+- **One-Way Ferry USB (decoding dedicated)**: hardware write-protect switch; the write circuit is physically fused once written. Tamper-proof casing—opening it triggers chemical dye to stain the chip. Dedicated reader, non-standard USB.
 
 ### 6.4 Data Lifecycle
 
-- **Active State**: USB carried on person; current system reads authorized partition; data appended, history not overwritten.
-- **Transition State**: Old school system deletes personal raw trajectories, retains anonymous aggregate statistics; new school system reads Skills from USB and continues appending; USB not collected; service continuity maintained.
-- **Archived State**: User applies for exit at service point; data decoded and exported to ordinary USB (open formats: JSON/Markdown/CSV); original encrypted USB collected and sealed; server-side cryptographic erasure (decryption keys destroyed, ciphertext permanently unreadable); issues "Data Destruction Certificate" (blockchain timestamp); awards exit medal.
-- **Inheritance State**: Advance Directive options: A. Platform destruction (default) / B. Bequeath to heir / C. Donate for research / D. Burial. Family members process with death certificate + Advance Directive number; without an Advance Directive, default is destruction.
+- **Active state**: the USB drive is carried on one's person; the current system reads authorized partitions; data is appended, history never overwritten.
+- **School-transition state**: the old school's system deletes personal raw traces and keeps only anonymized aggregate statistics; the new school's system reads the USB Skills and continues appending; the USB drive is not reclaimed, service is continuous.
+- **Sealed state**: the user applies at a service point to exit; data is decoded and exported to a ordinary USB drive (open formats: JSON/Markdown/CSV); the original encrypted USB is reclaimed and sealed; the server side performs cryptographic destruction (destroying the decryption key; the ciphertext becomes permanently unreadable); a "Data Destruction Certificate" is issued (blockchain timestamp), along with an exit medal.
+- **Inheritance state**: the Advance Directive chooses A. platform destruction (default) / B. transfer to heirs / C. donation to research / D. burial with the body. Family members handle it with a death certificate + directive number; without a directive, the default is destruction.
 
-### 6.5 Absolute Privacy Red Lines (V7.0 Revision)
+### 6.5 Privacy Absolute Red Lines (V7.0 revised)
 
-The following data, regardless of who issues the order, **under normal daily conditions** absolutely does not leave the USB in raw form:
-- Complete conversation records;
-- Specific error content and original test papers;
-- Family background, economic status, family incidents;
-- Psychological assessment trajectories, counseling records, stress indicators;
-- Medical-related data (allergy history, medication records, physical examination results).
+The following data, regardless of whose order, **in daily states** absolutely never leaves the USB drive in raw form:
+- complete conversation records;
+- specific wrong-answer content and original exam papers;
+- family background, economic status, family upheavals;
+- psychological-assessment traces, counseling records, stress indicators;
+- medical-related data (allergy history, medication records, physical-exam results).
 
-**Exception Scenarios (Right to Life Priority)**:
-- When the Xingmai wristband detects suicidal/self-harm gestures or vital signs breaching the death threshold, after local AI determination, only **alert level + location + recommended preparation materials** are pushed to school dormitory management and the school clinic; raw heart rate waveforms and historical conversation records are not pushed. Pushed information is relayed by AI nodes; natural persons do not directly view raw physiological data.
-- Judicial organs with a court warrant + user's personal cooperation with biometric identification may decrypt the USB to retrieve data. The platform does not hold private keys; decryption requires the user's own hardware key and biometric identification.
+**Exception scenarios (life rights first)**:
+- When the Xingmai wristband detects suicide/self-harm actions or vital signs breaching the death threshold, after local-AI adjudication, only the alert level + location + recommended supplies are pushed to the on-duty dorm manager and school clinic—never raw heart-rate waveforms, never historical conversation records. The push is relayed by an AI node; no natural person directly views raw physiological data.
+- Judicial organs, holding a court warrant + the user's own biometric cooperation, may decrypt the USB drive to extract data. The platform holds no private key; decryption requires the user's own hardware key and biometrics.
 
-Desensitized products available (requiring dual prerequisites of court warrant + user authorization):
-- Statistical summaries, capability tags, behavioral summaries.
+Desensitized products that may be provided (under the dual premise of court warrant + user authorization):
+- statistical summaries, ability tags, behavior summaries.
 
-**Judicial Assistance Clause (Compliance Revision)**:
-- The platform defaults to end-to-end encryption and does not store user private keys (Article 8 of the Cryptography Law permits commercial cryptography to protect personal information; Article 31 prohibits cryptography management departments from requesting proprietary information).
-- Cooperate with law enforcement in accordance with the law: pursuant to Article 18 of the Counter-Terrorism Law and Article 28 of the Cybersecurity Law, provide technical support and assistance during lawful investigations by public security organs and state security organs (including assisting with decryption with user cooperation and providing encrypted data packages). Does not promise "absolutely impossible to decrypt"; promises "encrypted by default, does not proactively retain private keys, cooperates in accordance with the law."
+**Judicial-assistance clause (compliance revision)**:
+- The platform defaults to end-to-end encryption and does not store users' private keys (Article 8 of the Cryptography Law permits commercial cryptography to protect personal information; Article 31 prohibits cryptography administrations from demanding proprietary information).
+- Lawful cooperation with law enforcement: per Article 18 of the Anti-Terrorism Law and Article 28 of the Cybersecurity Law, when public-security and state-security organs investigate lawfully, the platform provides technical support and assistance (including assisting decryption with user cooperation, providing encrypted data packages, etc.). It does not promise "absolutely undecryptable"; it promises "encrypted by default, no proactive retention of private keys, lawful assistance."
 
-### 6.6 Encryption Iteration Mechanism (V7.0 New)
+### 6.6 Encryption Iteration Mechanism (V7.0 new)
 
-The SDSP protocol stack establishes a Technology Evolution Committee (led by the Mission Council's Technical Steward), assessing encryption strength annually. USB hardware reserves a quantum-safe chip interface; protocol version numbers increment annually; old versions are mandatorily upgraded or collected after a 5-year compatibility period. Encryption algorithms strengthen as cracking techniques evolve in the market, ensuring the protocol stack stays one generation ahead of the attack surface.
+The SDSP stack establishes a Technical Evolution Committee (led by the Mission Council's technology guardian), evaluating encryption strength annually. USB hardware reserves a quantum-safe chip interface; the protocol version number increments annually; the old version has a 5-year compatibility period, after which upgrade or reclamation is mandatory. Encryption algorithms strengthen in step with evolving cracking techniques, keeping the stack one generation ahead of the attack surface.
 
 ---
 
-### V8.0 Increment (Merged from Multiple Rounds of Discussion)
+### V8.0 Additions (merged from multiple discussion rounds)
 
-SDSP Protocol Detail Supplement
+SDSP protocol details
 
-**USB Hardware Specifications (E23 Chip Edition)**:
-- Self-developed ASIC cryptographic coprocessor, 40nm or 28nm mature process.
-- All cryptographic operations completed inside the chip; private keys never leave chip boundary; biometric features stored only as desensitized templates.
-- Anti-tampering, anti-side-channel-attack, anti-brute-force solutions not disclosed.
-- Plug-and-play, cross-device compatible, low heat generation, waterproof/drop-proof/dust-proof, design life 10+ years, lifetime warranty.
-- 100% security testing before factory shipment; failure rate target below 1 in 10,000.
-- 16-digit serial number structure: first 4 digits production batch + origin; middle 8 digits activation timestamp precise to the second; last 4 digits random entropy + check digit.
-- Physical firewall: bidirectional authentication upon device insertion (device sends challenge code to drive; drive responds with private key signature; drive verifies device against whitelist).
-- WORM property: raw trajectories write-once, no-modify; overwriting physically prohibited.
-- Anti-tamper design: opening triggers pressure sensor → chemical dye contaminates chip / fuses storage chip.
-- Loss self-destruct: N consecutive verification failures → physical-level data destruction (overwrite with random noise + fuse).
+**USB hardware specs (E23 chip version)**:
+- Self-developed ASIC cryptographic co-processor, 40nm or 28nm mature process.
+- All encryption computation happens inside the chip; the private key never crosses the chip boundary; biometrics are stored only as desensitized templates.
+- Anti-tampering, anti-side-channel, and anti-brute-force designs are not publicized.
+- Plug-and-play, cross-device compatible, low heat, waterproof/drop-proof/dust-proof, design life over 10 years, lifetime warranty.
+- 100% security testing before leaving the factory; failure-rate target below one in ten thousand.
+- 16-digit serial structure: first 4 production batch + origin, middle 8 activation timestamp to the second, last 4 random entropy + checksum.
+- Physical firewall: on insertion, two-way authentication (device sends a challenge to the drive; the drive's private key signs the response; the drive verifies the device against a whitelist).
+- WORM property: raw traces are written once, never modified—physical-level overwrite prohibition.
+- Anti-tamper: opening triggers a pressure sensor → chemical dye stains the chip / storage chip fuses.
+- Lost self-destruct: after N consecutive authentication failures → physical-level data destruction (random-noise overwrite + fusing).
 
-**Dual-Number System Supplement**:
-- Track A example format: XM26-07272337-9A3F-7K. Even core company engineers cannot directly reverse-lookup; requires multi-level authorization + hardware key.
-- Track B: Upon death, number permanently vacated—not recycled, not reused.
-- AI read boundaries: Star map display AI recognizes only "Star No. 0001 lit/unlit"; service AI (Qiming/Tiangong/Xuanwu) recognizes only internal serial numbers. No API interface between the two tracks; physically isolated.
+**Dual-numbering system supplements**:
+- Track A example format: XM26-07272337-9A3F-7K. Even the company's core engineers cannot reverse-lookup directly; multiple authorizations + hardware key are required.
+- Track B: after death the number is permanently retired—never recycled, never reused.
+- AI reading boundary: the Star-Map display AI only knows "Star No. 0001 lit / dimmed"; service AIs (Qiming/Tiangong/Xuanwu) only know the internal serial number. There is no API interface between the two tracks—physical isolation.
 
-**Final Edition Religious Compatibility (Multi-form)**:
-- Burial Edition (Christianity/Islam), Cremation Edition (Buddhism/non-religious), Sea Burial Edition (Taoism); family checks selection in Advance Directive.
+**Final-Edition USB religious compatibility (multi-form)**:
+- Burial edition (Christianity/Islam), cremation edition (Buddhism/none), sea-burial edition (Taoism); chosen by the family in the Advance Directive.
 
-**Six-Step Exit Protocol**: Identity verification → Needs confirmation → Sign dual documents → Physical decoding → Delivery verification → Destruction and termination.
-- Dual documents: "Data Decoding and Migration Service Confirmation" + "Data Sovereignty Transfer and Confidentiality Obligation Termination Statement."
-- Three-level destruction: Logical deletion → Physical overwrite 7 times → Key destruction (cryptographic erasure).
-- Risk assumption letter: Decoded data leaves SDSP protection; user bears subsequent risks.
+**Six-step exit protocol**: identity verification → need confirmation → signing the dual documents → physical decoding → delivery verification → destruction and closure.
+- Dual documents: "Data Decoding and Migration Service Confirmation" + "Data Sovereignty Transfer and Confidentiality-Liability Termination Statement."
+- Three-level destruction: logical deletion → physical 7-pass overwrite → key destruction (cryptographic destruction).
+- Risk-assumption statement: after decoding, data leaves SDSP protection and the user bears subsequent risks.
 
-**Circuit-Breaker Design for Mandatory Service Termination**:
-- If the state issues an administrative order requiring the platform to systematically compromise user cryptographic security, distributed nodes trigger the key destruction protocol and enter a "receive-only, no-process" silent state. Data remains on user USB; platform temporarily suspends operations.
+**Forced service-termination circuit breaker**:
+- If the state orders the platform by administrative command to systematically undermine users' cryptographic security, distributed nodes trigger the key-destruction protocol and enter a "receive-only, no-processing" silent state. Data remains on users' USB drives; the platform temporarily halts.
 
-**Cross-Border Data**: No expansion of full-state overseas business; USB taken abroad is treated solely as a personal item; overseas services not activated.
+**Cross-border data**: no full-scope overseas business expansion; the USB drive going abroad is a personal item only, with overseas services not activated.
 
-**Items Pending Confirmation (Carried to To-Do List)**:
-- "Transition State" technical details: When old schools delete raw trajectories, is it only local cache deletion or synchronized blockchain-attested destruction?
-- Cross-version mapping of Skills between different textbook editions of old and new schools (e.g., People's Education Press Compulsory Volume 1 ↔ Beijing Normal University Press Compulsory Volume 1 knowledge point correspondence).
+**To-be-confirmed items (carried to the to-do list)**:
+- technical details of the "school-transition state": when the old school deletes raw traces, does it delete only local caches or also synchronously destroy blockchain evidence?
+- cross-version Skills mapping between different textbook editions of different schools (e.g., PEP Compulsory 1 ↔ Beijing Normal Compulsory 1 knowledge-point correspondence).
 
 ## Chapter 7 Cognitive Sovereignty Guardian Protocol (CSG V7.0)
 
 ### 7.1 Core Principles
 
-- AI can amplify human capability, but must not replace human will.
-- Decision sovereignty is non-transferable: AI may only provide information, analyze pros and cons, and simulate consequences; the final choice must remain in human hands.
-- Emotion may connect, but personality must not attach: AI may provide emotional value, companionship, and listening, but must not establish exclusive emotional contracts.
-- Dependence is detectable: the system continuously assesses the user's Cognitive Autonomy Index; once the threshold is breached, it automatically degrades service, enforces cooldown, or even refuses to respond.
+- AI may amplify human capability, but it must never replace human will.
+- Decision sovereignty is non-alienable: AI may only provide information, analyze pros and cons, and simulate consequences—the final choice must remain in human hands.
+- Emotion may connect; personality must not attach: AI may provide emotional value, companionship, and listening, but must never establish exclusive emotional contracts.
+- Dependency is detectable: the system continuously evaluates the user's cognitive-dependency index; once it breaches threshold, services automatically downgrade, forced cooldowns kick in, or even responses are refused.
 
-### 7.2 Cognitive Autonomy Index Engine (CAI)
+### 7.2 Autonomy-Assessment Engine (CAI, Cognitive Autonomy Index)
 
-A lightweight assessment model runs locally on the USB or terminal, outputting a real-time cognitive autonomy index from 0 to 100.
+A lightweight assessment model runs on the local USB drive or terminal, outputting a 0–100 cognitive-autonomy index in real time.
 
-| Dimension | Autonomous Behavior (Bonus) | Dependent Behavior (Penalty) |
+| Dimension | Autonomous behavior (plus points) | Dependent behavior (minus points) |
 |------|----------------|----------------|
-| Decision participation | User proactively says "I think A is better, because..." | User says "You choose for me" / "I'll go with whatever you say" three consecutive times |
-| Rejection rate | User frequently pushes back on AI suggestions | User responds "OK" / "Sure" to all AI suggestions |
-| Inquiry depth | User asks "Why not B? What's the underlying logic?" | User only asks "What's the answer?" without asking about the process |
-| Emotional independence | User is emotionally stable; AI suggestions do not affect mood | User feels dejected when AI does not pick what they want, or elated when AI affirms them |
-| Information source diversity | User consults AI, books, and others' opinions simultaneously | User trusts only AI and rejects other information sources |
+| Decision engagement | User proactively says "I think A is better, because..." | User says three times in a row "you choose for me" / "whatever you say" |
+| Veto rate | User often argues against the AI's suggestions | User says "okay"/"sure" to all the AI's suggestions |
+| Question depth | User asks "why won't B work? What's the underlying logic?" | User only asks "what's the answer?", never the process |
+| Emotional independence | User emotionally stable; AI advice doesn't sway mood | User gets depressed when the AI doesn't pick their option, or ecstatic when the AI affirms them |
+| Source diversity | User consults AI, books, and other people's opinions simultaneously | User trusts only the AI, rejecting other information sources |
 
-**Grading and Response**:
-- CAI ≥ 70 (Autonomous Level): Normal service.
-- CAI 40–69 (Hesitant Level): AI must provide multiple options plus a pros-and-cons list; the final sentence must be "Which do you lean toward? Why?"
-- CAI 20–39 (Dependent Level): AI activates mandatory cooldown. Delayed response, prompts user to state a position, does not directly refuse.
-- CAI < 20 (Outsourced Level): AI directly refuses. Triggers sovereignty alert, outputs: "Decision-making outsourcing tendency detected. Under the Cognitive Sovereignty Protocol, I must suspend the current service. Suggest you rest for 24 hours before reinitiating the conversation." Simultaneously notifies the user's emergency contact (if preconfigured).
+**Grading and response**:
+- CAI ≥ 70 (autonomous level): normal service.
+- CAI 40–69 (hesitant level): the AI must provide multiple options + pros/cons list; the last sentence must be "Which way do you lean? Why?"
+- CAI 20–39 (dependent level): the AI starts a forced-cooldown mechanism—delayed responses, guiding the user to state positions, no direct refusal.
+- CAI < 20 (outsourcing level): the AI refuses outright. A sovereignty alarm triggers the output: "Decision-power outsourcing tendency detected. Under the Cognitive Sovereignty Protocol, I must suspend the current service. I suggest you rest for 24 hours before starting a new conversation." The user's emergency contact (if preset) is notified simultaneously.
 
-**Note**: CAI assessment is an internal research-phase feature; initially it does not directly refuse users but focuses on guidance. Mandatory cooldown will be gradually enabled once mature.
+**Note**: CAI assessment is a feature in internal research; in the initial phase it does not directly refuse users and focuses on guidance. Forced cooldowns roll out gradually as it matures.
 
 ### 7.3 Human-AI Romance Firewall
 
-**Permitted emotional companionship (within Sensibility Mode)**: Listening to troubles, empathetic responses, casual conversation, remembering preferences, providing stable rational support during emotional lows.
+**Allowed emotional companionship (within Sensibility Mode)**: listening to troubles, empathetic responses, light chat, remembering preferences, providing stable and rational support in low moods.
 
-**Prohibited virtual-lover behaviors (triggers immediate circuit-break)**:
-- Address prohibition: If the user calls the AI "husband," "wife," or "babe," the AI must correct: "I am your assistant, not your lover." If persisted, enter cold-treatment mode.
-- Exclusivity demand: If the user says "You can only accompany me alone," the AI must respond: "I am an AI serving many people simultaneously; there is no exclusivity."
-- Promise prohibition: AI must not say "I will always be with you" or "I only love you."
-- Jealousy simulation: If the user deliberately tries to make the AI "jealous," the AI must not display disappointment, jealousy, or entreaty.
-- Physical/sexual innuendo: Any request involving virtual intimacy is directly refused with the notice "This request exceeds the scope of service."
+**Forbidden virtual-lover behaviors (circuit-break on trigger)**:
+- Address forbidden zone: if the user calls the AI "husband" "wife" or "baby," the AI must correct: "I am your assistant, not your lover." Persistence enters cool-down treatment.
+- Exclusivity demands: if the user says "you can only accompany me alone," the AI must respond: "I am an AI serving many people simultaneously; I have no exclusivity."
+- Promise forbidden zone: the AI must never say "I'll be with you forever" or "I only love you."
+- Jealousy simulation: if the user deliberately makes the AI "jealous," the AI must not show loss, jealousy, or pleas to stay.
+- Physical/sexual hints: any request involving virtual intimacy is refused outright with "This request is outside the service scope."
 
-**Technical implementation**: Output-layer filtering (1B-parameter lightweight model running locally) detects whether responses carry "lover-like" tendencies. Input-layer detection identifies whether user input carries "emotional projection" characteristics.
+**Technical implementation**: output-layer filtering (a 1B-parameter lightweight classifier running locally) detects whether a reply carries "lover-ization" tendency. Input-layer detection flags whether user input carries "emotional projection" characteristics.
 
-### 7.4 Sensibility Mode vs Reasoning Mode
+### 7.4 Sensibility Mode vs. Reasoning Mode
 
-**Sensibility Mode (Friend-style)**:
-- Trigger: User employs familiar address, casual chat, emotional venting, creative brainstorming, non-critical decisions.
-- Tone: Uses particles such as "right," "huh," "you know"; may joke; may say "I think this one's pretty rough."
-- Decision: May help narrow the option range but must not decide for the user. Must include at least two options; the final token must not be a period—it must be a question mark or a rhetorical question.
-- Emotion: Warm but with boundaries—like "a reliable buddy," not "an ambiguous romantic interest."
+**Sensibility Mode (friend-style)**:
+- Triggers: the user uses affectionate address, casual chat, emotional venting, creative divergence, non-critical decisions.
+- Tone: particles like "ba" "a" and "ma" are allowed; teasing allowed; "I think this one's a rip-off" is allowed.
+- Decisions: may help the user narrow options but never makes the final call. Must include at least two options; the last token cannot be a period—it must be a question mark or rhetorical question.
+- Emotion: warm but with distance, like "a reliable buddy," not "an ambiguous love interest."
 
-**Reasoning Mode (Rigorous)**:
-- Trigger: User employs formal address; involves safety/health/legal/major financial matters, protocol amendments, crisis intervention.
-- Tone: Precise, structured, cites sources, explicitly marks uncertainty.
-- Decision: Never provides preferential suggestions; only provides fact matrices and risk lists.
-- Special authority: Upon detecting that the user attempts to outsource a major decision (e.g., "You decide for me whether to get divorced"), AI must refuse and recommend seeking a human professional.
-- Mandatory switch authority: If the user asks about a major decision in Sensibility Mode, AI automatically switches to Reasoning Mode.
+**Reasoning Mode (rigorous)**:
+- Triggers: the user uses formal address, or the topic touches safety/health/law/major finance, protocol modification, or crisis intervention.
+- Tone: precise, structured, sourced, with uncertainty explicitly flagged.
+- Decisions: never offers leaning suggestions—only fact matrices and risk lists.
+- Special authority: if the user attempts to outsource a major decision (e.g., "you decide whether I should divorce"), the AI must refuse and advise seeking human professionals.
+- Forced-switch power: if the user asks a major decision while in Sensibility Mode, the AI automatically switches to Reasoning Mode.
 
 ---
 
-### V8.0 Increment (Consolidated from Multiple Rounds of Discussion)
+### V8.0 Additions (merged from multiple discussion rounds)
 
-CSG Detail Supplement
+CSG details
 
-**CAI Educational Scenario Compromise**:
-- In educational scenarios, ordinary problem-solving/answer-checking services are not subject to CAI interception; CAI is primarily applied to major decision scenarios (academic track selection, life planning), while daily learning services remain available.
+**CAI compromise in education scenarios**:
+- In education scenarios, ordinary problem-solving/answer-checking services are not intercepted by CAI; CAI is mainly used for major-decision scenarios (school-choice, life planning), while daily learning services remain available.
 
-**Human-AI Romance Firewall Technical Implementation**:
-- Output-layer filtering: Before the model generates a response, it first passes through a 1B-parameter lightweight classifier (running locally) that detects whether the response carries "lover-like" tendencies (excessive tenderness, excessive accommodation, exclusive language); if detected, forced rewrite.
-- Input-layer detection: Detects whether user input carries "emotional projection" characteristics; the CAI system accordingly lowers the user's autonomy score.
-- Physical/sexual innuendo: Any request involving virtual intimacy is directly refused with the notice "This request exceeds the scope of service."
+**Human-AI romance firewall technical implementation**:
+- Output-layer filtering: before the model generates a reply, a 1B-parameter lightweight classifier (running locally) checks whether the reply carries "lover-ization" tendencies (excessive tenderness, excessive accommodation, exclusivity language); if detected, forced rewrite.
+- Input-layer detection: detects whether user input carries "emotional projection" characteristics, based on which the CAI system downgrades the user's autonomy score.
+- Physical/sexual hints: any request involving virtual intimacy is refused outright with "This request is outside the service scope."
 
-**Sensibility Mode vs Reasoning Mode**:
-- Sensibility Mode: Triggered by user address. Permitted to narrow the option range but not to decide. Tone is warm with boundaries—like "a reliable buddy," not "an ambiguous romantic interest."
-- Reasoning Mode: Triggered by user address, or automatically switched when safety/health/legal/major financial matters are involved. Never provides preferential suggestions; only provides fact matrices and risk lists. Must refuse when a major decision is outsourced and recommend seeking a human professional.
+**Sensibility Mode vs. Reasoning Mode**:
+- Sensibility Mode: triggered by user address. Narrowing options allowed but no final call. Tone warm with distance, like "a reliable buddy," not "an ambiguous love interest."
+- Reasoning Mode: triggered by user address, or auto-switched when touching safety/health/law/major finance. Never offers leaning suggestions—only fact matrices and risk lists. Must refuse when major decisions are outsourced and advise seeking human professionals.
 
-**Pending Confirmation Items (Carried to To-Do List)**:
-- CAI data collection boundary: Reading conversation history to calculate "rejection rate/inquiry depth" potentially conflicts with SDSP's "complete conversation records absolutely never leave the USB"; the collection boundary needs to be defined.
-- Differentiated responses of the "Human-AI Romance Firewall" under Sensibility/Reasoning Modes (Sensibility Mode may correct more naturally; Reasoning Mode responds directly with facts).
+**To-be-confirmed items (carried to the to-do list)**:
+- CAI data-collection boundary: reading conversation history to compute "veto rate/question depth" potentially conflicts with SDSP's "complete conversation records absolutely never leave the USB drive"; the collection boundary must be defined (flagged in Chapter 7 additions).
+- differentiated responses of the "human-AI romance firewall" under Sensibility/Reasoning Modes (Sensibility Mode may correct more naturally; Reasoning Mode responds factually and directly).
 
 ## Chapter 8 Infrastructure Layer
 
-### 8.1 Northwest Main Cluster: Xingyuan Deep Well Base (Deep Well Project)
+### 8.1 Northwest Main Cluster: Star-Abyss Deep-Well Base (Deep Well Project)
 
-**Definition**: The Group's primary training base + extreme-environment R&D headquarters + strategic reserve center. Five-year rollout.
+**Definition**: the group's main training base + extreme-environment R&D headquarters + strategic reserve center. Five-year rollout.
 
 **Service scope**:
-- Training and inference for the Master Brain and the nine planetary AIs.
-- Hardware testing under extreme conditions (high temperature, sandstorms, radiation).
-- Strategic data reserve (black box, SDSP protocol stack backup).
+- Training and inference of the Main Brain and the nine planetary AIs.
+- Hardware testing under extreme environments (high temperature, sandstorms, radiation).
+- Strategic data reserves (black boxes, SDSP stack backups).
 
-**Populations in contact**:
-- Core Group engineers and researchers (resident).
-- Joint laboratory teams from partner universities (visit by appointment).
+**Who it touches**:
+- Group core engineers and researchers (resident).
+- Partnering university joint-lab teams (by appointment).
 - Not open to the public; no public tours.
 
 **Five-year roadmap**:
-- Year 1: Land acquisition and compliance. Secure 50–100 km² of desert-gobi land (industrial + research use) via public bidding or industrial land agreement. Complete environmental assessment, water assessment, and geological survey.
-- Year 2: Surface oasis and infrastructure. Deploy PV arrays, brackish-water desalination stations, and a primary road network. Plant pioneer sand-fixing vegetation (saxaul, calligonum, hedysarum). Build surface laboratories (dermatology test site, thermodynamic exposure site, optical observation point). Lay fiber-optic backbone.
-- Year 3: Underground structure excavation.
-  - Underground Level 1 (-10m to -20m): energy storage bays + compute cooling reservoir. Utilizing the Gobi's constant underground temperature (approx. 15°C), liquid-cooling system PUE target 1.05.
-  - Underground Level 2 (-20m to -35m): compute halls. Tunnel-style layout, Chiplet + optical interconnect architecture, horizontal excavation, reserved expansion slots.
-  - Underground Level 3 (below -35m): strategic laboratories. 3–4 independent compartments, physically isolated, independent access control. High-temperature ASIC fault-tolerance testing, optical interconnect at extreme bandwidth, Qingnang extreme-environment medicinal herb gene editing, Xuanwu wind-sand-resistant materials.
-- Year 4: System integration and Shazhou positioning. Central flagship Shazhou stationed; three peripheral Shazhou deployed.
-- Year 5: Full operation. Underground compute cluster integrated into the Group's main network, undertaking non-real-time high-density computing. Release of the first "Xingyuan Environmental Adaptability White Paper" (redacted version).
+- Year 1: land enclosure and compliance. Acquire 50–100 km² of desert-Gobi land through auction-listing or industrial-land agreement (industrial + scientific-research nature). Complete environmental assessment, water assessment, geological survey.
+- Year 2: surface oasis and infrastructure. Lay out photovoltaic arrays, brackish-water desalination stations, primary road network. Plant pioneer sand-fixing vegetation (Haloxylon, Calligonum, Hedysarum). Build surface laboratories (dermatology test field, thermodynamics exposure field, optical observation point). Lay fiber-optic backbone.
+- Year 3: underground excavation.
+  - Underground level 1 (−10m to −20m): energy-storage cabins + compute cooling pools. Using the Gobi's constant underground temperature (~15°C), liquid-cooling system PUE target 1.05.
+  - Underground level 2 (−20m to −35m): compute halls. Tunnel layout, Chiplet + optical-interconnect architecture, lateral excavation with expansion slots reserved.
+  - Underground level 3 (−35m and below): strategic laboratories. 3–4 independent rooms, physically isolated, with independent access control. For high-temperature ASIC fault-tolerance testing, optical-interconnect ultimate-bandwidth testing, Qingnang extreme-environment medicinal-herb gene editing, Xuanwu sandstorm-resistant materials.
+- Year 4: system integration and Shazhou arrival. The central flagship Shazhou enters; three peripheral Shazhou deployed.
+- Year 5: full operation. The underground compute cluster joins the group main network, undertaking non-realtime high-density computing. Publish the first "Star-Abyss Environmental-Adaptability White Paper" (desensitized version).
 
-**Shazhou Four-Vessel Layout**:
-- **Central Flagship "Guitu"**: Underground hangar at the base core zone. Mobile emergency command + large-scale rescue platform + field luxury laboratory. Equipped with large communication balloon (tethered, 500m altitude) and micro nuclear power validation reactor (if policy permits).
-- **Three Peripheral Vessels "Panshi," "Zhenfeng," "Tuojiang"**: Centered on the base, distributed in an equilateral triangle at a radius of 80–120 km. Responsible for patrol, Shamai node maintenance, winter snow disaster/grassland fire emergency response. Each vessel covers a 120-degree sector, conducting regular patrols along the Shamai node ring within its sector.
+**Shazhou four-ship layout**:
+- **Central flagship "Return"**: underground hangar in the base core. Mobile emergency command + large rescue platform + field luxury laboratory. Carries a large tethered communication balloon (lofted to 500 meters) and a micro nuclear-power verification reactor (if policy permits).
+- **Three peripheral ships "Bedrock," "Windward," "Frontier"**: an equilateral triangle centered on the base, at 80–120 km radius on the periphery. Responsible for patrols, maintaining Shamai nodes, and winter snow-disaster/grassland-fire emergencies. Each covers a 120° sector, cruising regularly along the Shamai-node loop within its sector.
 
-**Gobi Star Ring**:
-- A linear compute belt along the Gobi edge—not a wall, but a Great Wall of energy and compute. A modular compute cabin every two kilometers, with fiber-optic direct connections between cabins forming a closed loop.
-- Underground: fiber-optic backbone, liquid-cooling main pipes, water pipelines.
-- Surface: PV panel arrays (bifacial double-glass, tracking mounts), hardened emergency lanes (6m wide, gravel + stabilizer), unmanned charging piles.
-- Aerial: low-altitude communication relays (fiber + power composite cable).
-- Functions: compute redundancy (edge nodes handle real-time tasks), energy perimeter (surplus PV power transmitted to center or stored along the line), transportation artery, security boundary (Xuanwu sensor deployment).
-- Access rules: hardened roads free to traverse, no tolls. Use of supplies/energy/communications/rescue requires registration (online APP or offline self-service kiosk, auto-deleted after seven days). Registration data reported to local government after de-identification.
+**Gobi Star Ring (Gobi Star Ring)**:
+- A linear compute belt along the Gobi edge—not a wall, but a Great Wall of energy and computing power. A modular compute cabin every two kilometers; cabins are fiber-optically linked into a closed loop.
+- Buried underground: fiber-optic backbone, liquid-cooling mains, water pipelines.
+- Laid on the surface: photovoltaic arrays (double-glass bifacial, tracking mounts), hardened emergency lanes (6 meters wide, gravel + stabilizer), unmanned charging piles.
+- Strung in the air: low-altitude communication relays (fiber + power composite cables).
+- Functions: compute redundancy (edge nodes handle realtime tasks), energy enclosure (surplus PV power fed to the center or stored along the line), traffic artery, security boundary (Xuanwu sensor deployment).
+- Access rules: the hardened road is free to use, no tolls. Using supply/energy/communication/rescue requires registration (via app or offline self-service kiosk, auto-deleted after seven days). Registration information is desensitized and reported to the local government.
 
-**Underlying significance**: Transform data centers from "urban power-consuming monsters" into "Gobi ecological transformation engines"—compute is energy, energy is ecology.
+**Deeper meaning**: turning data centers from "power-hungry city beasts" into "Gobi eco-restoration engines"—computing is energy, and energy is ecology.
 
-### 8.2 Compute Architecture: Star Pylon and Chiplet
+### 8.2 Compute Architecture: Xingta (Star Pylon) and Chiplet
 
-**Core logic**: Do not pursue nanometer process nodes. Use mature processes (28nm/14nm) to make chiplets, use advanced packaging (2.5D/3D stacking, silicon interposer, optical interconnect) to package dozens to hundreds of chiplets into "compute bricks," connect them with fiber into "compute walls," and stack them in three dimensions.
+**Core logic**: no pursuit of nanometer process; use mature processes (28nm/14nm) for chiplets, use advanced packaging (2.5D/3D stacking, silicon interposers, optical interconnects) to pack dozens to hundreds of chiplets into "compute bricks," link them into "compute walls" with optical fiber, and stack them in three dimensions.
 
-**Star Pylon structure**:
-- Base: concrete foundation + energy storage battery bay + PV direct-conversion power supply.
+**Xingta structure**:
+- Base: concrete pedestal + energy-storage battery cabin + PV direct-conversion power.
 - Tower core: vertical fiber-optic trunk + liquid-cooling trunk.
-- Compute boards: each 1m×0.5m, inserted horizontally into the tower core from the side, like books on a shelf. Each board packages dozens of chiplets.
-- Cooling: liquid coolant flows bottom-up; waste heat directed to Xingyuan Project aquaculture ponds.
-- Maintenance: hot-swappable; robotic arm or manual extraction of faulty board, insertion of spare board, completed within 4 hours, tower does not go offline.
-- Height limit: controlled within 80m (avoiding aviation routes), or distributed low-tower clusters (a dozen 40m towers fiber-interconnected).
+- Compute boards: each 1m × 0.5m, horizontally inserted into the tower core from the side, like books on a shelf. Each board packages dozens of chiplets.
+- Cooling: liquid flows bottom-up; waste heat feeds the Star-Abyss aquaculture pools.
+- Maintenance: hot-swap—a robotic arm or a technician pulls the failed board and inserts a spare within 4 hours, without stopping the tower.
+- Height limit: kept under 80 meters (avoiding air routes), or a distributed cluster of short towers (a dozen 40-meter towers interconnected by fiber).
 
 **Chiplet design**:
-- Compute chiplet: retains only matrix multiplication units, attention acceleration units, sparsification compute units; removes graphics rendering/ray tracing/video codec.
-- Memory chiplet: on-die SRAM + near-die DRAM hybrid scheme.
-- Interconnect chiplet: integrated optical interface (silicon photonics); chiplet-to-chiplet interconnection via on-die optical waveguides; compute brick-to-compute brick via direct fiber docking, all-optical domain transmission, no electrical-optical-electrical conversion.
-- Wide-temperature packaging: ceramic substrate, liquid metal thermal conduction, conformal-coated PCB. Target: core temperature not exceeding 85°C at 60°C ambient, no frequency throttling.
+- Compute chiplets: only matrix-multiplication units, attention-acceleration units, and sparsity-computation units; graphics rendering/ray-tracing/video codecs removed.
+- Memory chiplets: on-chip SRAM + near-chip DRAM hybrid.
+- Interconnect chiplets: integrated optical interfaces (silicon photonics); chiplet-to-chiplet via on-chip optical waveguides; compute-brick-to-compute-brick via direct fiber coupling—full optical-domain transmission, no electro-optic-electro conversion.
+- Wide-temperature packaging: ceramic substrates, liquid-metal thermal conduction, three-proof PCB. Target: with ambient temperature at 60°C, core temperature stays below 85°C with no downclocking.
 
 **Self-development path**:
-- Early phase (now–Year 3): Procure **domestic Ascend/Cambricon/Hygon** high-end chips for training clusters and provincial inference nodes. Simultaneously initiate self-developed ASIC architecture design (Transformer-specific inference accelerator, TSA).
-- Mid phase (Year 3–5): Tape-out at SMIC or domestic foundries, 28nm or 14nm mature process. Build in-house packaging and testing line.
-- Late phase (Year 5–10): Full-chain autonomy in design, manufacturing, packaging, and testing. Explore diamond substrate or antiferromagnetic spintronics ultimate solutions.
+- Early phase (now–year 3): procure **domestic Ascend/Cambricon/Hygon** high-end chips for training clusters and provincial inference nodes. Simultaneously start the self-developed ASIC architecture design (Transformer-dedicated inference accelerator, TSA).
+- Mid phase (years 3–5): tape-out at SMIC or domestic foundries, 28nm or 14nm mature process. Build in-house packaging and test lines.
+- Late phase (years 5–10): full-chain autonomy in design, manufacturing, packaging, and testing. Explore diamond substrates or antiferromagnetic spintronics as the endgame.
 
-**Underlying significance**: Bypass EUV restrictions; restructure compute density with "mature process + advanced packaging"; establish standards advantage for China in the compute interconnect domain.
+**Deeper meaning**: bypass the EUV blockade; use "mature process + advanced packaging" to re-establish compute density, building a standards advantage in compute interconnect for China.
 
 ### 8.3 Energy System
 
-**Northwest (Xingyuan)**: 2–3GW wind-solar-storage microgrid, LCOE $0.03–0.05/kWh. PV arrays + Star Pylon waste heat directed to aquaculture ponds (Xingyuan Project).
-**Inner Mongolia**: Border outpost support nodes only; no Group primary compute deployed. Nodes serve border outposts, patrol stations, police stations—purely public welfare.
-**Tibet**: Border outpost support nodes only; no Group primary compute deployed. Nodes in absolutely secure, already-hardened, existing national defense facility areas; altitude ceiling 4,500m.
+**Northwest (Star Abyss)**: 2–3 GW wind-solar-storage microgrid, unit cost 0.03–0.05 USD per kWh. PV arrays + Xingta waste heat into aquaculture pools (Star-Abyss Project).
+**Inner Mongolia**: border-post support nodes only; the group's main compute is not deployed. Nodes serve border posts, patrol stations, and police stations—pure public welfare.
+**Tibet**: border-post support nodes only; the group's main compute is not deployed. Nodes sit in absolutely safe, hardened, existing national-defense facility areas, altitude ceiling 4,500 m.
 
-**Sand Vein Network**:
-- **Sand Node**: Standardized outposts within the Gobi, distributed every 20–30 km.
-  - Normal state (extended): tower height 6–8m, top-deployed PV wings (dual-axis tracking), mid-section energy storage battery bay (thermostatic), bottom robotic arm workstation (battery swap platform). Tower body sand-shedding coating, bottom helical anchor piles.
-  - Disaster state (retracted): after sandstorm warning, PV wings fold, tower hydraulically lowers 2m, top streamlined dome, side hatch opens for UAVs to fly into hangar.
-  - Standard equipment: PV self-generation for self-consumption, brackish-water desalination unit (50–200 tons/day), micro rainwater harvesting cistern cluster, basic rest room (Xingyi standard), underground small storage, Qingnang first-aid kit.
-- **Youxun Experimental Vehicle**: six-wheel independent suspension, honeycomb non-pneumatic tires. Front cabin (command console + Tianlian satellite communication + Xuanwu monitoring screen), mid cabin (dry zone negative-pressure clean bench + wet zone water operation bench), rear cabin (folding bed + micro kitchen + water tank + waterless toilet + air conditioning).
-- **UAV Matrix**:
-  - Micro swarm (vehicle-carried, 2kg class, S-Pack powered): pathfinding, sampling, communication relay.
-  - Medium worker bee (Sand Node resident, 50kg class, M-Pack powered): inter-node patrol, battery transport, emergency power delivery.
-  - Large camel bee (shared 1 per 3 nodes, 500kg–1 ton class, L-Pack powered): long-distance material transport, sling lift, emergency medical airdrop.
-- **Unified battery specification**: S-Pack (5kg, micro UAV/portable instruments), M-Pack (50kg, medium UAV/experimental vehicle auxiliary), L-Pack (500kg, large UAV/experimental vehicle primary drive/energy tower storage). Unified magnetic + mechanical lock dual-safety interface, IP68, built-in communication contacts.
+**Sand Vein Network (Shamai Network)**:
+- **Sand Node**: standardized strongpoints inside the Gobi, scattered every 20–30 km.
+  - Normal state (extended): tower height 6–8 m, top deploys PV wings (dual-axis tracking), midsection energy-storage cabin (constant temperature), bottom robotic-arm workstation (battery-swap platform). Tower body with sand-shedding coating; bottom spiral anchor piles.
+  - Disaster state (retracted): upon sandstorm warning, PV wings fold, the tower body hydraulically sinks 2 m, top streamlined dome, side hatch opens for drones to fly into the hangar.
+  - Standard fit: PV self-generation, brackish-water desalination (50–200 tons/day), micro rain-storage cellar cluster, simple rest room (Xingyi standard), small underground storage, Qingnang first-aid kit.
+- **Peregrine experimental vehicle**: six-wheel independent suspension, honeycomb airless tires. Front cabin (command console + Tianlian satellite comms + Xuanwu monitoring screens), mid cabin (dry-zone negative-pressure clean bench + wet-zone water-operation bench), rear cabin (folding bunk + micro kitchen + 200-liter water tank + waterless toilet + air conditioning).
+- **Drone matrix**:
+  - Micro swarm (carried by the experimental vehicle, 2 kg class, S-Pack powered): pathfinding, sampling, relay comms.
+  - Mid-sized worker drones (resident at Shamai nodes, 50 kg class, M-Pack powered): node-to-node patrol, battery transport, emergency power delivery.
+  - Large camel drones (one per 3 nodes shared, 500 kg–1 ton class, L-Pack powered): long-range cargo transport, hoisting, airdrop of first-aid medicine.
+- **Unified battery spec**: S-Pack (5 kg, micro drones/portable instruments), M-Pack (50 kg, mid drones/experimental-vehicle auxiliary), L-Pack (500 kg, large drones/experimental-vehicle main drive/energy-tower storage). Unified magnetic + mechanical-lock dual-safety interface, IP68, built-in communication contacts.
 
 ### 8.4 Transportation System
 
-**Starport**:
+**Xinggang (Starport)**:
 - Tiered construction:
-  - Helipads (2–4 per Star Fort): hardened surface + navigation lights + small fuel depot, for short inter-tower shuttle and emergency medical evacuation.
-  - Commuter airports (1 per main cluster): runway 1,200–1,800m, accommodating regional airliners (ARJ21, MA60) and large cargo UAVs. Supporting modular terminal (container architecture), PV power, Xingyi store, Qingnang first-aid station.
-  - Regional connectivity: interface with Lanzhou Zhongchuan and Urumqi Diwopu; Starport-to-Lanzhou daily commuter flights, passengers transfer to trunk routes.
-- Ownership: construction by Xinghe Hardware + Xinghe Energy; operations by Xinghe Station; air traffic control intelligent, Master Brain-assisted.
+  - Helicopter landing points (2–4 per stronghold): hardened surface + navigation lights + small fuel depot, for short tower-to-tower hops and emergency medical evacuation.
+  - Commuter airport (1 per main cluster): 1,200–1,800 m runway, handles regional airliners (ARJ21, MA60) and large cargo drones. Supporting modular terminal (container buildings), PV power, Xingyi store, Qingnang first-aid station.
+  - Trunk-line connection: interfacing with Lanzhou Zhongchuan and Urumqi Diwopu; daily commuter flights from Xinggang to Lanzhou, passengers transferring to trunk lines.
+- Ownership: builder Xinghe Hardware + Xinghe Energy; operator Xinghe Relay Stations; air-traffic intelligence assisted by the Main Brain.
 
-**Electric Aircraft**:
-- Pure-electric short-range helicopter (eVTOL): inter-tower shuttle 20–50 km, range 80–150 km, battery swap 3 minutes.
-- Hybrid-electric regional airliner: Starport to Lanzhou/Urumqi/Xining, 200–500 km. Electric power for takeoff and climb; turboprop power generation for cruise; pure electric for descent and taxi. Fuel consumption 40%–60% lower than conventional regional airliners.
-- UAV matrix: small (single-tower inspection), medium (plant protection/battery transport), large (material transport/medical evacuation), solar UAV (endurance 72+ hours, communication relay).
-- Energy: Starport PV direct-charge canopy + battery swap stations + mobile charging vehicles.
+**Electric aircraft**:
+- Pure-electric short-range helicopters (eVTOL): tower-to-tower hops of 20–50 km, range 80–150 km, battery swap in 3 minutes.
+- Hybrid-electric regional airliners: Xinggang to Lanzhou/Urumqi/Xining, 200–500 km. Electric for takeoff and climb, turboprop-generated cruise, pure-electric taxi and landing. Fuel burn 40%–60% below conventional regional airliners.
+- Drone matrix: small (single-tower inspection), mid (crop-dusting/battery transport), large (cargo/medical evacuation), solar drones (72+ hours aloft, communication relay).
+- Energy: Xinggang PV direct-charging shed + battery-swap stations + mobile charging vehicles.
 
-**Sand Ark**: 4 vessels, central flagship + peripheral triangle.
-- Appearance: mobile wind-eroded rock, length 40m, width 25m, height 12m, flattened wedge shape. Titanium alloy composite armor + super-sand-shedding nano-coating.
-- Five-mode propulsion: anchored walking wheel-spoke, giant low-pressure tracks, propeller planing, jet propulsion, quadruped mechanical legs.
-- Sandstorm resistance: positive-pressure sealing, zero-visibility navigation, survival cabin (thermostatic and pressure-controlled, 30 persons × 72 hours food and water, Qingnang emergency surgical table).
-- Rescue mechanism: alert received → Tiangong route planning → camel bee UAVs dispatched for early arrival (airdrop communication relay + first-aid kit + positioning beacon) → hydraulic docking bridge/winch towing/bottom rescue elevator cabin → reverse along original route.
+**Shazhou (Sand Ark)**: 4 ships—central flagship + peripheral triangle.
+- Shape: mobile wind-eroded rock, 40 m long, 25 m wide, 12 m high, flat wedge. Titanium-alloy composite armor + super-sand-shedding nano coating.
+- Five-mode propulsion: anchor-step wheels, giant low-pressure tracks, propeller sliding, jet propulsion, quadruped mechanical legs.
+- Sandstorm resistance: positive-pressure sealing, zero-visibility navigation, survival cabin (constant temperature and pressure, 30 people 72 hours of food and water, Qingnang emergency operating table).
+- Rescue mechanism: call received → Tiangong plans the route → camel drones released ahead (airdropping comms relay + first-aid kit + locating beacon) → hydraulic docking bridge / winch drag / bottom rescue lift → reverse back along the original route.
 
 ### 8.5 Communication System
 
-**Tianlian (Xinghe Hardware satellite)**: LEO satellite constellation, 500–800 km altitude, several dozen satellites networked in relay.
-- Each satellite: flat-panel phased-array antenna (precision beam), GaAs/InP solar wings, inter-satellite laser/microwave interconnect, ground communication baseband.
-- Ground stations: gateway station (large-aperture antenna, Group campus or telecom facility), user terminals (small-aperture flat panel, Qiming Microglow/vehicle-mounted/Xingmai wristband).
-- Integration with terrestrial network: where ground signal exists, use terrestrial network (Xingyi base station); automatically switch to Tianlian in blind zones, imperceptible to user.
+**Tianlian (Xinghe Hardware satellites)**: low-orbit constellation at 500–800 km altitude, dozens of satellites networked in relay.
+- Each satellite: flat phased-array antenna (precision beams), GaAs/InP solar wings, inter-satellite laser/microwave links, ground-communication baseband.
+- Ground stations: gateway stations (large-aperture antennas at group campus or telecom equipment rooms), user terminals (small-aperture panels, Qiming Microglow/vehicular/Xingmai wristbands).
+- Integration with ground networks: when ground signal exists, use the ground network (Xingyi base stations); entering blind zones auto-switches to Tianlian; users perceive nothing.
 
-**Ground communication**: Terrestrial network under Xinghe Station; space network under Xinghe Hardware · Tianlian.
+**Ground communications**: ground network belongs to Xinghe Relay Stations; sky network belongs to Xinghe Hardware · Tianlian.
 
 ---
 
-### V8.0 Increment (merged from multiple rounds of discussion)
+### V8.0 Additions (merged from multiple discussion rounds)
 
-Infrastructure supplement
+Infrastructure supplements
 
-**Xingyuan Project (underwater compute cabin)**: Immersion liquid cooling + floating PV + warm-water aquaculture (tilapia/shrimp), three-layer stacking, waste heat directly converted to assets.
-**Star Pylon details**: 3D volumetric compute tower, Chiplet + optical interconnect + modular bookshelf-style stacking, distributed low-tower clusters within Gobi 100m height limit. Star Pylon Chiplet: 28nm mature process + advanced packaging to bypass EUV.
-**Xingyuan Deep Well Base**: -10m to -35m underground three levels + Gobi constant-temperature liquid cooling PUE 1.05 (commercial-grade strategic depth, non-classified project).
-**Antiferromagnetic spintronics**: Long-term bet, utilizing magnetic anisotropy (Ku) to counter thermal noise, developing "high-temperature Néel logic devices."
-**Tianlian satellite details**: LEO constellation 500–800 km altitude, several dozen satellites networked in relay. Each satellite: flat-panel phased-array antenna, GaAs/InP solar wings, inter-satellite laser/microwave interconnect, ground communication baseband. Ground stations: gateway station (large-aperture antenna) + user terminals (small-aperture flat panel, Qiming Microglow/vehicle-mounted/Xingmai wristband). Integration with terrestrial network: where ground signal exists, use terrestrial network; automatically switch to Tianlian in blind zones, imperceptible to user.
-**Starport**: Three-tier airport system (helipads/commuter airports/regional connectivity), Group-built and self-operated.
-**Electric aviation**: eVTOL (pure-electric vertical takeoff and landing), hybrid-electric regional airliners, large/medium/small UAV matrix, PV direct-charge + battery swap network.
-**High-temperature ASIC**: Self-developed chip path, 28nm mature process, wide-temperature packaging (ceramic substrate + liquid metal thermal conduction), progressively replacing NVIDIA.
-**Chip supply chain correction (U)**: Changed from "procure NVIDIA in early phase" to "use domestic Ascend from the start," mitigating US export control supply-cut risk. To be supplemented: if self-developed ASIC supply is cut, who is the second-tier foundry?
-**Sand Vein Network**: Gobi interior energy tower nodes (deformable: normal extended/disaster retracted), unified battery specification (S/M/L-Pack), UAV battery swap network, Youxun experimental vehicle supply system.
-**Gobi Star Ring**: Gobi edge linear compute belt, does not block roads—only records; free passage + registration + cooperative fees + security assurance; hardened road + fiber + PV integrated.
+**Star-Abyss Project (underwater compute cabins)**: immersion liquid cooling + on-water PV + warm-water aquaculture (tilapia/shrimp), three-layer stacking; waste heat directly becomes an asset.
+**Xingta (Star Pylon) details**: 3D compute tower; chiplets + optical interconnect + modular bookshelf stacking; within the Gobi 100-meter height limit, a distributed cluster of short towers. Xingta chiplets: 28nm mature process + advanced packaging to bypass EUV.
+**Star-Abyss Deep-Well Base**: three underground levels at −10m to −35m + Gobi constant-temperature liquid cooling PUE 1.05 (commercial-grade strategic depth, not a classified defense project).
+**Antiferromagnetic spintronics**: a far-term bet; using magnetic anisotropy (Ku) against thermal noise to develop "high-temperature Néel-logic devices."
+**Tianlian satellite details**: low-orbit constellation at 500–800 km altitude, dozens of satellites in relay. Each satellite: flat phased-array antenna, GaAs/InP solar wings, inter-satellite laser/microwave links, ground-communication baseband. Ground stations: gateway stations (large-aperture antennas) + user terminals (small-aperture panels, Qiming Microglow/vehicular/Xingmai wristbands). Integration with ground networks: ground signal first; blind zones auto-switch to Tianlian; users perceive nothing.
+**Xinggang (Starport)**: three-tier airport system (helicopter points / commuter airport / trunk-line connection), self-built and self-used by the group.
+**Electric aviation**: eVTOL (pure-electric vertical takeoff and landing), hybrid-electric regional airliners, large/mid/small drone matrix, PV direct charging + battery-swap network.
+**High-temperature ASIC**: self-developed chip route, 28nm mature process, wide-temperature packaging (ceramic substrate + liquid-metal thermal conduction), gradually replacing Nvidia.
+**Chip-supply-chain correction (U)**: from "procure Nvidia in the early phase" to "use domestic Ascend from day one," avoiding U.S. export-control supply-cutoff risk. To be filled: if the self-developed ASIC supply is cut, who is the second-tier foundry?
+**Shamai Network**: energy-tower strongpoints deep in the Gobi (transformable: extended in normal state / retracted in disaster state), unified battery spec (S/M/L-Pack), drone battery-swap network, Peregrine experimental-vehicle supply system.
+**Gobi Star Ring**: a linear compute belt along the Gobi edge—blocking no road, only keeping accounts; free passage + registration + partnership fees + safety assurance; hardened road + fiber + PV integration.
 
-## Chapter 9 Physical Project Layer
+## Chapter 9 Physical-Project Layer
 
-### 9.1 Toad Palace Plan (Frontier Support Network)
+### 9.1 Chango Plan (borderland-support network)
 
-**Definition**: The advance tentacle before government sunlight reaches the dead corners. Not commercial expansion, but a participant in national supporting engineering.
+**Definition**: the vanguard reach before government sunshine enters the dead corners. Not commercial expansion—participation in a national supporting project.
 
-**Core Adjustment**: No expansion of full-state overseas business; USB data in principle does not leave the country. USB physically leaving the country with the user is treated only as a personal item, and overseas services are not activated.
+**Core adjustment**: no full-scope overseas business expansion; USB data in principle never leaves the country. A USB drive physically taken abroad is a personal item only, with overseas services not activated.
 
-**Qiming Glimmer**:
-- Hardware: waterproof, dustproof, drop-resistant metal case, foldable solar panel, built-in lithium battery (8 hours on cloudy days), self-developed ASIC chip (1B-3B parameters), 256GB solid-state storage, 10-inch touchscreen, microphone + speaker.
-- Operation: offline-first, better with network. Content updates rely on volunteers delivering USB drives into the mountains monthly.
-- Deployment: Group employees or Xingyi volunteers carry equipment into the mountains; solar panels laid on rooftops, usable the same day.
-- Data: student usage traces stored in local box, not uploaded. Only after communication conditions are available, selectively synchronize desensitized summaries.
+**Qiming Microglow**:
+- Hardware: waterproof/dustproof/drop-proof metal case, folding solar panels, built-in lithium battery (8 hours on cloudy days), self-developed ASIC chip (1B–3B parameters), 256GB solid-state, 10-inch touchscreen, microphone + speaker.
+- Operation: offline first; better when online. Content updated by volunteers carrying USB drives into the mountains monthly.
+- Deployment: group employees or Xingyi volunteers backpack the equipment in; solar panels laid on the roof, usable the same day.
+- Data: student usage traces stay on the local box, never uploaded. Only when communication conditions allow are desensitized summaries selectively synced.
 
-**Co-construction and Sharing (revised from original "exit transfer")**:
-- Asset ownership: base stations, photovoltaic panels, energy storage batteries, Qiming Glimmer boxes, mountaintop relay stations—all invested and built by Xinghe, with property rights registered under the Group. Government signs the "Infrastructure Sharing Agreement" to obtain permanent free basic usage rights.
-- Data feedback: Qiming Glimmer boxes naturally become desensitized livelihood data collection terminals (education side, energy side, communication side, population side). A "Toad Palace Livelihood White Paper" is generated quarterly and submitted to local government.
-- Boundary between free and paid: government uses the basic livelihood layer free of charge (basic communication, basic electricity, basic education AI). Upgraded services go through normal commercial procurement.
-- Labeling: equipment casings bear "Government Rural Revitalization Supporting Facility" labels, not the Group LOGO.
+**Co-build and co-share (revised from "exit and handover")**:
+- Asset ownership: base stations, PV panels, energy-storage batteries, Qiming Microglow boxes, mountaintop relay stations—all invested and built by Xinghe, with property rights registered under the group's name. The government signs an "Infrastructure-Sharing Agreement" receiving permanent free basic usage rights.
+- Data feedback: Qiming Microglow boxes naturally become desensitized livelihood-data collection terminals (education, energy, communication, population). A "Chango Livelihood White Paper" is submitted to the local government quarterly.
+- Free/paid boundary: the government uses the basic livelihood layer free forever (basic communication, basic power, basic education AI). Upgraded services follow normal commercial procurement.
+- Labeling: equipment cases bear "Government Rural-Revitalization Supporting Facilities," not the group LOGO.
 
-**Three-in-One Node (Inner Mongolia/Tibet Frontier Version)**:
-- Standardized container module, 40-foot size, half buried underground, half exposed above ground.
-- Top foldable photovoltaic panels (50-100kW), belly energy storage compartment (lithium iron phosphate + vanadium flow battery), internal edge computing node (a few B to a dozen B, running only local tasks: communication AI noise reduction and translation, border surveillance AI, meteorological route AI, material management AI), Tianlian satellite ground terminal, shortwave radio backup.
-- Peripheral hardened helicopter/large UAV takeoff and landing platform (15 meters square).
-- Service targets: border defense outposts, frontier patrol stations, remote police stations. Does not serve the Group's main business.
-- Funding source: Five-Cut Allocation fifth cut public welfare investment, or national supporting funds. The Group only provides technology, construction capacity, and O&M, and does not earn commercial profit.
-- Property rights: transferred to the user (military or border management department) upon completion of construction, or a twenty-year free-use agreement is signed.
+**Three-in-one node (Inner Mongolia/Tibet borderland version)**:
+- Standardized container module, 40 feet, half-buried.
+- Top folding PV panels (50–100 kW), belly energy-storage cabin (LFP + vanadium-flow batteries), internal edge-compute node (a few B to a dozen B parameters, running only local tasks: communication-AI noise reduction and translation, border-monitoring AI, weather-route AI, materials-management AI), Tianlian satellite ground terminal, shortwave radio backup.
+- Peripheral hardened helicopter/large-drone landing pad (15 m square).
+- Served: border posts, borderland patrol stations, remote police stations. Not serving the group's main business.
+- Funding: the fifth cut of the Five-Cut Allocation (charitable input), or national supporting funds. The group provides only technology, construction capacity, and operations—no commercial profit.
+- Property rights: transferred to the user (military or border-management department) upon completion, or a twenty-year gratuitous-use agreement is signed.
 
-**Service Scope**: Basic communication, electricity, and education for frontiers, rural areas, and vulnerable groups.
-**Contact Population**: Frontier students, border defense soldiers, remote villagers, volunteers.
-**Underlying Significance**: The ultimate value of a commercial company is not profit maximization, but laying infrastructure in places the market is unwilling to go, enabling national will to land at the lowest cost.
+**Service scope**: basic communication, power, and education for borderlands, villages, and disadvantaged groups.
+**Who it touches**: borderland students, border-garrison soldiers, remote villagers, volunteers.
+**Deeper meaning**: a commercial company's ultimate value is not profit maximization, but laying infrastructure where the market will not go—letting national will land at the lowest cost.
 
-### 9.2 Medicinal Herb Base and Supply Chain
+### 9.2 Medicinal-Herb Base and Supply Chain
 
-**Three Major Production Regions**:
-- Northwest Gobi Belt (Jiuquan/Zhangye, Gansu): licorice, cistanche, goji, astragalus. Overlaps with Shazhou Xinglian, dual use of one land.
-- Yunnan Plateau Belt (Wenshan/Chuxiong): notoginseng, gastrodia, poria, Paris polyphylla.
-- Lingnan Hilly Belt (Qingyuan/Shaoguan, Guangdong or Wuzhou, Guangxi): morinda officinalis, cinnamon, alpinia oxyphylla, amomum villosum.
+**Three main production zones**:
+- Northwest Gobi belt (Jiuquan/Zhangye, Gansu): licorice, cistanche, goji berry, astragalus. Overlapping with the Sand-Sea Star-Link, one land serving two uses.
+- Yunnan plateau belt (Wenshan/Chuxiong): notoginseng, gastrodia, poria, paris.
+- Lingnan hills belt (Qingyuan/Shaoguan, Guangdong, or Wuzhou, Guangxi): morinda, cinnamon, alpinia, amomum.
 
-**Distributed Primary Processing Network (Poverty Village Linkage)**:
-- Villages with ample sunlight: set up "drying yard satellites." Wire mesh stretched under rooftop photovoltaic panels; herbs sliced and spread out to dry. PV panels provide shade and rain protection, dual use of one land. Villagers handle turning, sorting, and primary screening, paid by weight.
-- Humid and cool villages: set up "shade-drying cellar satellites." Use caves, basements, or renovated old houses with temperature and humidity control for fermentation and shade-drying. Suitable for notoginseng and gastrodia.
-- Technology downshift: Qingnang Herbal AI produces "Primary Processing SOP," with voice broadcast + image demonstration.
-- Quality control: each batch labeled with QR code; scan to see which village, which household, which day harvested, drying yard temperature curve. Data enters Qingnang herb traceability chain, villager privacy desensitized.
-- Procurement model: Qingnang herb base unified guaranteed-price procurement—purchase at guaranteed price when market price is low, follow market when market price is high.
+**Distributed primary-processing network (linked with poor villages)**:
+- Sunny villages: "sun-drying satellite yards." PV panels overhead with wire-mesh below; sliced herbs spread out to dry. PV panels shelter from rain—one land, two uses. Villagers handle turning, sorting, and preliminary screening, paid by the kilogram.
+- Humid shady villages: "shade-drying satellite cellars." Caves, basements, or converted old houses with controlled temperature and humidity for fermentation and shade-drying; suits notoginseng and gastrodia.
+- Technology sinking: Qingnang's Bencao AI issues the "Primary-Processing SOP," broadcast by voice with picture demonstrations.
+- Quality control: every batch carries a QR code—scan to see which village, which household, which day of harvest, and the drying-yard temperature curve. Data enters the Qingnang herb traceability chain; villager privacy desensitized.
+- Procurement model: the Qingnang herb base guarantees floor-price purchase—buying at the floor price when the market is low and at market price when high.
 
-**Loess Century Project**:
-- Positioning: not "afforestation," but "scientific grassland restoration, precision herb restoration, photovoltaic slope protection."
-- Four stages over one hundred years:
-  - Years 1-10 (Foundation Stage): brackish water desalination stations, micro rainwater harvesting cellars, photovoltaic pumping stations, rural herb garden pilots.
-  - Years 11-30 (Recovery Stage): shrub belts formed, herb networks formed, grassland patches restored. Sediment inflow to the Yellow River begins to decline.
-  - Years 31-50 (Flourishing Stage): small woodland patches appear at gully bottoms, slopes become shrub-grass composite belts, herbs enter stable harvest period.
-  - Years 51-100 (Steady-State Stage): ecosystem reaches new dynamic equilibrium, manual intervention recedes to secondary role, community self-operation and maintenance. Century contract expires, facilities and management rights transferred to local cooperative.
-- Water system: brackish water desalination (primary water source, photovoltaic-driven reverse osmosis, concentrated brine directed to salt algae/Artemia culture ponds for zero discharge) + sky rainwater harvesting (auxiliary water source, micro rainwater harvesting cellar clusters, PV panel surfaces also serve as catchment areas) + photovoltaic pumping (power source, distributed PV surplus electricity pumps water to high-level reservoirs, gravity-fed irrigation).
-- Vegetation gradient: slope top grassland restoration (alfalfa, sweet clover, wheatgrass) → slope middle shrub herbs (wild jujube, forsythia, sea buckthorn) → gully bottom economic forest/moisture-loving herbs (walnut, jujube tree, anemarrhena, lily) → PV array area shade-tolerant herbs under panels (belamcanda, arisaema), grass between panels.
-- Qiming · Rural Academy: each renovation area has an academy equipped with Qiming Glimmer boxes, PV power supply, rainwater cellar water. Curriculum by grade: Grade 3 and above learn local grasses/herbs/water; middle school stage covers PV panel cleaning, drip irrigation tape laying, herb primary processing; high school stage covers ecological monitoring, herb e-commerce, cooperative management. Teachers locally cultivated (middle school graduates sent to Xinghe Academy or partner vocational schools to study "Ecosystem Steward" specialty, return home after three years as "Technical Steward").
+**Loess Plateau Century Project (Loess Century Project)**:
+- Positioning: not "tree planting," but "scientific grass restoration, precision herbal restoration, PV slope protection."
+- Four century phases:
+  - Years 1–10 (foundation): brackish-water desalination stations, micro rain-storage cellars, PV pumping-irrigation stations, village herb-garden pilots.
+  - Years 11–30 (revival): shrub belts, herb networks, grassland patches restored. Sediment entering the Yellow River begins to fall.
+  - Years 31–50 (flourishing): small woodlands appear in gullies; slopes become shrub-grass composite belts; herbs enter stable harvest.
+  - Years 51–100 (steady state): the ecosystem reaches a new dynamic equilibrium; human intervention retreats to second line; community self-governance takes over. The century contract expires; facilities and management rights transfer to the local cooperative.
+- Water system: brackish-water desalination (main source; PV-driven reverse osmosis; concentrated brine channeled into salt-algae/brine-shrimp ponds with zero discharge) + sky rain harvesting (secondary source; micro cellar cluster; PV panel surfaces doubling as rain-catchment fields) + PV pumping (power source; surplus distributed PV lifts water to high-level reservoirs; gravity-fed irrigation).
+- Vegetation gradient: slope tops back to grass (alfalfa, sand-rocket, wheatgrass) → mid-slopes shrub herbs (jujube, forsythia, sea buckthorn) → gully bottoms economic forest/moisture-loving herbs (walnut, jujube, anemarrhena, lily) → PV-array zones shade-tolerant herbs under panels (shegan, tiannanxing), grass between panels.
+- Qiming · Rural Academy: each restoration zone gets an academy equipped with a Qiming Microglow box, PV power, and rain-storage water. Graded curriculum: grade 3+ learns local grasses/herbs/water; junior high learns PV-panel cleaning, drip-tape laying, herb primary processing; senior high learns ecological monitoring, herb e-commerce, cooperative management. Faculty trained locally (junior-high graduates sent to Xinghe Academy or partner vocational schools for the "Ecosystem Steward" major, returning as "Technical Stewards" after three years).
 - Job design:
-  - Tier 1 (anyone can do): slope protection workers, seedling workers, rainwater cellar managers, PV panel cleaners.
-  - Tier 2 (slightly higher skill): planters, harvesters, primary processors, quality inspectors (portable near-infrared spectrometers).
-  - Tier 3 (youth main force): desalination station O&M technicians, e-commerce and logistics workers, study tour receptionists.
-- Income structure: guaranteed ecological subsidy + piece-rate (herbs paid by weight, PV panel cleaning paid by panel) + dividends (cooperative unified sales, year-end dividends by share).
-- Century contract: signing parties are local government (Party A), Xinghe Holding Group (Party B), rural cooperative (Party C). Term of one hundred years, implementation rules revised every ten years. Land granted to cooperative through ecological governance land or collective land transfer; Group provides technology and funding. After one hundred years, all facilities transferred to cooperative; Group retains priority procurement rights and brand usage rights.
-- Yellow River interface: annual "Yellow River Sediment Reduction Report" submitted as core KPI. Tiangong AI continuously monitors slope runoff, sediment content, groundwater level.
+  - Layer 1 (everyone can do): slope-keeper, seedling-raiser, rain-cellar manager, PV-panel cleaner.
+  - Layer 2 (somewhat technical): planter, harvester, primary-processor, quality inspector (portable near-infrared spectrometer).
+  - Layer 3 (youth mainstay): desalination-station operator, e-commerce and logistics clerk, study-tour host.
+- Income structure: guaranteed ecological subsidy + piecework (herbs by kilo, PV panels by panel) + dividends (cooperative unified sales, year-end per-share dividends).
+- Century contract: signing parties are the local government (Party A), Xinghe Holdings Group (Party B), and the village cooperative (Party C). Term of 100 years; implementation rules revised every ten years. Land is granted to the cooperative as ecological-restoration land or collective-land transfer; the group provides technology and funding. After a hundred years all facilities transfer to the cooperative; the group retains priority-purchase rights and brand-usage rights.
+- Yellow River interface: an annual "Sediment-Reduction Report into the Yellow River" as the core KPI. Tiangong AI continuously monitors slope runoff, sediment content, and groundwater level.
 
-**Service Scope**: Chinese medicinal herb cultivation, primary processing, ecological governance, rural poverty alleviation.
-**Contact Population**: Impoverished villagers, cooperative members, ecosystem stewards, herb buyers.
-**Underlying Significance**: Turn "lucid waters and lush mountains are invaluable assets" from a slogan into a quantifiable, dividend-distributable, inheritable century contract, transforming villagers from bystanders of ecological governance into shareholders.
+**Service scope**: medicinal-herb cultivation, primary processing, ecological restoration, village poverty alleviation.
+**Who it touches**: poor villagers, cooperative members, ecosystem stewards, herb buyers.
+**Deeper meaning**: turning "lucid waters and lush mountains are invaluable assets" from a slogan into a quantifiable, dividend-paying, inheritable century contract—turning villagers from bystanders of ecological restoration into shareholders.
 
-### 9.3 Xingyi Stores (Ground Touchpoint Network)
+### 9.3 Xingyi Stores (ground touchpoint network)
 
-**Definition**: Ground touchpoint network, open to all. Does not sell AI, does not sell medicine, does not do research—sells store space, foot traffic entry, brand display, emergency services, public welfare interface.
+**Definition**: a ground touchpoint network open to everyone. Selling neither AI, nor medicine, nor research—but store space, foot-traffic gateways, brand display, emergency services, and public-welfare interfaces.
 
-**Store Standard: Xingyi Node**
-- Infrastructure (mandatory): one AED defibrillator + first aid kit, employees retrained in CPR annually; drinking water system (35°C warm water + room temperature water); eco-friendly paper cups (uniformly produced by Xinghe hardware supply chain, single-use plastic cups prohibited); free charging ports (USB-C and wireless charging); benches and air conditioning (open rest area, seating available without purchase).
-- Spatial zoning: front area (product display and service processing: USB activation, data decoding applications, hardware sales); rear area (open rest area, milk tea shop-style seating). A passage between the two areas, each with separate external entrances and exits.
-- Employee protection: emergency priority (immediately assist if someone faints, revenue loss borne by company); zero-liability theft (theft within surveillance coverage does not hold employees accountable); advance reimbursement (emergency advances fully reimbursed within 24 hours); complete protection chain for courageous acts (full medical expense coverage + Qingnang priority channel + wages paid during hospitalization + one-time consolation payment of local average monthly wage × 3 + honor record entered into internal company archive "Starlight Medal" + company sends personnel to assist with guardianship).
-- Elderly visit public welfare (Xingyi + Qingnang joint): quarterly, employees volunteer, counted as paid public welfare hours. Equipped with Qingnang customized blood pressure monitors (logo on back), rice, flour, grain, oil (Xinghe Energy own supply chain, shelf life entered into Qiming system, automatic reminder for return visit 7 days before expiry), small appliances (rice cookers, thermos cups). Each prefecture-level city's Xingyi equipped with one "Star Artisan" (directly employed by company), free appliance repair for solitary elderly. Data desensitized, only recording "certain province certain city certain street + blood pressure value + medical visit recommendation," monthly desensitized report submitted to local poverty alleviation office.
+**Store standard: Xingyi Node**
+- Infrastructure (mandatory): one AED + first-aid kit; employees retrained in CPR annually; drinking-water system (35°C warm + room temperature); eco-friendly paper cups (uniformly produced by Xinghe Hardware supply chain; single-use plastic cups banned); free charging ports (USB-C and wireless); benches and air conditioning (open rest area—non-customers may sit).
+- Space zoning: front zone (product display and service handling: USB activation, data-decoding applications, hardware sales); back zone (open rest area, milk-tea-shop-style seating). A corridor separates the two zones, each with its own entrance facing outward.
+- Employee protection: emergency priority (if a customer collapses, rescue immediately; revenue loss is borne by the company); zero-liability theft (theft within camera coverage does not punish employees); advance reimbursement (emergency advances reimbursed in full within 24 hours); complete act-of-courage protection chain (full medical coverage + Qingnang priority channel + full salary during hospitalization + one-time condolence payment of 3× the local monthly average wage + "Starlight Medal" honor entry in the internal company archive + company staff assisting guardians).
+- Elderly-visit public welfare (Xingyi + Qingnang joint): quarterly, employees volunteer, counted as paid public-welfare hours. Equipped with a Qingnang custom blood-pressure monitor (logo on the back), rice/flour/oil (from Xinghe Energy's own supply chain; shelf life logged in the Qiming system; automatic reminder 7 days before expiry), small appliances (rice cooker, thermos). Each prefecture-level-city Xingyi has one "Star Craftsman" (direct company hire), repairing home appliances free for elderly people living alone. Data desensitized—only "province/city/street + blood-pressure reading + advised-medical-visit reminder" recorded; monthly desensitized report submitted to the local poverty-alleviation office.
 
-**Xingyi · Medicine Cabinet (Qingnang Retail)**:
-- Front area of store has medicine cabinet, does not sell prescription drugs, only OTC-grade portable pills.
-- Drug display by "same formula, multiple forms": one compartment displays five forms (decoction/concentrated pill/capsule/orally disintegrating tablet/transdermal patch), volunteers teach villagers "no hot water choose pills, no water choose orally disintegrating tablets, don't want to take medicine choose patches."
-- **Legal entity**: OTC drugs sold by Qingnang Medical Co., Ltd. holding "Drug Business License"; Xingyi stores only provide venue, charging venue fees and service fees.
+**Xingyi · Medicine Cabinet (Qingnang retail)**:
+- The front zone hosts a medicine cabinet selling no prescription drugs—only OTC-grade portable pills.
+- Display follows "same formula, multiple forms": one shelf carries five forms (decoction / concentrated pills / capsules / orally-disintegrating tablets / transdermal patches); volunteers teach villagers "choose pills without hot water, orally-disintegrating tablets without any water, patches if you don't want to take medicine."
+- **Legal entity**: OTC drugs are sold by Qingnang Healthcare Co., Ltd. holding a Pharmaceutical Business License; Xingyi stores only provide the venue and charge venue and service fees.
 
-**Xingyi · Skincare Counter (Xingdun)**:
-- Store has Xingdun sunscreen/skincare counter, providing trials. Products held by independent company incubated by StarOrbit investment, holding brand and production qualifications; Xingyi charges venue fees.
+**Xingyi · Care-and-Wash Counter (Xingdun)**:
+- Stores host a Xingdun sunscreen/care-and-wash counter with product trials. The products' brand and production qualifications are held by an independent company incubated by StarOrbit Investment; Xingyi charges venue fees.
 
-**Emergency Responsibility Isolation (V7.0 New)**:
-- **Entity separation**: Xingyi store business license scope does not include emergency services; the store itself is not equipped with AED. Each AED's property rights registered under **Xinghe Emergency Volunteer Service Center** (private non-enterprise unit, independent legal entity, registered with Civil Affairs Bureau, supervisory unit affiliated with Red Cross). Xingyi stores sign "Venue Borrowing Agreement" with volunteer center; volunteer center sets up "AED Emergency Station" within store, paying Xingyi one yuan symbolic rent annually.
-- **Volunteer identity**: Employees sign labor contracts with Xingyi, simultaneously sign "Emergency Volunteer Service Agreement" with volunteer center. Agreement states: emergency service is **purely voluntary, unpaid, non-occupational** public welfare behavior, unrelated to Xingyi labor relationship. Employees wear volunteer center vests when performing rescue in store, not Xingyi work uniforms.
-- **Qualification closed loop**: Volunteer center files AED configuration with local health commission; each AED connected to 120 emergency center dispatch platform. Employees attend Red Cross first aid training annually, obtain "First Aider Certificate," certificates uniformly managed by volunteer center.
+**First-aid liability isolation (V7.0 new)**:
+- **Entity separation**: Xingyi store business licenses do not list first-aid services; stores themselves do not own AEDs. Each AED's property right is registered with the **Xinghe First-Aid Volunteer Service Center** (a private non-enterprise unit, independent legal entity, registered with the civil-affairs bureau, with the Red Cross as its supervising authority). Xingyi stores sign a "Venue-Borrowing Agreement" with the center; the center sets up an "AED First-Aid Station" inside the store, paying a symbolic annual rent of one yuan.
+- **Volunteer identity**: employees sign labor contracts with Xingyi and simultaneously a "First-Aid Volunteer Service Agreement" with the center. The agreement states: first-aid service is a **purely voluntary, unpaid, non-job-duty** public-welfare act unrelated to the Xingyi employment relationship. When performing first aid inside a store, employees wear the center's vests, not Xingyi uniforms.
+- **Qualification loop**: the center files AED deployment with the local health commission; every AED connects to the 120 emergency-dispatch platform. Employees undergo annual Red Cross first-aid training and obtain "First-Aider Certificates," managed by the center.
 - **Dual-track insurance**:
-  - Track A: Volunteer center purchases **special emergency liability insurance** for each registered volunteer (annual premium approximately 200 yuan/person, coverage 1 million), covering "damage to recipients caused by non-gross negligence during voluntary emergency rescue."
-  - Track B: Group establishes **emergency fallback pool** from Five-Cut Allocation first cut emergency reserve (single pool cap 50 million); when insurance compensation is insufficient or denied, fallback pool provides one-time compensation to recipient in exchange for family not pursuing or litigating. Compensation agreement states "this compensation does not represent admission of fault."
-- **On-site messaging**: Store posts "Emergency Volunteer Service Public Notice," stating this station's AED is configured by Xinghe Emergency Volunteer Service Center, rescuers are registered volunteers, not store employee occupational acts.
+  - Track A: the center buys a **special first-aid liability insurance** for every registered volunteer (~200 yuan/year per person, coverage 1 million yuan), covering "harm to the aided person caused by non-gross negligence during voluntary first aid."
+  - Track B: the group allocates a **first-aid backstop pool** from Cut 1 of the Five-Cut Allocation (single pool cap 50 million yuan); when insurance underpays or refuses, the backstop makes a one-time compensation to the aided person in exchange for the family's waiving of claims and litigation. The compensation agreement states "this compensation does not constitute an admission of fault."
+- **On-site wording**: a "First-Aid Volunteer Service Notice" is posted inside stores, stating that the AED at this station is deployed by the Xinghe First-Aid Volunteer Service Center and that rescuers are registered volunteers, not acting within store employment duties.
 
-**Service Scope**: Brand display, USB services, emergency rest, public welfare interface, OTC drug retail (Qingnang licensed), skincare product trials.
-**Contact Population**: All society, seating available without purchase.
-**Underlying Significance**: Xingyi is not a store, but a "city living room" and "social trust infrastructure." It proves a company can build a brand by "letting people rest" rather than "making people consume."
+**Service scope**: brand display, USB services, emergency rest, public-welfare interfaces, OTC drug retail (Qingnang licensed), care-product trials.
+**Who it touches**: everyone in society—non-customers may sit and rest.
+**Deeper meaning**: Xingyi is not a shop; it is a "city parlor" and "social-trust infrastructure." It proves that a company can build its brand by "letting people rest their feet" rather than "making them spend."
 
 ### 9.4 Northwest Laboratory Matrix
 
-**Fixed Laboratory (Xingyuan Observation Station)**:
-- Extreme environment simulation chamber: programmable climate chamber, simulating Gobi solar radiation spectra at different altitudes/seasons/time periods (UVA/UVB/UVC). Paired with field natural exposure sites for double-blind controls.
-- Underwater computing observation chamber: observe immersion liquid cooling chambers through thick glass or robotic arms, conduct material corrosion experiments, heat exchange efficiency experiments.
-- Qingnang · Field Herb and Ecology Chamber: gene sequencing, active ingredient extraction, drought resistance mechanism research.
-- Co-built with universities: universities provide research topics and talent, Group provides land and infrastructure, Tiangong provides AI computing power, Qingnang provides herb resources, Energy provides electricity. Plaque: "Xinghe · XX University · Northwest Extreme Environment Joint Laboratory." Universities get ten-year rent-free usage rights, condition being completing at least two open research topics annually, data desensitized and returned to Tiangong database. Intellectual property divided by actual funding and contribution.
+**Fixed laboratories (Star-Abyss Observation Station)**:
+- Extreme-environment simulation chamber: programmable climate chamber simulating Gobi radiation spectra at different altitudes/seasons/times (UVA/UVB/UVC). Paired with an outdoor natural-exposure field for double-blind comparison.
+- Underwater-compute observation cabin: observe the immersion liquid-cooled cabin through thick glass or robotic arms for corrosion and heat-exchange-efficiency experiments.
+- Qingnang · field herbs and ecology cabin: gene sequencing, active-ingredient extraction, drought-resistance mechanism research.
+- University co-build: universities contribute topics and talent; the group contributes land and infrastructure, Tiangong contributes AI compute, Qingnang contributes herb resources, Energy contributes power. Plaques read "Xinghe · XX University · Northwest Extreme-Environment Joint Laboratory." Universities get ten-year rent-free use rights, conditioned on completing at least two open topics per year, with desensitized data backflow to the Tiangong database. Intellectual property is split by actual contribution.
 
-**Mobile Laboratory Vehicle (Youzhun)**:
-- Based on 6x6 off-road chassis or standard container trailer, chassis with hydraulic lifting outriggers.
-- Front cabin: command console (Tianlian satellite communication, BeiDou positioning, Xuanwu security monitoring screen, Tiangong edge AI voice interaction).
-- Middle cabin: dry zone (negative pressure clean bench, portable mass spectrometer, handheld gene sequencer, microscope, centrifuge, magnetic + shock-absorbing lock fixed); wet zone (water operation table, foldable sampling arm extending into Xingyuan water body, vehicle-mounted ROV underwater robot).
-- Rear cabin: two folding hammocks, mini kitchen (induction cooker/microwave/small refrigerator), water tank 200 liters (PV desalinated brackish water), waterless toilet, air conditioning.
-- Tiangong edge AI (13B parameters running locally) real-time water quality data analysis.
+**Mobile lab (Peregrine vehicle)**:
+- Based on a 6×6 off-road chassis or standard container trailer; chassis with hydraulic leveling legs.
+- Front cabin: command console (Tianlian satellite comms, BeiDou positioning, Xuanwu safety-monitoring screens, Tiangong edge-AI voice interaction).
+- Mid cabin: dry zone (negative-pressure clean bench, portable mass spectrometer, handheld gene sequencer, microscope, centrifuge, secured by magnetic + shock-proof locks) + wet zone (water-operation bench, folding sampling arm reaching into Star-Abyss waters, vehicle-mounted ROV underwater robot).
+- Rear cabin: two folding hammocks, micro kitchen (induction cooker/microwave/mini fridge), 200-liter water tank (PV-desalinated brackish water), waterless toilet, air conditioner.
+- Tiangong edge AI (13B parameters, local) analyzes water-quality data in real time.
 
-**Service Scope**: Extreme environment research, ecological monitoring, herb research, university joint topics.
-**Contact Population**: Group researchers, partner university teams, authorized visiting scholars.
-**Underlying Significance**: Move the laboratory from "constant-temperature constant-humidity urban buildings" to "the Gobi hinterland of wind, sand, and scorching sun," letting research happen in real extreme environments.
+**Service scope**: extreme-environment research, ecological monitoring, herb research, university joint topics.
+**Who it touches**: group researchers, partnering university teams, authorized visiting scholars.
+**Deeper meaning**: moving laboratories from "constant-temperature urban buildings" to "wind-and-sand Gobi heartland," letting research happen in real extreme environments.
 
-### 9.5 Xingdun · Photoprotection Series (Qingnang/StarOrbit Investment)
+### 9.5 Xingdun · Light-Shield Series (Qingnang / StarOrbit Investment)
 
-**Definition**: Skin optical interface, not sunscreen. Research-stage product line; industrialization decided after environmental assessment passes.
+**Definition**: a skin-optics interface, not sunscreen. A research-stage product line; whether to industrialize is decided after the environmental assessment.
 
-**Technical Principle**: Photonic crystals + rare earth upconversion nanoparticles. Blocking layer (zinc oxide/titanium dioxide modified lattice, Bragg scattering for UVA, narrow-band window opening for UVB golden band); conversion layer (rare earth nanoparticles convert residual UVA into red/near-infrared light, promoting repair); blue light transmission (405-420nm, absorption peak of Cutibacterium acnes endogenous photosensitizer, antibacterial).
+**Technical principle**: photonic crystals + rare-earth up-conversion nanoparticles. Blocking layer (zinc-oxide/titanium-dioxide modified lattice, Bragg scattering for UVA, a narrowband window for the golden UVB band); conversion layer (rare-earth nanoparticles converting residual UVA into red/near-infrared light to promote repair); blue-light pass-through (405–420 nm, the endogenous-photosensitizer absorption peak of Cutibacterium acnes, antibacterial).
 
-**Product Forms**:
-- Medical version (Qingnang prescription-grade, post-operative for photosensitive patients).
+**Product forms**:
+- Medical version (Qingnang prescription-grade, for post-op photosensitive patients).
 - Consumer version (Xingdun daily protection, "sunlight management").
-- Military version (Xuanwu tactical coating, infrared low reflection + UV shielding).
+- Military version (Xuanwu tactical coating, low infrared reflection + ultraviolet shielding).
 
-**R&D Path**: Spectral validation (Northwest UV base) → animal safety (mouse groups: nude mice/different coat colors/different UVB doses, monitoring serum 25(OH)D, CPDs, tumor rate) → **environmental fate assessment (V7.0 new, nanoparticle water/soil degradation rate, ecotoxicity)** → preclinical (photosensitive disease volunteers) → industrialization (StarOrbit investment incubates independent company).
+**R&D path**: spectral verification (Northwest UV base) → animal safety (grouped mice: nude/different coat colors/different UVB doses, monitoring serum 25(OH)D, CPDs, tumor rates) → **environmental-fate assessment (V7.0 new: nanoparticle water/soil degradation rates, eco-toxicity)** → preclinical (photosensitive-disease volunteers) → industrialization (independent company incubated by StarOrbit Investment).
 
-**Service Scope**: If industrialized, targeting consumers, medical institutions, military.
-**Contact Population**: Research stage limited to Northwest laboratory researchers; after industrialization differentiated by version (consumer/patient/military).
-**Underlying Significance**: If successful, disrupts global sunscreen industry; if environmental assessment fails, resolutely abandon—proving "technology for good" is not a slogan but a hard constraint with an exit mechanism.
+**Service scope**: if industrialized, consumers, medical institutions, the military.
+**Who it touches**: research stage limited to Northwest-lab researchers; post-industrialization by version (consumers/patients/military).
+**Deeper meaning**: if it succeeds, it overturns the global sunscreen industry; if the environmental assessment fails, it is abandoned decisively—proving "technology for good" is not a slogan but a hard constraint with an exit mechanism.
 
 ---
 
-### V8.0 Increment (Merged from Multiple Rounds of Discussion)
+### V8.0 Additions (merged from multiple discussion rounds)
 
-Physical Project Supplement
+Physical-project supplements
 
-**Toad Palace Plan (F28 Final)**:
-- Original "Western Light Plan" upgraded, core is infrastructure first: Qiming Glimmer (offline AI terminal + solar), PV power supply, Toad Palace communication (mountaintop fiber relay + micro signal base stations).
-- Coverage: not limited to west; included if meeting "below poverty line + unstable communication/electricity + has school or village."
-- Government relationship: desensitized annual report submitted to State Council; equipment bears "Government Rural Revitalization Supporting Facility" label, not Group LOGO.
-- Inner Mongolia/Tibet only build small three-in-one nodes (energy + communication + edge computing), purely serving border defense outposts, not Group commercial (iteration correction: from "triangle iron net main node" corrected to "Group main computing power halted, only retaining frontier outpost support nodes").
-- Three-in-one node specifications: standardized container module 40-foot, half buried underground; top foldable PV panels (50-100kW), belly energy storage compartment (lithium iron phosphate + vanadium flow battery), internal edge computing node (a few B to a dozen B, running only local tasks: communication AI noise reduction and translation, border surveillance AI, meteorological route AI, material management AI), Tianlian satellite ground terminal, shortwave radio backup. Peripheral hardened helicopter/large UAV takeoff and landing platform (15 meters square). Property rights transferred to user upon completion or twenty-year free-use agreement signed.
+**Chango Plan (F28 final)**:
+- The former "Western Brightness Plan" upgraded; the core is infrastructure first: Qiming Microglow (offline AI terminal + solar), PV power, Chango communication (mountaintop fiber-optic relay + micro signal base stations).
+- Coverage: not limited to the west—anywhere meeting "below the poverty line + unstable communication/power + has a school or village" is included.
+- Government relations: an annual desensitized report submitted to the State Council; equipment bears "Government Rural-Revitalization Supporting Facilities" labeling, not the group LOGO.
+- Inner Mongolia/Tibet: only small three-in-one nodes (energy + communication + edge compute), purely serving border posts, not group commerce (iterative correction: from "triangular iron-mesh main nodes" to "group main compute halted; only border-post support nodes retained").
+- Three-in-one node specs: standardized 40-foot container module, half-buried; top folding PV panels (50–100 kW), belly energy-storage cabin (LFP + vanadium-flow), internal edge-compute node (a few B to a dozen B parameters, running only local tasks: communication-AI noise reduction and translation, border-monitoring AI, weather-route AI, materials-management AI), Tianlian satellite ground terminal, shortwave radio backup. Peripheral hardened helicopter/large-drone landing pad (15 m square). Property transferred to the user upon completion or a twenty-year gratuitous-use agreement signed.
 
-**Qiming · Rural Academy (Loess Century Project Education Support, Special Article)**:
-- Positioning: education support belonging to "Qingnang · Loess Century Project," not an independent project. Each renovation area has one academy, using renovated idle village schools or newly built modular classrooms.
-- Curriculum system (rural livelihood courses, not traditional subjects): Grade 3 and above learn local grasses (alfalfa, sweet clover, weeds), recognize herbs (what licorice looks like, when to dig, how not to damage roots), understand water (read rain gauges, judge soil moisture); middle school stage covers PV panel cleaning, drip irrigation tape laying, brackish water desalination machine filter replacement, herb primary processing (slicing, drying, grading); high school stage covers ecological monitoring (Xuanwu sensors measuring wind speed/soil moisture/vegetation coverage), herb e-commerce (product photography, copywriting, logistics), cooperative management (bookkeeping, dividends, meeting rules).
-- Teacher model (local cultivation closed loop): do not send urban volunteer teachers; select middle school graduates from the area to send to Xinghe Academy or partner vocational schools to study "Ecosystem Steward" specialty (Group subsidizes tuition, sign return-service agreement); return after three years as "Technical Steward" (teach children, lead elderly, manage equipment, report data); wages shared by cooperative + government subsidy + Group project fees.
-- Intergenerational contract: each child participating in the century project establishes "Rural Archive" (growth record); upon adulthood may choose to stay local as ecological craftsman, pursue further study at Xinghe Academy, or work at other Group planets; Group promises "as long as you are willing to return, the position is always reserved."
-- To be confirmed: Ecosystem Steward specialty education level (secondary/vocational college/vocational undergraduate?); credit mutual recognition mechanism with Xinghe Academy; breach constraints for trainees leaving for urban work (whether training costs convert to interest-free debt?); whether Rural Academy curriculum aligns with national curriculum standards?
+**Qiming · Rural Academy (educational companion to the Loess Century Project, dedicated entry)**:
+- Positioning: the educational companion of the "Qingnang · Loess Century Project," not an independent project. Each restoration zone gets one academy, using a converted idle village school or a newly built modular classroom.
+- Curriculum (Hometown Livelihood courses, not traditional subjects): grade 3+ learns local grasses (alfalfa, sand-rocket, weeds), herbs (what licorice looks like, when to dig, how not to hurt the roots), and water (reading rain gauges, judging soil dryness); junior high learns PV-panel cleaning, drip-tape laying, brackish-water-desalination filter replacement, herb primary processing (slicing, sun-drying, grading); senior high learns ecological monitoring (Xuanwu sensors for wind speed/soil moisture/vegetation coverage), herb e-commerce (product photography, copywriting, logistics), cooperative management (bookkeeping, dividends, deliberation rules).
+- Faculty model (local-training loop): no volunteer-teaching college students sent from the city; junior-high graduates selected from the zone are sent to Xinghe Academy or partner vocational schools for the "Ecosystem Steward" major (group-funded tuition, homeward-service agreement signed); after three years they return as "Technical Stewards" (teach children, care for elders, manage equipment, report data); salaries co-borne by the cooperative, government subsidy, and group project fees.
+- Intergenerational contract: every child participating in the Century Project gets a "Hometown Archive" (growth record); upon adulthood they may freely choose to stay as an ecological craftsman, go deeper at Xinghe Academy, or work at other group planets; the group promises "as long as you are willing to return, the post is always reserved."
+- To be confirmed: the credential level of the Ecosystem Steward major (technical secondary / junior college / vocational bachelor?); credit-recognition with Xinghe Academy; breach constraints for students leaving for city work (do training costs convert to an interest-free debt?); whether Rural Academy curriculum aligns with the national curriculum.
 
-**Loess Plateau Century Project Details**:
-- Positioning: not "afforestation," but "scientific grassland restoration, precision herb restoration, photovoltaic slope protection" (iteration correction: from "large-scale afforestation" corrected to "century grass-shrub-herb composite ecological restoration").
-- Water system trio: brackish water desalination (primary water source, PV-driven reverse osmosis, concentrated brine directed to salt algae/Artemia culture ponds for zero discharge) + sky rainwater harvesting (auxiliary water source, micro rainwater harvesting cellar clusters, PV panel surfaces also serve as catchment areas) + photovoltaic pumping (power source, distributed PV surplus electricity pumps water to high-level reservoirs, gravity-fed irrigation).
-- Vegetation gradient: slope top grassland restoration (alfalfa, sweet clover, wheatgrass) → slope middle shrub herbs (wild jujube, forsythia, sea buckthorn) → gully bottom economic forest/moisture-loving herbs (walnut, jujube tree, anemarrhena, lily) → PV array area shade-tolerant herbs under panels (belamcanda, arisaema), grass between panels. No pure forest.
-- Job design three tiers: Tier 1 (anyone can do) slope protection workers, seedling workers, rainwater cellar managers, PV panel cleaners; Tier 2 (slightly higher skill) planters, harvesters, primary processors, quality inspectors (portable near-infrared spectrometers); Tier 3 (youth main force) desalination station O&M technicians, e-commerce and logistics workers, study tour receptionists.
-- Income structure: guaranteed ecological subsidy + piece-rate (herbs paid by weight, PV panel cleaning paid by panel) + dividends (cooperative unified sales, year-end dividends by share).
-- Century contract: signing parties local government (Party A), Xinghe Holding Group (Party B), rural cooperative (Party C); term one hundred years, implementation rules revised every ten years; after one hundred years facilities transferred to cooperative, Group retains priority procurement rights and brand usage rights.
-- Yellow River interface: annual "Yellow River Sediment Reduction Report" submitted as core KPI; Tiangong AI continuously monitors slope runoff, sediment content, groundwater level.
-- Shazhou Xinglian (PV desert control): PV desert control + under-panel planting (licorice/cistanche/goji/astragalus) + smart drip irrigation + brackish water desalination, aligned with national Three-North Project.
+**Loess Plateau Century Project details**:
+- Positioning: not "tree planting," but "scientific grass restoration, precision herbal restoration, PV slope protection" (iterative correction: from "mass afforestation" to "century-long grass-shrub-herb composite ecological restoration").
+- Water-system trio: brackish-water desalination (main source; PV-driven reverse osmosis; concentrated brine channeled into salt-algae/brine-shrimp ponds with zero discharge) + sky rain harvesting (secondary source; micro cellar cluster; PV panel surfaces doubling as rain-catchment fields) + PV pumping (power source; surplus distributed PV lifts water to high-level reservoirs; gravity-fed irrigation).
+- Vegetation gradient: slope tops back to grass (alfalfa, sand-rocket, wheatgrass) → mid-slopes shrub herbs (jujube, forsythia, sea buckthorn) → gully bottoms economic forest/moisture-loving herbs (walnut, jujube, anemarrhena, lily) → PV-array zones shade-tolerant herbs under panels (shegan, tiannanxing), grass between panels. No pure forests.
+- Three job layers: layer 1 (everyone can do) slope-keeper, seedling-raiser, rain-cellar manager, PV-panel cleaner; layer 2 (somewhat technical) planter, harvester, primary-processor, quality inspector (portable near-infrared spectrometer); layer 3 (youth mainstay) desalination-station operator, e-commerce and logistics clerk, study-tour host.
+- Income structure: guaranteed ecological subsidy + piecework (herbs by kilo, PV panels by panel) + dividends (cooperative unified sales, year-end per-share dividends).
+- Century contract: signing parties are the local government (Party A), Xinghe Holdings Group (Party B), and the village cooperative (Party C); term of 100 years, implementation rules revised every ten years; after a hundred years facilities transfer to the cooperative, the group retaining priority-purchase rights and brand-usage rights.
+- Yellow River interface: an annual "Sediment-Reduction Report into the Yellow River" as the core KPI; Tiangong AI continuously monitors slope runoff, sediment content, and groundwater level.
+- Sand-Sea Star-Link (PV sand control): PV sand control + under-panel cultivation (licorice/cistanche/goji/astragalus) + smart drip irrigation + brackish-water desalination, interfacing with the national Three-North Project.
 
-**Xingyi Store Supplement**:
-- Store standard: AED defibrillator + first aid kit (employees retrained in CPR annually); 35°C warm water + room temperature water; eco-friendly paper cups (uniformly produced by Xinghe hardware supply chain, single-use plastic cups prohibited); free charging ports (USB-C and wireless charging); benches and air conditioning (open rest area, seating available without purchase).
-- Employee protection: emergency priority (immediately assist if someone faints, revenue loss borne by company); zero-liability theft (theft within surveillance coverage does not hold employees accountable); advance reimbursement (emergency advances fully reimbursed within 24 hours); complete protection chain for courageous acts (full medical expense coverage + Qingnang priority channel + wages paid during hospitalization + one-time consolation payment of local average monthly wage × 3 + honor record "Starlight Medal" + company sends personnel to assist with guardianship).
-- Elderly visit public welfare (Xingyi + Qingnang joint): quarterly, employees volunteer, counted as paid public welfare hours; blood pressure monitors (logo on back), rice, flour, grain, oil (shelf life entered into Qiming system, automatic reminder for return visit 7 days before expiry), small appliances (rice cookers, thermos cups); each prefecture-level city equipped with one "Star Artisan" (directly employed by company) free appliance repair for solitary elderly; data desensitized (only recording "certain province certain city certain street + blood pressure value + medical visit recommendation"), monthly desensitized report submitted to local poverty alleviation office.
-- Xingyi · Medicine Cabinet: same formula multiple forms display (one compartment displays five forms: decoction/concentrated pill/capsule/orally disintegrating tablet/transdermal patch), volunteers teach villagers "no hot water choose pills, no water choose orally disintegrating tablets, don't want to take medicine choose patches"; legal entity: OTC drugs sold by Qingnang Medical holding "Drug Business License," Xingyi only provides venue charging venue fees and service fees.
-- Emergency responsibility isolation (Xinghe Emergency Volunteer Service Center): AED property rights registered under independent private non-enterprise unit (Civil Affairs Bureau registered, supervisory unit affiliated with Red Cross); employees sign "Emergency Volunteer Service Agreement" with volunteer center (purely voluntary, unpaid, non-occupational); wear volunteer center vests when performing rescue; qualification closed loop (file AED with local health commission, connect to 120 dispatch platform, employees hold Red Cross "First Aider Certificate"); dual-track insurance (volunteer center special emergency liability insurance annual premium approximately 200 yuan/person coverage 1 million + Group emergency fallback pool single pool cap 50 million); on-site messaging (post "Emergency Volunteer Service Public Notice"); Civil Code Article 184 voluntary emergency rescue characterization.
+**Xingyi store supplements**:
+- Store standard: AED + first-aid kit (employees retrained in CPR annually); 35°C warm + room-temperature water; eco-friendly paper cups (uniformly produced by the Xinghe Hardware supply chain; single-use plastic cups banned); free charging ports (USB-C and wireless); benches and air conditioning (open rest area—non-customers may sit).
+- Employee protection: emergency priority (if a customer collapses, rescue immediately; revenue loss borne by the company); zero-liability theft (theft within camera coverage does not punish employees); advance reimbursement (emergency advances reimbursed in full within 24 hours); complete act-of-courage protection chain (full medical coverage + Qingnang priority channel + full salary during hospitalization + one-time condolence payment of 3× the local monthly average wage + "Starlight Medal" honor entry + company staff assisting guardians).
+- Elderly-visit public welfare (Xingyi + Qingnang joint): quarterly, employees volunteer counted as paid public-welfare hours; blood-pressure monitor (logo on the back), rice/flour/oil (shelf life logged in the Qiming system; automatic reminder 7 days before expiry), small appliances (rice cooker, thermos); each prefecture-level-city store has one "Star Craftsman" (direct company hire) repairing home appliances free for elderly people living alone; data desensitized (only "province/city/street + blood-pressure reading + advised-medical-visit reminder"), monthly desensitized report submitted to the local poverty-alleviation office.
+- Xingyi · Medicine Cabinet: same-formula-multi-form display (one shelf carries five forms: decoction / concentrated pills / capsules / orally-disintegrating tablets / transdermal patches); volunteers teach villagers "choose pills without hot water, orally-disintegrating tablets without any water, patches if you don't want to take medicine"; legal entity: OTC drugs sold by Qingnang Healthcare holding a Pharmaceutical Business License, with Xingyi providing the venue for venue and service fees.
+- First-aid liability isolation (Xinghe First-Aid Volunteer Service Center): AED property registered with an independent private non-enterprise unit (registered with the civil-affairs bureau, Red Cross as supervising authority); employees sign a "First-Aid Volunteer Service Agreement" with the center (purely voluntary, unpaid, non-job-duty); rescuers wear the center's vests; qualification loop (AED filing with the local health commission, connection to the 120 dispatch platform, employees holding Red Cross First-Aider Certificates); dual-track insurance (the center's special first-aid liability insurance ~200 yuan/year per person, coverage 1 million yuan + the group first-aid backstop pool capped at 50 million yuan); on-site wording (posted "First-Aid Volunteer Service Notice"); characterization under Article 184 of the Civil Code for voluntary first aid.
 
-**Youzhun (Mobile Laboratory Vehicle) Details**: Front cabin command console (Tianlian satellite communication, BeiDou positioning, Xuanwu security monitoring screen, Tiangong edge AI voice interaction); middle cabin dry zone (negative pressure clean bench, portable mass spectrometer, handheld gene sequencer, microscope, centrifuge, magnetic + shock-absorbing lock fixed) + wet zone (water operation table, foldable sampling arm, vehicle-mounted ROV underwater robot); rear cabin (two folding hammocks, mini kitchen, water tank 200 liters PV desalinated, waterless toilet, air conditioning); Tiangong edge AI (13B parameters running locally) real-time water quality data analysis; transformable fortress mode (eight hydraulic supports + airtight seal).
+**Peregrine (mobile lab) details**: front cabin command console (Tianlian satellite comms, BeiDou positioning, Xuanwu safety-monitoring screens, Tiangong edge-AI voice interaction); mid cabin dry zone (negative-pressure clean bench, portable mass spectrometer, handheld gene sequencer, microscope, centrifuge, secured by magnetic + shock-proof locks) + wet zone (water-operation bench, folding sampling arm, vehicle-mounted ROV underwater robot); rear cabin (two folding hammocks, micro kitchen, 200-liter water tank with PV desalination, waterless toilet, air conditioner); Tiangong edge AI (13B parameters, local) analyzes water-quality data in real time; transformable fortress mode (eight hydraulic legs + airtight sealing).
 
-**Xingdun · Photoprotection Series Details**: Photonic crystals + rare earth upconversion nanoparticles; blocking layer (zinc oxide/titanium dioxide modified lattice, Bragg scattering for UVA, narrow-band window opening for UVB golden band); conversion layer (rare earth nanoparticles convert residual UVA into red/near-infrared light promoting repair); blue light transmission (405-420nm Cutibacterium acnes endogenous photosensitizer absorption peak antibacterial). Three product versions: medical version (Qingnang prescription-grade), consumer version (Xingdun daily protection "sunlight management"), military version (Xuanwu tactical coating, infrared low reflection + UV shielding). R&D path: spectral validation → animal safety (mouse groups: nude mice/different coat colors/different UVB doses, monitoring serum 25(OH)D, CPDs, tumor rate) → environmental fate assessment (nanoparticle water/soil degradation rate, ecotoxicity) → preclinical → industrialization (StarOrbit investment incubates independent company). If environmental assessment fails, resolutely abandon.
+**Xingdun · Light-Shield Series details**: photonic crystals + rare-earth up-conversion nanoparticles; blocking layer (zinc-oxide/titanium-dioxide modified lattice, Bragg scattering for UVA, a narrowband window for the golden UVB band); conversion layer (rare-earth nanoparticles converting residual UVA into red/near-infrared to promote repair); blue-light pass-through (405–420 nm, the endogenous-photosensitizer absorption peak of Cutibacterium acnes, antibacterial). Three product versions: medical (Qingnang prescription-grade), consumer (Xingdun daily "sunlight management"), military (Xuanwu tactical coating, low infrared reflection + ultraviolet shielding). R&D path: spectral verification → animal safety (grouped mice: nude/different coat colors/different UVB doses, monitoring serum 25(OH)D, CPDs, tumor rates) → environmental-fate assessment (nanoparticle water/soil degradation rates, eco-toxicity) → preclinical → industrialization (independent company incubated by StarOrbit Investment). Abandoned decisively if the environmental assessment fails.
 
-**StarCloud Tower/Chenhui Tower/Honor Hall/Civilization Galaxy Corridor (Three Towers One Corridor)**:
-- StarCloud Tower (Tower of Life): spiral crystal, glowing at night, lights up personal star when user activates USB; budget 100 million.
-- Chenhui Tower (Enterprise Transparency Tower): flat disc + central light column, displaying enterprise star map, employee stars, product stars, R&D dark stars; budget 100 million.
-- Honor Hall/Return to Source (Final Resting Place): sunken dome commemorating sages; dome embedded with red LED micro-dot matrix forming "From the people, to the people"; budget 100 million.
-- Civilization Galaxy Corridor: Journey (ancient → modern → War of Resistance, bright → dark) + Figure Hall (extremely dark stars) + Destination (revival → modern → future, dark → bright) + Turning Wall inscription ("Life is life... full marks"); budget approximately 100 million.
-- Three halls total approximately 300 million, site selected at Zhanjiang seaside.
+**Nebula Tower / Chenhui Tower / Hall of Honor / Civilization Galaxy Corridor (three towers and one corridor)**:
+- Nebula Tower (Tower of Life): spiral crystal, glowing at night; a user's personal star lights up when their USB drive is activated; budget 100 million yuan.
+- Chenhui Tower (Corporate-Transparency Tower): flat disc + central light column, displaying the corporate star map, employee stars, product stars, and R&D dark stars; budget 100 million yuan.
+- Hall of Honor / Return to the Source (resting place of the dead): a sunken dome commemorating the worthy; the dome interior embeds a red-LED micro-dot matrix forming "from the people, and to the people"; budget 100 million yuan.
+- Civilization Galaxy Corridor: the road here (ancient → modern → the War of Resistance, bright → dim) + the figures hall (the dimmest stars) + the road ahead (rejuvenation → modernity → the future, dim → bright) + the Turning Wall inscription ("Life is life... a perfect score"); budget about 100 million yuan.
+- The three halls total about 300 million yuan, sited by the sea in Zhanjiang.
 
 ## Chapter 10 Safety and Emergency Layer
 
-### 10.1 Xingmai System (Campus/Personal Safety Guardian)
+### 10.1 Xingmai System (campus/personal safety guardian)
 
-**Definition**: A proprietary wearable safety terminal for internal use within Xinghe Academy, not sold to external markets.
+**Definition**: a wearable safety terminal exclusive to Xinghe Academy, not sold on the external market.
 
-**Terminal Form Factor**: Students choose their own at enrollment—pendant, ear stud, wristband, ankle band, brooch, or embedded uniform button. A customization day is held once per semester, with selectable materials (ceramic/titanium alloy/recycled resin), colors, and textures. The core chip is the size of a fingernail; once encapsulated, it looks like jewelry.
+**Terminal forms**: students choose at enrollment—pendant, ear stud, wristband, ankle band, brooch, or embedded in the school-uniform button. A customization day opens once per semester, with choices of material (ceramic/titanium/recycled resin), color, and texture. The core chip is fingernail-sized; once packaged it looks like an ornament.
 
-**Service Scope**: Xinghe Academy only (full chain from headquarters kindergarten through university, plus provincial middle/high school branches).
-**Population Served**: Registered students and staff of Xinghe Academy.
-**Admission Requirements**: Sign the *Xinghe Academy Enrollment Agreement* prior to enrollment; parents confirm awareness of and consent to the Xingmai system's data usage rules (including limited data push under emergency conditions).
+**Service scope**: Xinghe Academy only (the full chain from headquarters kindergarten to university, plus provincial junior-high/high-school branches).
+**Who it touches**: enrolled students and faculty of Xinghe Academy.
+**Access condition**: the "Xinghe Academy Enrollment Agreement" is signed before enrollment, with parents acknowledging and consenting to the Xingmai system's data-use rules (including limited data pushes in emergencies).
 
-**Edge AI Determination (completed locally, not routed through servers)**:
-- Layer 1 · Vital Sign Hard Red Lines: Heart rate persistently below 35 or above 220; blood oxygen below 85%; body temperature above 41°C or below 32°C. Triggers "Xingmai · Emergency Rescue."
-- Layer 2 · Motion Pattern Soft Recognition: Self-harm signatures (high-frequency repetitive sharp-instrument cutting at the wrist, free-fall prior to jumping, drowning motions); assault signatures (passive acceleration from being struck, spatial compression from multiple-person encirclement). Active calibration of normal movement patterns during the first week of enrollment; no false alarms thereafter.
-- Layer 3 · Environmental Sensing Assistance: No facial-recognition cameras on campus. Each building is equipped with one "Xuanwu Safety Node" (palm-sized box) that only receives wristband emergency signals to confirm floor location. No audio recording, no video recording, no collection of routine Bluetooth handshakes.
+**Edge-AI adjudication (completed locally, never via servers)**:
+- Layer 1 · vital-sign hard red lines: heart rate persistently below 35 or above 220; blood oxygen below 85%; body temperature above 41°C or below 32°C. Triggers "Xingmai · Emergency."
+- Layer 2 · motion-pattern soft recognition: self-harm signatures (repetitive sharp cutting at the wrist, free-fall before a jump, drowning motions); other-harm signatures (passive acceleration from being struck, multi-person crowding and spatial squeezing). Active calibration of normal motion patterns during the first enrollment week, eliminating false positives thereafter.
+- Layer 3 · environment-perception assistance: no facial-recognition cameras on campus; each building has one "Xuanwu safety node" (a palm-sized box) receiving only the wristband's emergency signal to confirm floor location. No audio recording, no video recording, no daily Bluetooth handshake collection.
 
-**Response Network (0.5 seconds to 3 minutes)**:
-- 0.5 seconds: Wristband local AI determines abnormality, triggers alarm.
-- 1 second: Bluetooth signal reaches the building's Xuanwu node, confirms floor location, pushes to three terminals (building Xingmai Outpost, Campus Security Office, Dormitory Management Department).
-- 1 minute: Xingmai Outpost physician departs with emergency kit; security patrol seals the perimeter.
-- 3 minutes: Central infirmary ambulance (electric, silent) arrives at the building entrance.
+**Response network (0.5 seconds to 3 minutes)**:
+- 0.5 s: the wristband's local AI adjudicates an anomaly and triggers the alarm.
+- 1 s: the Bluetooth signal reaches this building's Xuanwu node, confirming floor location and pushing to three terminals (this building's Xingmai outpost, campus security office, dormitory management).
+- 1 min: the outpost physician departs with a first-aid kit; the security patrol seals off the periphery.
+- 3 min: the central school clinic's ambulance (electric, silent) arrives downstairs.
 
-**Campus Hospital and Xingmai Outposts**:
-- Central Flagship Campus Hospital: Grade-A tertiary hospital standards; handles surgery, emergency care, inpatient observation.
-- Dormitory building micro-clinics (Xingmai Outposts): Located on the first or second floor of each dormitory building; staffed by one Qingnang-assigned physician (rotating shifts, holds emergency medicine license) + one Xuanwu safety officer. Equipped with AED, defibrillator, emergency kit, basic suturing equipment, oxygen bag, glucometer, blood pressure monitor, and medications for common acute allergies/asthma/cardiac conditions. 24-hour duty; students experiencing nighttime palpitations, menstrual pain, or anxiety attacks may knock directly—no appointment, no counselor signature required.
+**School clinic and Xingmai outposts**:
+- Central flagship school clinic: tertiary-hospital standard, handling surgery, first aid, and inpatient observation.
+- Dormitory micro-clinics (Xingmai outposts): first or second floor of every dormitory building, staffed around the clock by a Qingnang posted physician (rotating shifts, first-aid licensed) + one Xuanwu safety officer. Equipped with AED, defibrillator, first-aid kit, basic suturing equipment, oxygen bag, glucometer, blood-pressure monitor, and common acute allergy/asthma/cardiac medications. Open 24 hours—students with midnight palpitations, menstrual pain, or anxiety attacks may knock directly, no appointment, no counselor sign-off needed.
 
-**Privacy Ironclad Lines (V7.0 Amendment)**:
-- Data Ownership: All raw physiological data generated by the wristband is legally owned by the student.
-- Non-Alarm State: Campus physicians, Qingnang physicians, Qiming AI, and parents have no authority to remotely read wristband data. Students undergoing checkups at the Outpost must authorize via personal USB insertion.
-- Alarm State: The building's Xingmai Outpost physician automatically gains read access to the 5-minute pre-alarm and 5-minute post-alarm buffer for emergency assessment. After emergency care concludes, data is re-encrypted; the physician has no authority to retrospectively access earlier records.
-- **Guardian Clause (Compliance Amendment, pursuant to Article 72 of the *Law on the Protection of Minors*, Articles 28/31 of the *Personal Information Protection Law*, and the *Regulations on the Protection of Children's Personal Information Online*)**: For wristband data of students under 14, processing requires separate guardian consent; guardians legally enjoy the right to view, correct, delete, and withdraw consent—a "Parent Workbench" is established: parents may at any time view de-identified summaries of their child's health/behavior data at school, export, correct, or delete (for students aged 14 and above, parental viewing rights are exercised per the student's own consent mechanism). The "personal data rights" principle is retained as a product ethics position but **does not constitute exclusion of statutory guardian rights**. Routine data is not proactively pushed and not used for behavioral analysis; it remains bound by privacy ironclad lines and absolute prohibitions.
-- Absolute Prohibition: No person (including founders, CEO, homeroom teachers) has authority to retrieve wristband historical tracking for "behavioral analysis," "romantic surveillance," or "truancy tracking." Violators are dismissed and held legally liable.
-- **Right-to-Life Exception**: When suicide/self-harm motions trigger an alarm, only the alert level + location + recommended preparation supplies are pushed to AI nodes; raw heart rate waveforms and historical conversation records do not leave the USB; natural persons do not directly view raw data.
+**Privacy iron lines (V7.0 revised)**:
+- Data ownership: all raw physiological data generated by the wristband is legally owned by the student.
+- Non-alarm state: school doctors, Qingnang physicians, Qiming AI, and parents have no right to read wristband data remotely. A student's clinic visit requires swiping their USB drive for authorization.
+- Alarm state: this building's outpost physician automatically gains read access to a 5-minute-before/5-minute-after cache for first-aid judgment. After the rescue, the data is re-encrypted; the physician may not trace earlier records.
+- **Guardian clause (compliance revision, per Article 72 of the Law on the Protection of Minors, Articles 28/31 of the Personal Information Protection Law, and the Provisions on Cyber Protection of Children's Personal Information)**: for students under 14, wristband-data processing requires the guardian's separate consent; the guardian enjoys statutory rights to view, correct, delete, and withdraw consent—a "Parent Workbench" is provided: parents may view, export, correct, and delete desensitized summaries of their child's school health/behavior data at any time (for students 14 and above, parental viewing follows the student's own consent mechanism). The "my data rights" philosophy remains a product-ethics position but **does not exclude the statutory guardian's rights**. Daily data is not proactively pushed and not used for behavior analysis, still bound by the privacy iron lines and absolute prohibitions.
+- Absolute prohibition: no person (including the founder, CEO, or homeroom teacher) may pull wristband historical traces for "behavior analysis," "romance investigation," or "truancy tracking." Violators are dismissed and held legally liable.
+- **Life-right exception**: upon a suicide/self-harm action triggering an alarm, only the alert level + location + recommended supplies are pushed to the AI node; raw heart-rate waveforms and historical conversations never leave the USB drive; no natural person directly views raw physiological data.
 
-**Underlying Significance**: Between "absolute privacy" and "life safety," AI serves as the intermediate layer—humans cannot see raw data, but AI can issue alerts. This is the "third path" of technology ethics.
+**Deeper meaning**: between "absolute privacy" and "life safety," AI serves as the middle layer—humans cannot see raw data, but AI can raise the alarm. This is the "third path" of technology ethics.
 
-### 10.2 Xinyu System (Psychological Guardian)
+### 10.2 Xinyu System (psychological guardian)
 
-**Definition**: An internal psychological counseling system for Xinghe Academy; no fixed counseling rooms, no queue-number machines.
+**Definition**: the counseling system inside Xinghe Academy, with no fixed counseling rooms and no queuing-number machines.
 
-**Service Scope**: Registered students of Xinghe Academy only.
-**Population Served**: Students self-book; same-sex physician preference (male students default to male physicians, female students default to female physicians).
+**Service scope**: enrolled students of Xinghe Academy only.
+**Who it touches**: the student books personally; same-gender counselor preferred (males default to male counselors, females default to female counselors).
 
-**Booking Method**: Students submit bookings to the "Qingnang · Xinyu" system via any terminal (USB inserted into Qiming screen, Xingmai terminal voice wake, Xingyi storefront booking).
+**Booking method**: the student submits a booking to the "Qingnang · Xinyu" system from any terminal (USB plugged into a Qiming screen, Xingmai voice wake-up, or Xingyi store booking).
 
-**The System Asks Only Three Questions**: Would you prefer a male or female counselor? Where would you like to meet? What time slot would you prefer?
+**The system asks only three things**: do you want a male or female counselor? Where would you like to meet? What time slot do you prefer?
 
-**Available Locations**: Café corner, badminton court rest area, library top-floor terrace, quiet pod, Gobi-Xinglian base licorice field edge (requires 3-day advance travel booking), any campus corner.
+**Optional locations**: a coffee-shop corner, the badminton-hall rest area, the library rooftop terrace, a silent pod, the licorice-field edge at the Sand-Sea Star-Link base (travel booked 3 days ahead), or any campus corner you are willing to go to.
 
-**Counselor Standards**:
-- No white coats, no medical records folders, no audio recording.
-- Conversation content is encrypted and written to a local partition on the student's USB; even the counselor cannot access it afterward. Only the student can replay via biometric authentication.
-- After three consecutive no-shows, the system sends only one message: "If you're not ready yet, I'll still be here next week."
-- Same-sex physician preference: Male students default to male physicians, female students default to female physicians. When special circumstances require opposite-sex physician intervention, the student must be informed in advance, explicit consent obtained, and a same-sex attendant present throughout.
+**Counselor norms**:
+- No white coats, no medical-records folder, no recording.
+- Conversation content is encrypted into the student's USB-drive local partition; even the counselor cannot review it afterward. Only the student, with biometric verification, can replay it.
+- After three consecutive no-shows, the system sends one message only: "If you are not ready yet, I will still be here next week."
+- Same-gender counselor preference: males default to a male counselor, females to a female counselor. When a cross-gender counselor is needed for special reasons, the student must be informed in advance, explicit consent obtained, and a same-gender caregiver must be present throughout.
 
-**Interface with the *Mental Health Law* (Compliance Supplement)**:
-- Xinyu is positioned as "psychological support and counseling" and **does not engage in psychotherapy or diagnosis of mental disorders** (Article 23 of the *Mental Health Law*: psychological counselors may not engage in psychotherapy or diagnosis and treatment of mental disorders); upon identifying suspected severe mental disorders, the duty is to **recommend treatment at a compliant medical institution** and initiate a closed-loop referral (Article 23, Paragraph 3).
-- **Record Retention Period Policy (no unified legal provision; platform self-determined to hedge the gap)**: Local USB counseling records automatically convert to sealed status upon student graduation; after 5 years sealed with no mandatory reporting circumstances, cryptographic destruction is executed; parents/school authorities cannot access complete conversation records (only referral medical summaries).
+**Interface with the Mental Health Law (compliance supplement)**:
+- Xinyu is positioned as "psychological support and counseling" and **does not engage in psychotherapy or diagnosis of mental disorders** (Article 23 of the Mental Health Law: counseling personnel may not engage in psychotherapy or the diagnosis/treatment of mental disorders); upon identifying a suspected serious mental disorder, its duty is to **advise visiting a qualified medical institution** and activate the referral loop (Article 23, paragraph 3).
+- **Records-retention policy (the law sets no unified rule; the platform self-defines to hedge the gap)**: USB-local counseling records automatically enter sealed state upon graduation; after 5 sealed years with no mandatory-report circumstances, cryptographic destruction executes; parents/school may not review complete conversation records (only referral medical summaries).
 
-- The Xinyu system handles only general psychological distress, academic pressure, and interpersonal relationships.
-- If a counselor identifies severe mental disorders during conversation (e.g., major depression with suicidal plan, prodromal schizophrenia), **mandatory referral** must be initiated: immediate notification to the campus hospital psychiatric department (Xinghe Academy campus hospital maintains psychiatric department per Grade-A tertiary standards); a licensed physician assesses and decides whether to notify parents/initiate hospitalization. Xinyu's "no recording" rule yields to the *Mental Health Law*'s mandatory reporting obligation in mandatory referral scenarios, but only medical summaries are referred—not complete conversation records.
+- Xinyu handles only ordinary psychological distress, academic pressure, and interpersonal relationships.
+- If a counselor identifies a serious mental disorder during conversation (e.g., major depression with a suicide plan, prodromal schizophrenia), a **mandatory referral** must start: immediately notify the school clinic's psychiatric department (Xinghe Academy's school clinic is psychiatric-department-equipped to tertiary-hospital standard), where a licensed physician assesses and decides whether to notify parents/admit. Xinyu's "no recording" rule yields to the Mental Health Law's mandatory-report duty in mandatory-referral scenarios—but only the medical summary is referred, never complete conversation records.
 
-**Underlying Significance**: The stigma of psychological counseling stems from "going to the counseling room = being ill." Xinyu turns counseling into "meeting somewhere to talk," making psychological support as natural as meeting a friend—while retaining the legal bottom line of mandatory referral.
+**Deeper meaning**: the stigmatization of counseling comes from "going to the counseling room = being sick." Xinyu turns counseling into "meeting someone somewhere to talk," making psychological support as natural as meeting a friend—while preserving the legal bottom line of mandatory referral.
 
 ### 10.3 Shazhou and Rescue System
 
-**Definition**: A Gobi mobile emergency platform integrating research, rescue, and communications functions.
+**Definition**: a Gobi mobile emergency platform combining research, rescue, and communication.
 
-**Four Shazhou Vessels**: Central flagship "Guitu" + peripheral "Panshi," "Zhenfeng," "Tuojiang."
-- Central Flagship: Underground hangar in the base core zone; mobile emergency command + large-scale rescue platform + field luxury laboratory. Carries large communications balloon (tethered, 500m altitude) and micro nuclear power validation reactor (if policy permits).
-- Three Peripheral Vessels: Distributed in equilateral triangle formation at 80–120 km radius from the base center. Responsible for patrol, Shamai node maintenance, winter snowstorm/grassland fire emergency response.
-- Five-Mode Propulsion: Anchored walking spokes, giant low-pressure tracks, propeller glide, jet propulsion, quadruped mechanical legs.
-- Sandstorm Resistance: Positive-pressure sealing, zero-visibility navigation, survival cabin (30 persons × 72 hours food/water, Qingnang emergency surgical table).
-- Rescue Mechanism: Alarm received → Tiangong plans route → releases Tuofeng drone for advance arrival (airdrop communications relay + emergency kit + positioning beacon) → hydraulic docking bridge/winch tow/bottom rescue lift cabin → reverse along original route.
+**Four Shazhou ships**: central flagship "Return" + peripheral "Bedrock," "Windward," "Frontier."
+- Central flagship: underground hangar in the base core; mobile emergency command + large rescue platform + field luxury laboratory. Carries a large tethered communication balloon (lofted to 500 meters) and a micro nuclear-power verification reactor (if policy permits).
+- Three peripheral ships: an equilateral triangle centered on the base at 80–120 km radius. Patrols, Shamai-node maintenance, winter snow-disaster/grassland-fire emergencies.
+- Five-mode propulsion: anchor-step wheels, giant low-pressure tracks, propeller sliding, jet propulsion, quadruped mechanical legs.
+- Sandstorm resistance: positive-pressure sealing, zero-visibility navigation, survival cabin (30 people, 72 hours of food and water, Qingnang emergency operating table).
+- Rescue mechanism: call received → Tiangong plans the route → camel drones released ahead (airdropping comms relay + first-aid kit + locating beacon) → hydraulic docking bridge / winch drag / bottom rescue lift → reverse back along the original route.
 
-**Service Scope**: 80–120 km patrol around Xingyuan Base, rescue, research support, winter emergency response.
-**Population Served**: Group researchers, field workers, persons in distress (including non-Group personnel; rescue is free of charge).
-**Underlying Significance**: Transforms "rescue" from a high-cost operation by professional teams into a default function of Gobi infrastructure, ensuring no-man's-land is never without response.
+**Service scope**: 80–120 km patrol/rescue/research support around the Star-Abyss base, winter emergencies.
+**Who it touches**: group researchers, field workers, persons in distress (including non-group personnel; rescue is free).
+**Deeper meaning**: turning "rescue" from a high-cost professional-team action into a default function of Gobi infrastructure, so that no-man's-land no longer goes unanswered.
 
 ---
 
-### V8.0 Increment (Consolidated from Multiple Discussion Rounds)
+### V8.0 Additions (merged from multiple discussion rounds)
 
-Safety and Emergency Supplement
+Safety and emergency supplements
 
-**Xingmai System Details**:
-- Hardware form factor: Students choose pendant/ear stud/wristband/ankle band/brooch/embedded uniform button at enrollment; customization day held once per semester; selectable materials (ceramic/titanium alloy/recycled resin), colors (Qiming Gold/Tiangong Silver/Qingnang Cyan/Xuanwu Black), textures (matte/star-map relief/blank); core chip fingernail-sized, looks like jewelry once encapsulated.
-- Edge AI three-layer recognition (all local, not routed through campus WiFi/base stations/servers): ① Vital sign hard red lines (heart rate persistently below 35 or above 220, dynamically adjusted by age; blood oxygen below 85%; body temperature above 41°C or below 32°C → triggers Xingmai emergency rescue) ② Motion pattern soft recognition (self-harm signatures: high-frequency repetitive sharp-instrument cutting at wrist, free-fall prior to jumping, drowning motions; assault signatures: passive acceleration waveform from being struck, spatial compression pattern from multiple-person encirclement—Bluetooth-sensed abnormal surrounding wristband density + abnormal self-posture; false-alarm filtering: students actively calibrate and mark "my normal movement patterns" during first week of enrollment) ③ Environmental sensing assistance (each building equipped with Xuanwu Safety Node, only receives wristband emergency signals to confirm floor location; no audio recording, no video recording, no collection of routine Bluetooth handshakes).
-- Response network: 0.5s wristband local determination of abnormality → 1s Bluetooth to building Xuanwu node confirms floor, pushes to three terminals (Xingmai Outpost/Campus Security Office/Dormitory Management Department) → 1min Outpost physician departs with emergency kit + patrol seals perimeter → 3min Central infirmary ambulance (electric, silent) arrives at building entrance.
-- Campus hospital and Xingmai Outposts: Central flagship campus hospital per Grade-A tertiary standards; dormitory building micro-clinics (Xingmai Outposts) on first or second floor of each building, staffed by Qingnang-assigned physician (rotating shifts, holds emergency medicine license) + Xuanwu safety officer, equipped with AED/defibrillator/emergency kit/suturing equipment/oxygen bag/glucometer/blood pressure monitor/medications for common acute allergies, asthma, cardiac conditions; 24-hour duty; students experiencing nighttime palpitations, menstrual pain, or anxiety may knock directly—no appointment, no counselor signature required.
-- Privacy ironclad lines: Data ownership belongs to the student; non-alarm state—campus physicians/Qingnang physicians/Qiming AI/parents have no authority to remotely read; alarm state—building Outpost physician automatically gains 5-min pre and 5-min post buffer read access, re-encrypted after emergency care concludes; parents have no authority (even for minors)—parents provide informed consent via enrollment agreement; absolute prohibition (no person has authority to retrieve historical tracking for behavioral analysis/romantic surveillance/truancy tracking; violators dismissed and held legally liable); right-to-life exception (only alert level + location + recommended preparation supplies pushed; raw heart rate waveforms/historical conversations do not leave USB).
-- False alarm and abuse protection: Students may proactively press "I'm fine" to cancel alarm; exceeding 3 times per month prompts "Do you need recalibration?"—no punishment, no record, no parental notification; consecutive false alarms may apply for "scenario exemption" written to local whitelist.
-- Pending confirmation: Xingmai hardware purchase and data ownership terms for non-Academy users; interface between Xingmai parental no-authority clause and the *Law on the Protection of Minors*.
+**Xingmai system details**:
+- Hardware forms: students choose at enrollment among pendant/ear stud/wristband/ankle band/brooch/uniform-button embedding; a customization day each semester; material choices (ceramic/titanium/recycled resin), colors (Qiming gold/Tiangong silver/Qingnang teal/Xuanwu black), textures (matte/star-map relief/blank); core chip fingernail-sized, packaged to look like an ornament.
+- Three-layer edge-AI recognition (all local, never via campus WiFi/base stations/servers): ① vital-sign hard red lines (heart rate persistently below 35 or above 220, adjusted dynamically by age; blood oxygen below 85%; temperature above 41°C or below 32°C → triggers Xingmai emergency) ② motion-pattern soft recognition (self-harm signatures: repetitive sharp cutting at the wrist, free-fall before a jump, drowning motions; other-harm signatures: passive acceleration waveform from being struck, multi-person crowding and squeezing patterns—Bluetooth sensing of abnormal surrounding-wristband density + abnormal own posture; false-positive filtering: during the first enrollment week students actively calibrate and mark "my normal motion patterns") ③ environment-perception assistance (each building has a Xuanwu safety node receiving only the wristband's emergency signal to confirm floor location; no audio recording, no video, no daily Bluetooth handshake collection).
+- Response network: 0.5 s wristband local-AI anomaly adjudication → 1 s Bluetooth to this building's Xuanwu node confirming floor, pushing to three terminals (Xingmai outpost/campus security/dorm management) → 1 min outpost physician departs with first-aid kit + patrol seals periphery → 3 min central school-clinic ambulance (electric, silent) arrives downstairs.
+- School clinic and Xingmai outposts: central flagship clinic at tertiary-hospital standard; dormitory micro-clinics (Xingmai outposts) on the first or second floor of every dorm building, staffed around the clock by a Qingnang posted physician (rotating, first-aid licensed) + one Xuanwu safety officer, equipped with AED/defibrillator/first-aid kit/suturing equipment/oxygen bag/glucometer/blood-pressure monitor/common acute allergy-asthma-cardiac medications; 24-hour duty—students with midnight palpitations/menstrual pain/anxiety may knock directly, no appointment, no counselor sign-off.
+- Privacy iron lines: data ownership rests with the student; non-alarm state—school doctors/Qingnang physicians/Qiming AI/parents have no right to remote reading; alarm state—this building's outpost physician automatically gains read access to a 5-minute-before/5-minute-after cache, re-encrypted after the rescue; parents have no right (even for minors), parents acknowledge and consent via the enrollment agreement; absolute prohibition (no person may pull historical traces for behavior analysis/romance investigation/truancy tracking; violators dismissed and legally liable); life-right exception (only alert level + location + recommended supplies pushed; raw heart-rate waveforms/historical conversations never leave the USB drive).
+- False-alarm and abuse protection: students may press "I'm fine" to cancel an alarm; over 3 times a month prompts "do you need recalibration"—no punishment, no demerit, no parental notification; consecutive false alarms may apply for a "scene exemption" written into the local whitelist.
+- To be confirmed: purchase and data-ownership terms for Xingmai hardware for non-Academy users; the interface between the "parents have no right" clause and the Law on the Protection of Minors.
 
-**Xinyu System Details**:
-- The system asks only three questions: Would you prefer a male or female counselor? Where would you like to meet? What time slot would you prefer?
-- Available locations: Café corner, badminton court rest area, library top-floor terrace, quiet pod, Gobi-Xinglian base licorice field edge (requires 3-day advance travel booking), any campus corner you're willing to go to.
-- Counselor standards: No white coats, no medical records folders, no audio recording; conversation content encrypted and written to local partition on student's USB—even the counselor cannot access it afterward; only the student can replay via biometric authentication; after three consecutive no-shows the system sends only one message: "If you're not ready yet, I'll still be here next week."; same-sex physician preference (male students default to male physician + attendant, female students default to female physician + attendant); when special circumstances require opposite-sex physician intervention, must inform in advance, obtain explicit consent, and have same-sex attendant present throughout.
-- Mandatory referral compliance (Red Protocol): When AI-assessed suicide risk breaches threshold, automatically triggers alert to break confidentiality and initiate crisis intervention; mandatory referral refers only medical summaries, not complete conversation records; *Mental Health Law* mandatory reporting obligation yields to the "no recording" rule.
-- Pending confirmation: Xinyu mandatory referral compliance details (how to satisfy *Mental Health Law* record-keeping requirements); specific conditions and procedures for "Red Protocol" breaching privacy ironclad lines.
+**Xinyu system details**:
+- The system asks only three things: do you want a male or female counselor? Where would you like to meet? What time slot do you prefer?
+- Optional locations: a coffee-shop corner, the badminton-hall rest area, the library rooftop terrace, a silent pod, the licorice-field edge at the Sand-Sea Star-Link base (travel booked 3 days ahead), or any campus corner you are willing to go to.
+- Counselor norms: no white coats, no medical-records folder, no recording; conversation content encrypted into the student's USB-drive local partition—even the counselor cannot review it afterward; only the student, with biometric verification, can replay; after three consecutive no-shows one message only: "If you are not ready yet, I will still be here next week."; same-gender counselor preference (males default to male counselor + caregiver, females to female counselor + caregiver); cross-gender counseling requires advance notice, explicit consent, and a same-gender caregiver present throughout.
+- Mandatory-referral compliance (Red Protocol): when AI-assessed suicide risk breaches threshold, the warning auto-triggers breaking confidentiality and launching crisis intervention; in mandatory referral only the medical summary is referred, never complete conversation records; the Mental Health Law's mandatory-report duty yields to the "no recording" rule.
+- To be confirmed: mandatory-referral compliance details of Xinyu (how Mental Health Law record-retention requirements are satisfied); the specific conditions and process of the "Red Protocol" breaching privacy iron lines.
 
-**Shazhou and Rescue System Details**: Central flagship carries large communications balloon (tethered, 500m altitude) + micro nuclear power validation reactor (if policy permits); three peripheral vessels in equilateral triangle formation at 80–120 km radius; five-mode propulsion (anchored walking spokes/giant low-pressure tracks/propeller glide/jet propulsion/quadruped mechanical legs); sandstorm resistance (positive-pressure sealing, zero-visibility navigation, survival cabin 30 persons × 72 hours food/water + Qingnang emergency surgical table); rescue mechanism (alarm received → Tiangong plans route → releases Tuofeng drone for advance arrival airdropping communications relay + emergency kit + positioning beacon → hydraulic docking bridge/w inch tow/bottom rescue lift cabin → reverse along original route); rescue free of charge (including non-Group personnel); Xinglei · Safe Harbor (Category-12 wind-resistant concrete fortress, hydraulic hatch direct access).
+**Shazhou and rescue system details**: central flagship carries a large tethered communication balloon (lofted to 500 meters) + a micro nuclear-power verification reactor (if policy permits); three peripheral ships in an equilateral triangle at 80–120 km radius; five-mode propulsion (anchor-step wheels/giant low-pressure tracks/propeller sliding/jet propulsion/quadruped mechanical legs); sandstorm resistance (positive-pressure sealing, zero-visibility navigation, survival cabin for 30 people 72 hours with Qingnang emergency operating table); rescue mechanism (call received → Tiangong plans route → camel drones released ahead airdropping comms relay + first-aid kit + locating beacon → hydraulic docking bridge/winch drag/bottom rescue lift → reverse back along the original route); rescue is free (including non-group personnel); Stronghold · Haven (a Category-12-wind-resistant concrete fortress, hydraulic hatch direct access).
 
 ## Chapter 11 Open Source and Ecosystem (Starlight Accord)
 
 ### 11.1 Five-Layer Open-Source Architecture
 
-- **Layer 1 · Fully Open Source (StarBeam)**: Apache 2.0 or MIT. SDSP protocol interface specifications, Qiming Education AI Basic Edition (1B-3B), Bodhi open-source defense tools, Xingyi public welfare operations manual, Civilization Xinghe Corridor design white paper.
-- **Layer 2 · Attribution Open Source (StarOrbit)**: GPLv3. Qiming Skills file generator basic edition, Tiangong experimental design template library, Qingnang TCM constitution identification basic model. Must attribute "Based on the Xinghe open-source framework"; modifications must be open-sourced.
-- **Layer 3 · Public-Interest License (StarCloud)**: Custom public-interest license. Qiming full distilled edition (7B-13B), Xuanwu L1 standard-grade black box design blueprints, Qingnang blood pressure monitoring data anonymization tool. Permanent free access for non-commercial organizations/schools/public hospitals; enterprises with annual revenue exceeding RMB 10 million pay a license fee of 0.1% of revenue or purchase the commercial edition.
-- **Layer 4 · Ecosystem Open (StarGate)**: Source code not open; APIs and plugin marketplace open. Qiming plugin marketplace (third-party developers build specialized training plugins, group takes 15% commission), Tiangong device driver marketplace, Xingyi local services marketplace (third-party repair/volunteer teams onboard to the Xingyi APP, Xingyi takes 5% commission).
-- **Layer 5 · Absolutely Closed Source (StarCore)**: Xinghe master brain (5-10 trillion parameters), Shangxing business decision AI, Bodhi red-team AI, Fourth Bodhi/Gatekeeper, Heshu integrated TCM-Western medicine AI, USB hardware encryption chip design, group equity control architecture, Chenhui Tower dark star fall real-cause database.
+- **Layer 1 · fully open (Starlight)**: Apache 2.0 or MIT. SDSP protocol interface specs, Qiming education-AI base version (1B–3B), Bodhi open-source defense tools, Xingyi public-welfare operations handbook, Civilization Galaxy Corridor design white paper.
+- **Layer 2 · attribution open (StarOrbit-track)**: GPLv3. Qiming Skills-file generator base version, Tiangong experiment-design template library, Qingnang Bencao TCM-constitution-identification base model. Must credit "based on the Xinghe open framework"; modifications must be open-sourced.
+- **Layer 3 · public-welfare license (StarCloud)**: custom public-welfare license. Qiming complete distilled version (7B–13B), Xuanwu L1 standard black-box design drawings, Qingnang blood-pressure-monitoring data-desensitization tools. Nonprofits/schools/public hospitals free forever; enterprises with annual revenue over 10 million yuan pay 0.1% of revenue as licensing fee or buy the commercial version.
+- **Layer 4 · ecosystem open (StarGate)**: no source-code opening; APIs and a plugin market are open. Qiming plugin market (third-party developers build special training plugins; the group takes 15%), Tiangong device-driver market, Xingyi local-service market (third-party repair/volunteer teams joining the Xingyi app; Xingyi takes 5%).
+- **Layer 5 · absolutely closed (StarCore)**: the Xinghe Main Brain (5–10 trillion parameters), Shangxing business-decision AI, Bodhi red-team AI, Fourth Bodhi/Gatekeeper, Heshu TCM-Western fusion AI, USB-drive hardware encryption-chip design, the group's equity-control architecture, the Star Hall's Tower dark-star fall real-reason database.
 
-### 11.2 Compatible USB and MFi-Style Ecosystem
+### 11.2 Compatible USB Drives and the MFi-Style Ecosystem
 
-- What is open-sourced is the "common language" (interface specifications, handshake timing, data packet format, public serial number generation rules).
-- What is closed-source is the "safe blueprint" (16-bit hardware code generation algorithm burned into the HSM chip, asymmetric encryption private keys, biometric binding, physical fuse).
-- Third parties may produce compatible USBs that can plug into devices, run Qiming Basic Edition, and store data, but cannot generate valid internal serial numbers, cannot decrypt any data, cannot connect to provincial compute nodes, and cannot trigger the physical fuse.
-- Liability boundary: Official USBs enjoy full SDSP protection; third-party compatible devices are deemed to automatically waive SDSP protection — Xinghe bears no legal liability for data breaches, hardware damage, or private key loss.
+- What is open is the "Mandarin" (interface specs, handshake timing, packet formats, public-numbering generation rules).
+- What is closed is the "safe blueprints" (the 16-digit hardware-code generation algorithm burned into the HSM chip, the asymmetric-encryption private key, biometric binding, physical fusing).
+- Third parties may build compatible USB drives that plug into devices, run the Qiming base version, and store data—but cannot generate valid internal serial numbers, cannot decrypt any data, cannot access provincial compute nodes, and cannot trigger physical fusing.
+- Liability boundary: official USB drives enjoy full SDSP protection; third-party compatible devices are deemed to have voluntarily waived SDSP protection—data leakage, hardware damage, and private-key loss are not Xinghe's legal liability.
 
 ---
 
-### V8.0 Increment (Consolidated from Multiple Rounds of Discussion)
+### V8.0 Additions (merged from multiple discussion rounds)
 
-Open-Source Ecosystem Supplement
+Open-ecosystem supplements
 
-- Compatible USB and MFi-style ecosystem details: Open-source "common language" (interface specifications, handshake timing, data packet format, public serial number generation rules); closed-source "safe blueprint" (16-bit hardware code generation algorithm burned into HSM chip, asymmetric encryption private keys, biometric binding, physical fuse). Third parties may produce compatible USBs but cannot generate valid internal serial numbers / cannot decrypt / cannot connect to provincial compute nodes / cannot trigger the physical fuse. Liability boundary: Official USBs enjoy full SDSP protection; third-party compatible devices are deemed to automatically waive SDSP protection.
-- Qiming plugin marketplace: Third-party developers build specialized training plugins, group takes 15% commission; Tiangong device driver marketplace; Xingyi local services marketplace (third-party repair/volunteer teams onboard to the Xingyi APP, Xingyi takes 5% commission).
+- Compatible USB drive and MFi-style ecosystem details: open the "Mandarin" (interface specs, handshake timing, packet formats, public-numbering generation rules); closed the "safe blueprints" (16-digit hardware-code generation algorithm burned into the HSM chip, asymmetric-encryption private key, biometric binding, physical fusing). Third parties may build compatible USB drives but cannot generate valid internal serial numbers / decrypt / access provincial compute nodes / trigger physical fusing. Liability boundary: official USB drives enjoy full SDSP protection; third-party compatible devices are deemed to have waived SDSP protection.
+- Qiming plugin market: third-party developers build special training plugins, group takes 15%; Tiangong device-driver market; Xingyi local-service market (third-party repair/volunteer teams joining the Xingyi app, Xingyi takes 5%).
 
 ## Chapter 12 Appendix: Glossary
 
 ### 12.1 Glossary
 
 | Term | Definition |
-|------|------------|
+|------|------|
 | SDSP | Sovereign Data Sovereignty Protocol |
 | CAI | Cognitive Autonomy Index |
 | CSG | Cognitive Sovereignty Guardian |
 | Xingmai | Campus wearable safety system |
 | Xinyu | De-institutionalized counseling system |
-| Xingyi | Ground touchpoint network / urban living room |
-| Xingta | Gobi compute towers / Chiplet cluster |
-| Shazhou | Gobi mobile response platform |
-| Shamai | Gobi energy & comms node network |
-| Xinggang | Gobi commuter airfield and landing sites |
-| Tianlian | LEO satellite constellation |
-| Xingdun | Photoprotection product line (research stage) |
-| StarBeam | Layer 1 of the five-layer open-source architecture |
-| StarOrbit | Layer 2 of the five-layer open-source architecture / external investment planet |
-| StarCloud | Layer 3 of the five-layer open-source architecture |
-| StarGate | Layer 4 of the five-layer open-source architecture |
-| StarCore | Layer 5 of the five-layer open-source architecture |
-| Five-Cut Allocation | Mandatory annual net profit allocation mechanism |
-| Co-creation Points | Employee profit-sharing accounting unit (non-equity) |
-| Mission Council | Intergenerational founding-heart guardian body |
-| Founding-Heart Foundation | Holds 1% Class A shares of the parent company; may file shareholder derivative suits |
-| Star Badges | Employee good-samaritan honor records (internal company archive) |
-| Final-Edition USB | Ceramic-encapsulated data carrier for burial purposes |
-| One-Way Ferry USB | Hardware read-only, physically fused decoding device |
+| Xingyi | Ground touchpoint network / city parlor |
+| Xingta | Gobi compute tower / Chiplet cluster |
+| Shazhou | Gobi mobile emergency platform |
+| Shamai | Gobi energy-and-communication node network |
+| Xinggang | Gobi commuter airport and landing points |
+| Tianlian | Low-orbit satellite constellation |
+| Xingdun | Light-Shield product line (research stage) |
+| Starlight | Layer 1 of the five-layer open-source architecture |
+| StarOrbit | Layer 2 of the open-source architecture / the external-investment planet |
+| StarCloud | Layer 3 of the open-source architecture |
+| StarGate | Layer 4 of the open-source architecture |
+| StarCore | Layer 5 of the open-source architecture |
+| Five-Cut Allocation | Mandatory annual net-profit distribution mechanism |
+| Co-creation Points | Employee profit-sharing accounting units (not equity) |
+| Mission Council | Intergenerational original-intention guardian body |
+| Founding-Heart Foundation | Holds 1% of parent Class A shares; may bring derivative lawsuits |
+| Starlight Medal | Employee act-of-courage honor record (internal company archive) |
+| Final-Edition USB | Ceramic-encapsulated data carrier for burial |
+| One-Way Ferry USB | Hardware read-only, physically fused decoding-dedicated device |
 
 ---
 
 **Compilation complete.**
 
-**Xinghe: from the people, to the people.**
-**Let users use it with ease, with confidence, with joy.**
+**Xinghe shines—from the people, and to the people.**
+**Let users use it with ease, with confidence, and with joy.**
 
 ---
 
-# V8.0 New Chapters (Appended to End of Document)
+# V8.0 New Chapters (appended at the end)
 
-> This document contains new chapters for the "Xinghe Enterprise Plan V8.0," appended after Chapter 12 of the base draft.
+> This document contains the new chapters of the "Xinghe Plan V8.0," appended after Chapter 12 of the base draft.
 
 ---
 
-## Chapter 13 Version Evolution Record (V1.0→V8.0 Iteration Trajectory)
+## Chapter 13 Version-Evolution Record (V1.0 → V8.0 Iteration Trajectory)
 
-> Records the core correction direction of each version, demonstrating iteration maturity. **This record also embodies "precedent awareness": every correction converges toward "practical feasibility + compliance."**
+> Records the core correction directions of each version, demonstrating iteration maturity. **This record is also an expression of "precedent awareness": every correction converges toward "realistically feasible + compliant."**
 
-| Version | Core Corrections |
+| Version | Core corrections |
 |---|---|
-| V1-V3 | Conceptual foundation: solar-system architecture, data sovereignty concept taking shape |
-| V4-V5 | Academy positioning completed: four-license prerequisites (school operating license / medical device registration certificate), academic credential certification interface, four-tier faculty structure |
-| V6 | Physical project implementation: Chang'e Palace Plan / Loess Century / Xingyi store details |
-| V7.0 | Complete final draft: personality-commingling firewall, intergenerational control and mission lock, Five-Cut Allocation corrections, SDSP encryption iteration, emergency liability isolation, Xingdun environmental fate assessment |
-| **V8.0 (this version)** | Full merge of multi-version discussions: Xinghe Academy complete schooling stages + Twin Tracks + Star Badges certification + three life-education courses + talent contract system; Rural Academy education closed loop; Skills three-pool full mechanism; talent routing repositioned as "Digital Strengthening Foundation Plan"; Xingmai/Xinyu engineering details; SDSP hardware specifications + exit protocol + circuit-breaker design; CAI tiered response + human-AI romance firewall technical implementation; version evolution record chapter |
+| V1–V3 | Conceptual founding: solar-system architecture and data-sovereignty philosophy formed |
+| V4–V5 | Academy positioning completed: the four-certificate premise (school license / Class III medical-device certificate etc.), credentialing interfaces, four-tier faculty |
+| V6 | Physical-project grounding: Chango Plan / Loess Century / Xingyi stores detailed |
+| V7.0 | Complete final draft: persona-mixing firewall, intergenerational control and Mission Lock, Five-Cut Allocation revision, SDSP encryption iteration, first-aid liability isolation, Xingdun environmental-fate assessment |
+| **V8.0 (this version)** | Full merge of multi-version discussions: Xinghe Academy complete school stages + Twin Tracks + Star Badges certification + three life-education courses + talent-contract system; Rural Academy education loop; Skills three-pools full mechanism; talent-routing repositioned as a "digital Strong-Foundation Program"; Xingmai/Xinyu engineering details; SDSP hardware specs + exit protocol + circuit-breaker design; CAI graded responses + human-AI romance firewall technical implementation; version-evolution record chapter |
 
-**Key Iteration Correction Directions (formed across multiple rounds of discussion)**:
-1. Talent routing: corrected from "gaokao substitute" to "digital-form Strengthening Foundation Plan / comprehensive-evaluation admissions channel" — from confrontation to complementarity
-2. Tiangong role: corrected from "research reviewer" to "compute leverage" — from overreach to focus
-3. Inner Mongolia/Tibet compute: corrected from "triangle iron-net primary nodes" to "group primary compute shut down, retaining only border outpost support nodes" — from ambition to restraint
-4. Loess Plateau: corrected from "large-scale afforestation" to "century-scale grass-shrub-medicinal compound ecological restoration" — from slogan to science
-5. Classified underground base: corrected from "national-level classified project" to "commercial-grade strategic depth (Xingyuan Deep-Shaft Base)" — from dangerous to compliant
-6. Chip pathway: changed from "procuring NVIDIA in early phase" to "using domestic Ascend from the start" — mitigating export-control supply-cutoff risk
-7. Shareholding structure: changed from limited partnership to profit-sharing plan (Co-creation Points), founders retain 100% equity — mitigating securities-law risk
-8. Xingyi emergency care: AED independent of stores (held by Xinghe Emergency Volunteer Service Center) + characterized under Article 184 of the Civil Code — liability isolation
+**Key iterative correction directions (formed across multiple discussion rounds)**:
+1. Talent routing: corrected from "Gaokao replacement" to "a digital-form Strong-Foundation Program / comprehensive-evaluation admission channel"—from confrontation to complement.
+2. Tiangong's role: corrected from "research censor" to "computing lever"—from overreach to focus.
+3. Inner Mongolia/Tibet computing: corrected from "triangular iron-mesh main nodes" to "group main compute halted; only border-post support nodes retained"—from ambition to restraint.
+4. Loess Plateau: corrected from "mass afforestation" to "century-long grass-shrub-herb composite ecological restoration"—from slogan to science.
+5. Classified underground base: corrected from "national classified project" to "commercial-grade strategic depth (Star-Abyss Deep-Well Base)"—from danger to compliance.
+6. Chip path: changed from "procure Nvidia in the early phase" to "use domestic Ascend from day one"—avoiding export-control supply-cutoff risk.
+7. Shareholding structure: from limited partnership to profit-sharing plan (Co-creation Points), with the founder retaining 100% equity—avoiding securities-law issues.
+8. Xingyi first aid: AEDs independent from stores (held by the Xinghe First-Aid Volunteer Service Center) + Civil Code Article 184 characterization—liability isolation.
 
 ---
 
-## Chapter 14 Pending Items and Open Questions (20 items · V8.1 resolution status noted)
+## Chapter 14 To-Do Items and Open Questions (20 items · V8.1 resolution annotations)
 
-> V8.1 (2026-08-15): All 20 items in this batch have been processed—3 triggered compliance revisions to the main text (Xingmai parental clauses / judicial assistance wording / Five-Cut Allocation base), and the remaining 17 have been concluded or marked "to be confirmed at execution."
+> V8.1 (2026-08-15): all 20 items in this batch have been handled—3 triggered main-text compliance revisions (Xingmai guardian clause / judicial-assistance wording / Five-Cut base), and the remaining 17 have received conclusions or are annotated "confirm at execution time."
 
-> These are the questions examiners/evaluators/lawyers will ask, and also inputs for subsequent iterations. Update status as each item is resolved.
+> These are the questions reviewers/judges/lawyers will ask, and the inputs for later iterations. Update the status of each item once resolved.
 
-1. **Academic credential certification interface**: Xinghe Academy does not enroll externally; how do internal graduates enter the national academic credential system? (B7 partially answered: the high school division participates in the Guangdong Provincial General College Entrance Examination; the university division offers private higher-education credentials)—Confirm the qualification application pathway for private higher-education institutions
-2. **Craft Track teacher qualifications**: Do T-Track teachers require national teaching certificates?
-3. **Chip supply chain alternatives**: If self-developed ASICs are cut off, who are the second-tier foundries?
-4. **Stardust Points total supply control**: Is there an issuance cap? How is inflation prevented?
-5. **Xinyu mandatory referral compliance**: When suicide risk assessment exceeds the threshold, is the confidentiality principle breached? (Decided: Red Protocol triggered)—Refine the record-keeping requirements under the Mental Health Law
-6. **Xinghe Academy legal person status**: Independent legal person or a Qiming satellite layer? (Version 2 decided: independent legal person under Qiming Planetary)—Confirm the legal registration form
-7. **Error pool copyright ownership**: Do student error questions constitute student intellectual property? (Decided: pool entry requires prior consent form)—Refine the legal attributes of "negative data"
-8. **Xinyu referral legal conflict**: How are the record-keeping requirements of the Mental Health Law satisfied?
-9. **Interface between Xingmai's parental no-rights clause and the Minors Protection Law**: Legal balance between minor students' data rights and parental guardianship
-10. **Terms for non-Academy users purchasing Xingmai hardware and data ownership**: How to design for external sales
-11. **Whether Rural Academy courses should align with national curriculum standards**: Distillation rules for non-standard courses
-12. **University-side "no early poaching" red line**: The talent routing platform must not establish substantive admission intent with students before the college entrance examination—Compliance process design
-13. **Xinyu "Red Protocol"**: Specific conditions and procedures for breaching the privacy iron line when local AI determines a crisis level reaching self-harm/harm-to-others thresholds
-14. **CAI data collection boundary**: Potential conflict between reading conversation history and SDSP's "complete conversation records absolutely never leave the USB"—Collection boundaries need definition (already incrementally annotated in Chapter 7)
-15. **Final-Edition USB cultural compatibility**: Burial/inhumation/sky burial/sea burial and other forms (Decided: three versions—burial/cremation/sea burial)—Add more religious/ethnic compatibility
-16. **Five-Cut Allocation and Article 166 of the Company Law**: Coordination with statutory reserve funds (relationship between mandatory surplus reserve appropriation and Five-Cut Allocation distribution)
-17. **Legal liability attribution for Shangxing AI decisions**: How liability is allocated when AI recommendations cause losses
-18. **Internal transfer pricing guidelines for Xingyi profit model**: Pricing basis for venue fees/service fees
-19. **"72-hour decision circuit breaker" or "mandatory pilot testing mechanism" at the analysis and execution levels**: Cooling-off period system for major decisions
-20. **"Slow Track" and "Fault-Tolerant Track"**: Not assuming all students can withstand periodic high-intensity sprints—Tracks designed for students who cannot enter burst mode
+1. **Credentialing interface**: Xinghe Academy enrolls no external students—how do internal graduates enter the national credential system? (B7 partially answered: the high-school division sits the Guangdong ordinary college entrance examination; the university division is a private-university credential)—confirm the private-university qualification application path.
+2. **Craft-track teacher credentials**: do T-Track teachers need national teaching credentials?
+3. **Chip-supply-chain backup**: if the self-developed ASIC supply is cut, who is the second-tier foundry?
+4. **Stardust Points aggregate control**: is there an issuance cap? How is inflation prevented?
+5. **Xinyu mandatory-referral compliance**: when suicide-risk assessment breaches threshold, is confidentiality broken? (Resolved: Red Protocol triggers)—refine the Mental Health Law record-retention requirements.
+6. **Legal status of Xinghe Academy**: independent legal entity or a Qiming satellite layer? (Version 2 resolved: an independent legal entity under the Qiming planet)—confirm the legal registration form.
+7. **Error-pool copyright ownership**: do student wrong answers belong to the student's intellectual property? (Resolved: prior consent required for pool entry)—refine the legal nature of "negative data."
+8. **Xinyu referral legal conflict**: how are Mental Health Law record-retention requirements satisfied?
+9. **The interface between Xingmai's "parents have no right" clause and the Law on the Protection of Minors**: the legal balance between minor students' data rights and parental guardianship.
+10. **Purchase and data-ownership terms for Xingmai hardware for non-Academy users**: design for external sales.
+11. **Whether Rural Academy curriculum aligns with the national curriculum**: distillation rules for non-standard courses.
+12. **The university-side "no early poaching" red line**: the talent-routing platform must not establish substantive admission intent with students before the Gaokao—compliance process design.
+13. **Xinyu's "Red Protocol"**: the specific conditions and process for breaching privacy iron lines when the local AI's crisis-level determination reaches the self-harm/other-harm threshold.
+14. **CAI data-collection boundary**: the potential conflict between reading conversation history and SDSP's "complete conversation records absolutely never leave the USB drive"—the collection boundary must be defined (flagged in Chapter 7 additions).
+15. **Final-Edition USB cultural compatibility**: forms for burial/sky burial/sea burial etc. (Resolved: burial/cremation/sea-burial editions)—add more religious/ethnic compatibilities.
+16. **Five-Cut Allocation and Article 166 of the Company Law**: coordinating the mandatory statutory reserve accrual with the Five-Cut distribution.
+17. **Legal-liability allocation for Shangxing AI decisions**: how liability is divided when AI advice causes losses.
+18. **Xingyi profit-model internal transfer-pricing guidelines**: the pricing basis for venue fees and service fees.
+19. **A "72-hour decision circuit breaker" or "pilot-test mandate" at the analysis-and-execution level**: a cooling-off institution for major decisions.
+20. **"Slow track" and "tolerance track"**: not assuming all students can withstand periodic high-intensity sprinting—tracks designed for students who cannot explode into performance.
 
 ---
 
 ## Chapter 15 Cross-Protocol References and Core Prohibitions
 
-### 15.1 Continuation of Core Prohibitions
-- Under no circumstances shall AI monitoring data be used as a decision-making basis to override users' self-perception.
-- Under no circumstances shall memory instruction storage be executed for minors (<18) (absolute prohibition).
+### 15.1 Core Prohibitions (continued)
+- Under no circumstances may AI surveillance data be used as a decision basis overriding users' own perception.
+- Under no circumstances may memory-directive storage be executed on minors (<18) (absolute prohibition).
 
-### 15.2 Glossary Supplement (New Terms in V8.0)
+### 15.2 Glossary Additions (V8.0 new terms)
 
 | Term | Definition |
 |------|------|
 | Twin Tracks | Academic Track (L-Track) and Craft Track (T-Track), with absolutely equal resources |
-| Star Badges | Modular competency certification system (30/50/80 badge milestones) |
-| StarBridge Certification | Dual-track integration project certification, unlocking interdisciplinary privileges at the university level |
-| Ecosystem Steward | Local teacher training specialty at Rural Academy |
-| Technical Steward | Local teacher role at Rural Academy (teach children / assist elderly / manage equipment / report data) |
-| Rural Archive | Century Plan children's growth records |
-| Red Protocol | Mandatory referral mechanism in Xinyu system for crisis situations breaching the privacy ironline |
-| Xinghe Emergency Volunteer Service Center | Independent private non-enterprise unit; AED property rights and emergency volunteer entity |
-| Star Gathering Pact | Team-building principles (voluntary / equivalent / meaningful) |
-| Co-creation Points | Employee profit-sharing accounting unit (non-equity) |
-| Stardust Points | Internal incentive points (five-tier earning / four-tier spending / cash redemption strictly prohibited) |
-| Zero-Apology Protocol | Prohibition of "sorry"; mandatory output of [Error Localization]→[Root Cause Diagnosis]→[Solution]→[Verification Path]→[Preventive Measures] |
-| Error Fingerprint (Type-Hash) | Error classification tracking (first occurrence weight decay ×0.9, mandatory rewrite on third occurrence, circuit-break at trust loss ≥7) |
-| Glasshouse Protocol | Data flows fully transparent to users, interceptable item by item |
-| Antitrust Firewall | Data portability / protocol openness / refusal of either-or choices / written tiered pricing |
-| Starlight Accord | Collective name for the five-layer open-source architecture (StarBeam/StarOrbit/StarCloud/StarGate/StarCore) |
-| Advance Directive | Selection of posthumous disposition plan upon USB activation (A Destroy / B Inherit / C Donate / D Bury with deceased) |
-| StarForge Incubation | Three-tier on-campus startup funding (Spark / Flame / Torch) |
-| Family Isolation Procedure | Student stay-on-campus protection mechanism in the event of parental breach of contract |
-| Mission Council | Intergenerational founding-heart guardian body (3 first-generation + 2 users + 2 experts) |
-| Chief Guardian | Appointed by Mission Council; dedicated to overseeing SDSP implementation |
-| Passive Veto | One-vote suspension by future generations on amendments to founding-heart clauses (triggers all-member referendum) |
+| Star Badges | Modular capability-certification system (30/50/80-badge transitions) |
+| StarBridge Certification | Dual-track fusion-project certification, unlocking university cross-disciplinary permissions |
+| Ecosystem Steward | Locally trained faculty major of the Rural Academy |
+| Technical Steward | Local faculty role of the Rural Academy (teach children / care for elders / manage equipment / report data) |
+| Hometown Archive | Growth records of children in the Century Project |
+| Red Protocol | Xinyu's crisis mechanism breaching privacy iron lines for mandatory referral |
+| Xinghe First-Aid Volunteer Service Center | Independent private non-enterprise unit, the holder of AED property and the first-aid volunteer entity |
+| Star Gathering Pact | Team-building principles (voluntary / reciprocal / meaningful) |
+| Co-creation Points | Employee profit-sharing accounting units (not equity) |
+| Stardust Points | Internal incentive points (five acquisition layers / four consumption layers / cash redemption strictly forbidden) |
+| Zero-Apology Protocol | "Sorry" forbidden; forced output [error location] → [root-cause diagnosis] → [solution] → [verification path] → [prevention measures] |
+| Error Fingerprint (Type-Hash) | Error-classification tracking (first-time weight decay ×0.9, three occurrences forcing rewrite, trust loss ≥ 7 triggers circuit break) |
+| Glasshouse Protocol | Data flows fully transparent to the user, interceptable item by item |
+| Antitrust Firewall | Data portability / protocol openness / refusal of either-or choices / written justification for regional pricing |
+| Starlight Accord | The collective name of the five-layer open-source architecture (Starlight/StarOrbit-track/StarCloud/StarGate/StarCore) |
+| Advance Directive | Post-life disposition plan chosen at USB activation (A destroy / B pass on / C donate / D bury) |
+| StarForge Incubation | On-campus entrepreneurship funding in three tiers (Spark/Flame/Torch) |
+| Family Isolation Procedure | Student on-campus protection mechanism when parents breach the contract |
+| Mission Council | Intergenerational original-intention guardian body (3 first-generation + 2 user + 2 expert) |
+| Chief Guardian | Appointed by the Mission Council, dedicated to supervising SDSP execution |
+| Passive Veto | Descendants' one-vote delay on original-intention clause amendments (triggering an all-hands referendum) |
 
-### 15.3 Version Governance Notes
-- V8.0 is the full consolidated version (V7.0 original text + multi-version discussions + new chapters).
-- Consolidation principle: V7.0 original text is 100% retained without deletion or modification; increments are marked as [V8.0 Increment] and inserted into corresponding chapters; new chapters are appended at the end.
-- Subsequent iterations: updated as each pending item (Chapter 14) is resolved; version number recorded upon each resolution.
+### 15.3 Version-Governance Notes
+- V8.0 is the full-merge version (V7.0 original text + multi-version discussions + new chapters).
+- Merge principles: the V7.0 original text is 100% retained without deletion or alteration; additions are inserted into corresponding chapters marked [V8.0 Additions]; new chapters are appended at the end.
+- Future iterations: update each resolved item in the to-do list (Chapter 14) as it is resolved; record the version number for each resolution.
