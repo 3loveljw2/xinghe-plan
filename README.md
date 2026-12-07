@@ -88,3 +88,96 @@
 ---
 
 > **星河璀璨，从人民中来，到人民中去。**
+
+---
+
+# Xinghe Plan · 星河璀璨企划书 (English Version)
+
+[![Docs Check](https://github.com/3loveljw2/xinghe-plan/actions/workflows/docs-check.yml/badge.svg)](https://github.com/3loveljw2/xinghe-plan/actions/workflows/docs-check.yml)
+
+> A blueprint for organizational design and education in the AI age: digital-life sovereignty, Twin Tracks, the Five-Cut Allocation, and a five-layer open-source architecture.
+
+---
+
+## What this is
+
+A complete 16-chapter plan answering one question: **when AI surpasses human intelligence, where does the human stand?**
+
+Its answer is not a slogan like "human-machine coexistence," but four sentences that can be landed as institutions:
+
+- **The human is in the USB drive** (data sovereignty) — data ownership belongs to the individual; the enterprise is only a protector.
+- **The human is in the boardroom** (cognitive sovereignty) — AI never makes final decisions; it provides fact matrices and risk lists.
+- **The human is under the Gobi stars** (physical existence) — computing, energy, education, and healthcare land on real soil.
+- **The human is in a hundred-year contract** (intergenerational responsibility) — a Mission Council and a Founding-Heart Foundation guard the founding mission across generations.
+
+---
+
+## Chapter Map
+
+| Ch. | Content |
+|---|---|
+| 1 | Cosmology and general charter |
+| 2 | Equity and governance constitution |
+| 3 | Financial and distribution constitution (Five-Cut Allocation) |
+| 4 | Employee profit sharing and risk isolation |
+| 5 | The six AI siblings and core intelligence |
+| 6 | Sovereign Data Sovereignty Protocol (SDSP) |
+| 7 | Cognitive Sovereignty Guardian Protocol (CSG) |
+| 8 | Infrastructure layer |
+| 9 | Physical-project layer (Xinghe Academy / Rural Academy / Xingyi / Xingta, etc.) |
+| 10 | Safety and emergency layer |
+| 11 | Open source and ecosystem (Starlight Accord) |
+| 12 | Appendix: glossary |
+| 13 | Version-evolution record |
+| 14 | To-do items and open questions (20 items) |
+| 15 | Cross-protocol references and core prohibitions |
+
+---
+
+## Why open source
+
+What's copyable is methodology; what isn't copyable is execution and time.
+
+The truly valuable thing in this plan — **proof that a trillion-yuan enterprise can grow fully independently of venture capital and IPO exits** — isn't protected by secrecy. It's protected by "nobody else is willing to spend twenty years doing it." Publishing the design also publishes the test standard: if it fails in twenty years, anyone can say "I read this years ago, and here's exactly where it was wrong."
+
+Trade secrets, personal privacy, and the internal protocol system are not in this repository; they live only in a private repo.
+
+---
+
+## Reading
+
+| Version | File | Notes |
+|---|---|---|
+| Chinese (original) | [星河璀璨企划书-V8.1-zh.md](./星河璀璨企划书-V8.1-zh.md) | Original language; authoritative version |
+| English (translation) | [Xinghe-Plan-v8.1-en.md](./Xinghe-Plan-v8.1-en.md) | Translation; in case of ambiguity the Chinese governs |
+
+---
+
+## License
+
+[CC BY-NC-SA 4.0](./LICENSE.md) — free to read, quote, and adapt, with **attribution**, **non-commercial use**, and **share-alike** required.
+
+For commercial use, please open an Issue first.
+
+---
+
+## About the public edition
+
+This repository is the **public edition**, differing from the internal complete version in two ways:
+
+1. Personal-privacy appendices (design-source introspection, personal psychological mechanisms, etc.) are removed — publishing them would expose weaknesses;
+2. Internal codenames are replaced with public names (e.g., "Sensibility Mode / Reasoning Mode"); internal numbering systems do not appear.
+
+Except for these two categories, the main text is identical to the internal version, unabridged.
+
+---
+
+## About the author
+
+Liang JiZhou (GitHub: [@3loveljw2](https://github.com/3loveljw2))
+
+A high-school student. This plan was written in 2026, my answer to "where should humans stand in the AI age."
+
+---
+
+> **Xinghe shines — from the people, and to the people.**
