@@ -35,3 +35,43 @@
 ## 版本
 
 当前 V8.1。中英文对照，中文为准。
+
+---
+
+# How to Contribute (English Version)
+
+This is a business plan, not a product document. Its value lies in **withstanding scrutiny**, not in looking good.
+
+## The three places where you can change my mind
+
+### 1. The math doesn't balance
+
+Chapters 3–7 are the plan's financial-and-governance skeleton: the Five-Cut Allocation, employee profit sharing, risk isolation, intergenerational locking.
+
+**If you can produce a parameter combination that makes it collapse, that's the heaviest contribution of all.**
+
+Please give, in an Issue: assumptions → derivation → the point of collapse.
+
+### 2. This can't be executed in reality
+
+The easiest attack on a plan is "looks good on paper, dies on contact." Chapter 14 lists 20 open items, but there are certainly more.
+
+Point out: which clause fails in which environment (industry / scale / region / workforce structure), and why.
+
+### 3. This conflicts with regulations
+
+For the parts touching corporate governance, labor law, and data compliance, if anything is inconsistent with current law, please attach the regulation name, document number, and the original clause text.
+
+## What I don't accept
+
+- Vague "too idealistic" — be specific: which clause, which parameter.
+- Ideological criticism (whether capitalism/socialism is good is not what this document discusses).
+- "You should build something small before thinking big" — that is already written into Chapter 9 (the physical-project layer).
+
+## Pull requests
+
+Text-level changes: submit directly. Structural changes: please open an Issue first.
+
+## Version
+
+Current V8.1. Chinese-English bilingual, Chinese governs.
