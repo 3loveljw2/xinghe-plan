@@ -1,5 +1,7 @@
 # 星河璀璨企划书 · Xinghe Plan
 
+[![Docs Check](https://github.com/3loveljw2/xinghe-plan/actions/workflows/docs-check.yml/badge.svg)](https://github.com/3loveljw2/xinghe-plan/actions/workflows/docs-check.yml)
+
 > 一份 AI 时代的组织设计与教育体系蓝图：数字生命主权、双生星轨、五刀切分配、五层开源架构。
 
 ---
